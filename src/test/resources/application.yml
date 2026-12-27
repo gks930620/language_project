@@ -1,0 +1,150 @@
+# 응답 인코딩 UTF-8 강제 (main과 파리티) — MockMvc getContentAsString()이
+# charset 미명시 응답을 ISO-8859-1로 읽어 일본어가 깨지는 문제 방지
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  # 정수 자리의 소수 거절 (main과 파리티) — 테스트 yml이 main을 shadow하므로 여기에도 명시. 작업자(AI)_문서/04 §1-2
+  jackson:
+    deserialization:
+      accept-float-as-int: false
+
+  # 미매핑 경로 404 (main과 파리티) — 테스트 프로파일 yml이 main을 shadow하므로 여기에도 명시. 설계 §4-B-6
+  mvc:
+    throw-exception-if-no-handler-found: true
+
+  # 페이징 상한(운영과 동일 파리티) — 테스트 프로파일 yml이 main을 shadow하므로 여기에도 명시.
+  data:
+    web:
+      pageable:
+        default-page-size: 20
+        max-page-size: 100
+
+  # 통합 테스트는 외부 MariaDB 없이 인메모리 H2(MySQL 호환 모드)로 실행
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop # 테스트 시작 시 생성, 종료 시 삭제
+    defer-datasource-initialization: true
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
+        default_batch_fetch_size: 100
+    open-in-view: false
+
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+      data-locations:
+        - classpath:data-users.sql
+        - classpath:data-user-roles.sql
+        - classpath:data-files.sql
+        - classpath:data-community.sql
+        - classpath:data-comment.sql
+        - classpath:data-courses.sql
+        - classpath:data-course-content.sql
+        - classpath:data-course-units.sql
+        # 코스 확장(설계 §7-8) — 코스별 시드 세트. 등록은 senior-dev 관리(병렬 충돌 방지), 내용은 각 담당 backend-dev.
+        - classpath:data-course-n4-content.sql
+        - classpath:data-course-n4-units.sql
+        - classpath:data-course-n3-content.sql
+        - classpath:data-course-n3-units.sql
+        - classpath:data-course-n2-content.sql
+        - classpath:data-course-n2-units.sql
+        # 입문 코스(코스 0) — 4단계, 한자 0자
+        - classpath:data-course-intro-content.sql
+        - classpath:data-course-intro-units.sql
+        # 고급 N1 코스(코스 5) — 한자 350자(누적 1,350자)
+        - classpath:data-course-n1-content.sql
+        - classpath:data-course-n1-units.sql
+        # 영어 과정(코스 101~105) — 작업자(AI)_문서/06 §11. 코스 5행 + E1(15유닛, 완성)
+        - classpath:data-course-en-content.sql
+        - classpath:data-course-en-units.sql
+        # 영어 코스 1 확인 문제(2026-12-10 · 08 C-71) — 유닛 · 문법 · 표현을 참조하므로 units 뒤
+        - classpath:data-course-en-questions.sql
+        # 영어 코스 2(E2 일상 말하기) — 코스 102를 여는 UPDATE는 en-content 쪽에 있다(코스 행은 한 곳에 모은다)
+        - classpath:data-course-en2-content.sql
+        - classpath:data-course-en2-units.sql
+        - classpath:data-course-en2-questions.sql
+        # 영어 코스 3(E3 이어 말하기) — 코스 103을 여는 UPDATE도 en-content 쪽이다. ID 대역 10000~19999
+        - classpath:data-course-en3-content.sql
+        - classpath:data-course-en3-units.sql
+        - classpath:data-course-en3-questions.sql
+        # 영어 코스 4(E4 뉘앙스) — 코스 104를 여는 UPDATE도 en-content 쪽이다. ID 대역 20000~29999
+        - classpath:data-course-en4-content.sql
+        - classpath:data-course-en4-units.sql
+        - classpath:data-course-en4-questions.sql
+        # 영어 코스 5(E5 실전과 격식) — 코스 105를 여는 UPDATE도 en-content 쪽이다. ID 대역 30000~39999
+        - classpath:data-course-en5-content.sql
+        - classpath:data-course-en5-units.sql
+        - classpath:data-course-en5-questions.sql
+        # 영어 코스 6(E6 한 편으로 말하기) — 코스 106 행(INSERT)은 en-content 쪽이다. ID 대역 40000~49999 (2026-11-26 · 08 C-53)
+        - classpath:data-course-en6-content.sql
+        - classpath:data-course-en6-units.sql
+        - classpath:data-course-en6-questions.sql
+        # 영어 코스 7(E7 빠른 말 따라잡기) — 코스 107 행(INSERT)은 en-content 쪽이다. ID 대역 50000~59999 (2026-12-09 · 08 C-59)
+        - classpath:data-course-en7-content.sql
+        - classpath:data-course-en7-units.sql
+        - classpath:data-course-en7-questions.sql
+        # 영어 코스 8(E8 긴 글 읽어 내기) — 코스 108 행(INSERT)은 en-content 쪽이다. ID 대역 60000~69999 (2026-12-10 · 08 C-63)
+        - classpath:data-course-en8-content.sql
+        - classpath:data-course-en8-units.sql
+        - classpath:data-course-en8-questions.sql
+        # 이어진 글 네 편(2026-12-10 · 08 C-72) — 유닛과 문법을 참조하므로 units 뒤
+        - classpath:data-course-en8-readings.sql
+        # 영어 코스 9(E9 작은 낱말 바로 쓰기) — 코스 109 행(INSERT)은 en-content 쪽이다. ID 대역 70000~79999 (2026-12-10 · 08 C-67)
+        - classpath:data-course-en9-content.sql
+        - classpath:data-course-en9-units.sql
+        # 확인 문제(2026-12-10 · 08 C-71) — 유닛 · 문법 · 표현을 참조하므로 units 뒤
+        - classpath:data-course-en9-questions.sql
+        # 영어 곁길(2026-12-21 · 08 C-81) — 코스 110 · 111 행(INSERT)은 en-content 쪽이다. 대역 기본 문법 80000~89999 · 기본 단어 90000~99999
+        - classpath:data-course-enbg-content.sql
+        - classpath:data-course-enbg-units.sql
+        - classpath:data-course-enbg-questions.sql
+        - classpath:data-course-enbv-content.sql
+        - classpath:data-course-enbv-units.sql
+        - classpath:data-course-enbv-questions.sql
+        # 매일 읽기(2026-12-28 · 작업자(AI)_문서/03 §4-2) — main과 같은 시드. 최근 14일 × 3트랙
+        - classpath:data-daily.sql
+        # H2: 명시 ID INSERT는 IDENTITY 시퀀스를 안 올리므로, 신규 INSERT PK 충돌 방지용 리셋 (test 전용)
+        - classpath:data-h2-reset-identity.sql
+
+  security:
+    oauth2:
+      client:
+        registration:
+          kakao:
+            client-id: test-kakao-id
+            client-secret: test-kakao-secret
+            client-authentication-method: client_secret_post
+            redirect-uri: http://localhost:8080/login/oauth2/code/kakao
+            authorization-grant-type: authorization_code
+            scope:
+              - profile_nickname
+              - account_email
+        provider:
+          kakao:
+            authorization-uri: https://kauth.kakao.com/oauth/authorize
+            token-uri: https://kauth.kakao.com/oauth/token
+            user-info-uri: https://kapi.kakao.com/v2/user/me
+            user-name-attribute: id
+
+# 매일 읽기 적재 토큰(작업자(AI)_문서/04 §10-1) — 테스트 고정값. 빈 값(= 503)은 DailyIngestDisabledIntegrationTest가 덮어써서 본다
+app:
+  daily:
+    ingest-token: test-daily-ingest-token
+
+jwt:
+  secret: testSecretKeyShouldBeLongEnoughToSatisfyRequirements1234567890
+  expiration_access: 1800000
+  expiration_refresh: 14400000

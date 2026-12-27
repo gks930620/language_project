@@ -1,0 +1,450 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { callPublicApi } from "../lib/http.js";
+import { useEditorMode } from "./editorModeStore.js";
+import { EditButton } from "./EditorMode.jsx";
+import { ConfirmDialog } from "./ConfirmDialog.jsx";
+import { PART_OF_SPEECH } from "../constants/partOfSpeech.js";
+import { Alert } from "./ui/Alert.jsx";
+import { Button } from "./ui/Button.jsx";
+import { Card } from "./ui/Card.jsx";
+import { Field as UiField, Help, Input, Label, Select, Textarea } from "./ui/Field.jsx";
+
+/**
+ * [고치기] + 인라인 편집 패널 (작업자(AI)_문서/05 §15-4) — 모달이 아니라 그 블록 바로 아래로 펼쳐진다.
+ * 원본 블록은 위에 그대로 남는다 — 변경 전 값을 보면서 고친다.
+ *
+ * 한 화면에 편집 패널은 1개(§6-3): 모듈 레지스트리가 이전 패널(깨끗한 것)을 닫는다.
+ * dirty 취소는 ConfirmDialog. 밖 클릭으로 닫지 않는다 — [취소]·[✕]·ESC만(ESC는 [✕]와 같다).
+ * 떠나기 가드(§15-4 · 08 C-79): 고친 내용이 있는 동안 화면을 떠나려 하면(앱 안 이동 · 다른 블록의 [고치기])
+ * 같은 ConfirmDialog로 먼저 묻고, 새로고침 · 탭 닫기는 브라우저 경고를 띄운다.
+ *
+ * @param {(saved: object) => void} [onSaved] 저장 응답 — 화면이 그 값으로 즉시 갱신한다(A9)
+ */
+
+import { getCurrentClose, registerOpenPanel, requestLeave, setCurrentClose } from "./editorPanelStore.js";
+import { useEditorLeaveGuard } from "./useEditorLeaveGuard.js";
+
+/** kind → API 경로·필드 구성 (작업자(AI)_문서/04 §9) */
+const KINDS = {
+  kanji: {
+    endpoint: (id) => `/api/editor/kanji/${id}`,
+    toForm: (t) => ({
+      meaningKo: t.meaningKo ?? "",
+      onyomi: t.onyomi ?? "",
+      kunyomi: t.kunyomi ?? "",
+      words: (t.words ?? []).map((w) => ({ id: w.id, word: w.word ?? "", kana: w.kana ?? "", meaningKo: w.meaningKo ?? "" })),
+    }),
+    toPayload: (f) => ({
+      meaningKo: f.meaningKo.trim(),
+      onyomi: f.onyomi.trim() || null,
+      kunyomi: f.kunyomi.trim() || null,
+      words: f.words.map((w) => ({ id: w.id, word: w.word.trim(), kana: w.kana.trim() || null, meaningKo: w.meaningKo.trim() })),
+    }),
+    validate: (f) => {
+      if (!f.meaningKo.trim()) return "이 칸은 비울 수 없어요";
+      if (!f.onyomi.trim() && !f.kunyomi.trim()) return "음독과 훈독 중 하나는 있어야 해요";
+      return null;
+    },
+  },
+  grammar: {
+    endpoint: (id) => `/api/editor/grammar/${id}`,
+    toForm: (t) => ({
+      explanation: t.explanation ?? "",
+      examples: (t.examples ?? []).map((e) => ({ id: e.id, jp: e.jp ?? "", kana: e.kana ?? "", meaningKo: e.meaningKo ?? "" })),
+      rules: (t.rules ?? []).map((r) => ({ ...r })),
+    }),
+    toPayload: (f) => ({
+      explanation: f.explanation.trim(),
+      examples: f.examples.map((e) => ({ id: e.id, jp: e.jp.trim(), kana: e.kana.trim() || null, meaningKo: e.meaningKo.trim() })),
+      rules: f.rules.map((r) => ({
+        groupLabel: r.groupLabel.trim(),
+        pattern: r.pattern.trim(),
+        exampleBefore: r.exampleBefore.trim(),
+        exampleAfter: r.exampleAfter.trim(),
+      })),
+    }),
+    validate: (f) => {
+      if (!f.explanation.trim()) return "이 칸은 비울 수 없어요";
+      if (f.rules.some((r) => !r.groupLabel.trim() || !r.pattern.trim() || !r.exampleBefore.trim() || !r.exampleAfter.trim()))
+        return "활용표의 칸은 비울 수 없어요";
+      return null;
+    },
+  },
+  vocabulary: {
+    endpoint: (id) => `/api/editor/vocabulary/${id}`,
+    toForm: (t) => ({ meaningKo: t.meaningKo ?? "", kana: t.kana ?? "", partOfSpeech: t.partOfSpeech ?? "NOUN" }),
+    toPayload: (f) => ({ meaningKo: f.meaningKo.trim(), kana: f.kana.trim() || null, partOfSpeech: f.partOfSpeech }),
+    validate: (f) => (!f.meaningKo.trim() ? "이 칸은 비울 수 없어요" : null),
+  },
+  dialog: {
+    endpoint: (id) => `/api/editor/dialogs/${id}`,
+    toForm: (t) => ({
+      title: t.title ?? "",
+      lines: (t.lines ?? []).map((l) => ({ id: l.id, speaker: l.speaker ?? "", jp: l.jp ?? "", kana: l.kana ?? "", meaningKo: l.meaningKo ?? "" })),
+    }),
+    toPayload: (f) => ({
+      title: f.title.trim(),
+      lines: f.lines.map((l) => ({ id: l.id, speaker: l.speaker.trim(), jp: l.jp.trim(), kana: l.kana.trim() || null, meaningKo: l.meaningKo.trim() })),
+    }),
+    validate: (f) => (!f.title.trim() ? "이 칸은 비울 수 없어요" : null),
+  },
+};
+
+const FIELD_LABELS = {
+  meaningKo: "뜻",
+  onyomi: "음독",
+  kunyomi: "훈독",
+  kana: "읽기",
+  explanation: "설명",
+  title: "장면 제목",
+  partOfSpeech: "품사",
+};
+
+/** 저장 결과의 전 → 후 요약 (§6-8) — 바뀐 필드만 한 줄씩 */
+function buildDiff(kind, before, after) {
+  const lines = [];
+  const scalar = (key) => {
+    if ((before[key] ?? "") !== (after[key] ?? "")) {
+      lines.push(`${FIELD_LABELS[key] ?? key}: ${before[key] || "(없음)"} → ${after[key] || "(없음)"}`);
+    }
+  };
+  Object.keys(before).forEach((key) => {
+    const value = before[key];
+    if (Array.isArray(value)) {
+      if (key === "rules") {
+        if (JSON.stringify(value) !== JSON.stringify(after.rules)) {
+          lines.push(`활용표: ${value.length}행 → ${after.rules.length}행 (전체 교체)`);
+        }
+        return;
+      }
+      value.forEach((row, i) => {
+        Object.keys(row).forEach((k) => {
+          if (k === "id") return;
+          const next = after[key]?.[i]?.[k];
+          if ((row[k] ?? "") !== (next ?? "")) {
+            lines.push(`${FIELD_LABELS[k] ?? k} #${i + 1}: ${row[k] || "(없음)"} → ${next || "(없음)"}`);
+          }
+        });
+      });
+      return;
+    }
+    scalar(key);
+  });
+  return lines;
+}
+
+function Field({ id, label, value, onChange, area = false }) {
+  const Control = area ? Textarea : Input;
+  return (
+    <UiField>
+      <Label htmlFor={id}>{label}</Label>
+      <Control id={id} type={area ? undefined : "text"} value={value} onChange={(e) => onChange(e.target.value)} />
+    </UiField>
+  );
+}
+
+/**
+ * 패널이 열려 있는 동안(`active`) ESC를 [✕]와 같게 만든다 (작업자(AI)_문서/05 §15-4).
+ *   · 대화상자(`<dialog open>`)가 떠 있으면 그 ESC는 대화상자의 것이다 — 패널은 건드리지 않는다.
+ *   · IME 조합을 취소하는 ESC(`isComposing`)는 무시한다 — 일본어를 입력하다 패널이 닫히면 안 된다.
+ * `onEscape`는 렌더마다 바뀌어도 된다 — 리스너는 늘 마지막 것을 부른다.
+ */
+function usePanelEscape(active, onEscape) {
+  const latest = useRef(onEscape);
+  useEffect(() => {
+    latest.current = onEscape;
+  });
+
+  useEffect(() => {
+    if (!active) return undefined;
+    const onKeyDown = (event) => {
+      if (event.key !== "Escape" || event.isComposing) return;
+      if (document.querySelector("dialog[open]")) return;
+      latest.current();
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [active]);
+}
+
+export function EditorLauncher({ kind, target, title, onSaved }) {
+  const { enabled } = useEditorMode();
+  const [open, setOpen] = useState(false);
+  const [form, setForm] = useState(null);
+  const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState("");
+  const [confirmDiscard, setConfirmDiscard] = useState(false);
+  const [savedDiff, setSavedDiff] = useState(null);
+  const [copied, setCopied] = useState(false);
+
+  const spec = KINDS[kind];
+  const initial = useMemo(() => (target ? spec.toForm(target) : null), [target, spec]);
+
+  // 열려 있는 동안만 「고치는 중」으로 센다 — 닫히거나(저장·취소) 화면에서 사라지면 cleanup이 거둔다
+  useEffect(() => (open ? registerOpenPanel() : undefined), [open]);
+
+  const dirty = Boolean(open && form && JSON.stringify(form) !== JSON.stringify(initial));
+
+  // 보류된 이동 — 가로챈 이동(또는 다른 블록의 [고치기])을 들고 확인 대화상자를 띄운다.
+  // 패널 자신의 [취소]·[✕]는 보류된 이동이 없는 같은 대화상자다.
+  const pendingLeave = useRef(null);
+  // 저장이 성공한 순간부터는 잃을 것이 없다 — 가드의 effect cleanup은 다음 커밋에야 돌므로 그 사이의 이동은 여기서 그대로 보낸다.
+  const savedClean = useRef(false);
+  const holdLeave = useCallback((proceed) => {
+    if (savedClean.current) {
+      proceed();
+      return;
+    }
+    pendingLeave.current = proceed;
+    setConfirmDiscard(true);
+  }, []);
+  // dirty인 동안만 건다 — 편집 모드가 꺼진 환경은 패널을 열 수 없어 늘 꺼져 있다(A1)
+  useEditorLeaveGuard(dirty, holdLeave);
+
+  function closeClean() {
+    setOpen(false);
+    setForm(null);
+    if (getCurrentClose() === closeClean) setCurrentClose(null);
+  }
+
+  const requestClose = () => {
+    pendingLeave.current = null;
+    if (dirty) setConfirmDiscard(true);
+    else closeClean();
+  };
+
+  // 꺼진 환경은 패널을 열 수 없어(open이 늘 false) 리스너가 걸리지 않는다(A1)
+  usePanelEscape(open, requestClose);
+
+  if (!enabled) return null; // 꺼진 환경 — 흔적 0(A1)
+
+  const validationMessage = form ? spec.validate(form) : null;
+
+  // 다른 패널에 고친 내용이 있으면 그 패널의 확인을 먼저 거친다 — [버리기]면 그때 열린다
+  const openPanel = () => requestLeave(openNow);
+
+  const openNow = () => {
+    const previous = getCurrentClose();
+    if (previous && previous !== closeClean) previous();
+    setCurrentClose(closeClean);
+    savedClean.current = false;
+    setForm(spec.toForm(target));
+    setSavedDiff(null);
+    setSaveError("");
+    setOpen(true);
+  };
+
+  const save = async () => {
+    // 변경 없음 — 요청 없이 닫는다(A12)
+    if (!dirty) {
+      closeClean();
+      return;
+    }
+    if (validationMessage) return;
+    setSaving(true);
+    setSaveError("");
+    try {
+      const body = await callPublicApi(spec.endpoint(target.id), {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(spec.toPayload(form)),
+      });
+      const saved = body?.data ?? null;
+      const after = spec.toForm(saved ?? spec.toPayload(form));
+      setSavedDiff(buildDiff(kind, initial, after));
+      // 저장됐다 — 가드를 먼저 풀고 닫는다. 저장 중에 뜬 확인창(「버릴까요?」)은 물을 것이 없어졌으니 거둔다
+      savedClean.current = true;
+      const proceed = pendingLeave.current;
+      pendingLeave.current = null;
+      setConfirmDiscard(false);
+      closeClean();
+      // 응답이 진실이다(A9) — 화면은 요청값이 아니라 응답값으로 갱신한다. 가드가 풀린 뒤라 여기서 이동해도 걸리지 않는다
+      if (saved) onSaved?.(saved);
+      // 저장 중에 떠나려 했으면 그 이동을 이어서 실행한다(05 §15-4)
+      proceed?.();
+    } catch (e) {
+      setSaveError(
+        e?.status === 404
+          ? "이 항목을 찾을 수 없어요. 화면을 새로 고쳐 주세요"
+          : "저장하지 못했어요. 다시 시도해 주세요",
+      );
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const copySummary = async () => {
+    try {
+      await navigator.clipboard.writeText(`${title}\n${savedDiff.join("\n")}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // 복사 실패는 조용히 — 사용자가 드래그로 복사할 수 있다
+    }
+  };
+
+  const patch = (patchValue) => setForm((prev) => ({ ...prev, ...patchValue }));
+  const patchRow = (listKey, index, key, value) =>
+    setForm((prev) => ({
+      ...prev,
+      [listKey]: prev[listKey].map((row, i) => (i === index ? { ...row, [key]: value } : row)),
+    }));
+
+  return (
+    <>
+      <EditButton label={title} onClick={open ? requestClose : openPanel} />
+
+      {open && form && (
+        <Card className="editor-panel">
+          <div className="editor-panel-head">
+            <h3>{title}</h3>
+            <button aria-label="닫기" className="merge-close" type="button" onClick={requestClose}>
+              ✕
+            </button>
+          </div>
+
+          {saveError && (
+            <Alert role="alert" tone="err">
+              {saveError}
+            </Alert>
+          )}
+
+          {kind === "kanji" && (
+            <>
+              <Field id="ed-meaning" label="훈음(뜻)" value={form.meaningKo} onChange={(v) => patch({ meaningKo: v })} />
+              <Field id="ed-onyomi" label="음독" value={form.onyomi} onChange={(v) => patch({ onyomi: v })} />
+              <Field id="ed-kunyomi" label="훈독" value={form.kunyomi} onChange={(v) => patch({ kunyomi: v })} />
+              <div className="step-caption">예시 단어 (수정만 — 추가·삭제 없음)</div>
+              {form.words.map((word, i) => (
+                <div key={word.id} className="editor-row">
+                  <Field id={`ed-w-${i}`} label={`단어 #${i + 1}`} value={word.word} onChange={(v) => patchRow("words", i, "word", v)} />
+                  <Field id={`ed-wk-${i}`} label={`읽기 #${i + 1}`} value={word.kana} onChange={(v) => patchRow("words", i, "kana", v)} />
+                  <Field id={`ed-wm-${i}`} label={`뜻 #${i + 1}`} value={word.meaningKo} onChange={(v) => patchRow("words", i, "meaningKo", v)} />
+                </div>
+              ))}
+            </>
+          )}
+
+          {kind === "grammar" && (
+            <>
+              <Field area id="ed-exp" label="설명" value={form.explanation} onChange={(v) => patch({ explanation: v })} />
+              <div className="step-caption">예문 (수정만 — 추가·삭제 없음)</div>
+              {form.examples.map((example, i) => (
+                <div key={example.id} className="editor-row">
+                  <Field id={`ed-ej-${i}`} label={`원문 #${i + 1}`} value={example.jp} onChange={(v) => patchRow("examples", i, "jp", v)} />
+                  <Field id={`ed-ek-${i}`} label={`읽기 #${i + 1}`} value={example.kana} onChange={(v) => patchRow("examples", i, "kana", v)} />
+                  <Field id={`ed-em-${i}`} label={`뜻 #${i + 1}`} value={example.meaningKo} onChange={(v) => patchRow("examples", i, "meaningKo", v)} />
+                </div>
+              ))}
+              <div className="step-caption">활용표 (0~20행)</div>
+              {form.rules.map((rule, i) => (
+                <div key={i} className="editor-row">
+                  <Field id={`ed-rg-${i}`} label={`구분 #${i + 1}`} value={rule.groupLabel} onChange={(v) => patchRow("rules", i, "groupLabel", v)} />
+                  <Field id={`ed-rp-${i}`} label={`형태 #${i + 1}`} value={rule.pattern} onChange={(v) => patchRow("rules", i, "pattern", v)} />
+                  <Field id={`ed-rb-${i}`} label={`변환 전 #${i + 1}`} value={rule.exampleBefore} onChange={(v) => patchRow("rules", i, "exampleBefore", v)} />
+                  <Field id={`ed-ra-${i}`} label={`변환 후 #${i + 1}`} value={rule.exampleAfter} onChange={(v) => patchRow("rules", i, "exampleAfter", v)} />
+                  <Button size="sm" variant="ghost" onClick={() => patch({ rules: form.rules.filter((_, j) => j !== i) })}>
+                    행 삭제
+                  </Button>
+                </div>
+              ))}
+              <Button
+                disabled={form.rules.length >= 20}
+                size="sm"
+                variant="ghost"
+                onClick={() =>
+                  patch({ rules: [...form.rules, { groupLabel: "", pattern: "", exampleBefore: "", exampleAfter: "" }] })
+                }
+              >
+                + 행 추가
+              </Button>
+            </>
+          )}
+
+          {kind === "vocabulary" && (
+            <>
+              <Field id="ed-vm" label="뜻" value={form.meaningKo} onChange={(v) => patch({ meaningKo: v })} />
+              <Field id="ed-vk" label="읽기" value={form.kana} onChange={(v) => patch({ kana: v })} />
+              <UiField>
+                <Label htmlFor="ed-vp">품사</Label>
+                <Select id="ed-vp" value={form.partOfSpeech} onChange={(e) => patch({ partOfSpeech: e.target.value })}>
+                  {PART_OF_SPEECH.map((pos) => (
+                    <option key={pos.code} value={pos.code}>
+                      {pos.label}
+                    </option>
+                  ))}
+                </Select>
+              </UiField>
+            </>
+          )}
+
+          {kind === "dialog" && (
+            <>
+              <Field id="ed-dt" label="장면 제목" value={form.title} onChange={(v) => patch({ title: v })} />
+              <div className="step-caption">대사 (수정만 — 추가·삭제 없음)</div>
+              {form.lines.map((line, i) => (
+                <div key={line.id} className="editor-row">
+                  <Field id={`ed-ls-${i}`} label={`화자 #${i + 1}`} value={line.speaker} onChange={(v) => patchRow("lines", i, "speaker", v)} />
+                  <Field id={`ed-lj-${i}`} label={`원문 #${i + 1}`} value={line.jp} onChange={(v) => patchRow("lines", i, "jp", v)} />
+                  <Field id={`ed-lk-${i}`} label={`읽기 #${i + 1}`} value={line.kana} onChange={(v) => patchRow("lines", i, "kana", v)} />
+                  <Field id={`ed-lm-${i}`} label={`뜻 #${i + 1}`} value={line.meaningKo} onChange={(v) => patchRow("lines", i, "meaningKo", v)} />
+                </div>
+              ))}
+            </>
+          )}
+
+          {validationMessage && dirty && <Help error>{validationMessage}</Help>}
+
+          <div className="k-flex form-actions">
+            <Button disabled={saving || Boolean(validationMessage && dirty)} variant="primary" onClick={save}>
+              {saving ? "저장 중…" : "저장"}
+            </Button>
+            <Button variant="ghost" onClick={requestClose}>
+              취소
+            </Button>
+          </div>
+        </Card>
+      )}
+
+      {savedDiff && (
+        <Alert className="editor-saved" role="status" tone="ok">
+          {/* .k-alert 는 가로 flex 라 여러 블록은 한 겹으로 묶는다 */}
+          <div>
+          <p>저장했어요. 지금 실행 중인 서버에만 반영되며, 서버를 다시 시작하면 원래 내용으로 돌아갑니다.</p>
+          {savedDiff.length > 0 && <pre className="editor-diff">{savedDiff.join("\n")}</pre>}
+          <p>영구히 반영하려면 이 내용을 콘텐츠 원본에도 반영해야 해요.</p>
+          <span className="k-flex notice-actions">
+            <Button size="sm" variant="secondary" onClick={copySummary}>
+              {copied ? "복사했어요 ✓" : "요약 복사"}
+            </Button>
+            <Button size="sm" variant="ghost" onClick={() => setSavedDiff(null)}>
+              닫기
+            </Button>
+          </span>
+          </div>
+        </Alert>
+      )}
+
+      <ConfirmDialog
+        confirmLabel="버리기"
+        description="저장하지 않은 수정 내용이 사라져요."
+        open={confirmDiscard}
+        title="고친 내용을 버릴까요?"
+        onCancel={() => {
+          // 머문다 — 보류된 이동은 버린다(나중에 저절로 실행되지 않는다). 입력은 그대로다
+          pendingLeave.current = null;
+          setConfirmDiscard(false);
+        }}
+        onConfirm={() => {
+          const proceed = pendingLeave.current;
+          pendingLeave.current = null;
+          setConfirmDiscard(false);
+          closeClean();
+          // 가려던 곳으로 — 원본 함수로 그대로 실행한다(목적지 · push/replace · state)
+          proceed?.();
+          return { ok: true };
+        }}
+      />
+    </>
+  );
+}

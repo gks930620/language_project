@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-27",
+  "words": [
+    {
+      "headword": "restoration",
+      "pos": "n.",
+      "ko": "복원, 복구",
+      "example_en": "The restoration of the historic theater took nearly four years.",
+      "example_ko": "그 역사적인 극장의 복원에는 거의 4년이 걸렸다.",
+      "collocations": [
+        "restoration work",
+        "undergo restoration"
+      ],
+      "note": "restore(원래 상태로 되돌리다)의 명사형. 건물·그림뿐 아니라 '전력 복구(restoration of power)', '질서 회복(restoration of order)'처럼 원상태로 돌아가는 모든 것에 쓴다.",
+      "family": [
+        {
+          "word": "restore",
+          "pos": "v.",
+          "ko": "복원하다, 회복시키다"
+        },
+        {
+          "word": "restorer",
+          "pos": "n.",
+          "ko": "복원가"
+        }
+      ],
+      "related": [
+        {
+          "word": "renovation",
+          "ko": "개조, 보수",
+          "note": "restoration은 '옛 모습 그대로' 되돌리기, renovation은 '새롭게(nov-)' 고치기 — 방향이 반대다"
+        }
+      ]
+    },
+    {
+      "headword": "varnish",
+      "pos": "n.",
+      "ko": "바니시, 광택제",
+      "example_en": "A fresh coat of varnish will protect the wooden floor from moisture.",
+      "example_ko": "바니시를 새로 한 겹 칠하면 나무 바닥을 습기로부터 보호할 수 있다.",
+      "collocations": [
+        "a coat of varnish",
+        "apply varnish"
+      ],
+      "note": "가구에 바르는 '니스'가 바로 이 단어다(varnish → 일본어 와니스 → 니스). 겉을 번지르르하게 덮는다는 데서 unvarnished truth는 '꾸밈없는 진실'이 된다.",
+      "family": [
+        {
+          "word": "unvarnished",
+          "pos": "a.",
+          "ko": "꾸밈없는, 있는 그대로의"
+        }
+      ]
+    },
+    {
+      "headword": "pigment",
+      "pos": "n.",
+      "ko": "안료, 색소",
+      "example_en": "Researchers analyzed the pigment to determine when the mural was painted.",
+      "example_ko": "연구자들은 그 벽화가 언제 그려졌는지 밝히기 위해 안료를 분석했다.",
+      "collocations": [
+        "natural pigment",
+        "skin pigment"
+      ],
+      "note": "어원: 라틴어 pingere(그리다) — paint·picture와 한 뿌리다. 물감의 '안료'와 피부·식물의 '색소'를 모두 가리킨다.",
+      "family": [
+        {
+          "word": "pigmentation",
+          "pos": "n.",
+          "ko": "색소 침착, 착색"
+        }
+      ],
+      "related": [
+        {
+          "word": "dye",
+          "ko": "염료",
+          "note": "dye는 액체에 녹아 천 속으로 스며들고, pigment는 녹지 않는 가루로 표면에 얹힌다"
+        }
+      ]
+    },
+    {
+      "headword": "masterpiece",
+      "pos": "n.",
+      "ko": "걸작, 명작",
+      "example_en": "The museum borrowed several masterpieces from private collectors for the exhibition.",
+      "example_ko": "그 미술관은 전시를 위해 개인 수집가들에게서 걸작 여러 점을 빌려 왔다.",
+      "collocations": [
+        "a literary masterpiece",
+        "a masterpiece of design"
+      ],
+      "note": "master(장인)+piece(작품) — 중세 길드에서 직인이 '장인' 자격을 인정받으려고 제출하던 작품에서 나온 말이다.",
+      "related": [
+        {
+          "word": "masterful",
+          "ko": "능수능란한; 위풍당당한",
+          "note": "masterpiece를 만드는 솜씨를 묘사하는 형용사 — a masterful performance(거장다운 공연)"
+        }
+      ]
+    },
+    {
+      "headword": "discolor",
+      "pos": "v.",
+      "ko": "변색되다, 변색시키다",
+      "example_en": "Direct sunlight may discolor the fabric over time.",
+      "example_ko": "직사광선은 시간이 지나면서 천을 변색시킬 수 있다.",
+      "collocations": [
+        "discolored teeth",
+        "discolor the fabric"
+      ],
+      "note": "dis-(벗어나)+color — 단순히 색이 '바뀌는' 것이 아니라 얼룩지거나 누렇게 '나빠지는' 변화에만 쓴다. 머리 염색 같은 의도적 변화에는 쓰지 않는다.",
+      "family": [
+        {
+          "word": "discoloration",
+          "pos": "n.",
+          "ko": "변색, 얼룩"
+        }
+      ],
+      "related": [
+        {
+          "word": "fade",
+          "ko": "바래다",
+          "note": "fade는 색이 옅어지는 것, discolor는 다른 색으로 보기 싫게 변하는 것"
+        }
+      ]
+    },
+    {
+      "headword": "alteration",
+      "pos": "n.",
+      "ko": "변경, 고침; 옷 수선",
+      "example_en": "Any alteration to the contract must be approved by both parties.",
+      "example_ko": "계약서의 어떤 변경도 양측의 승인을 받아야 한다.",
+      "collocations": [
+        "make an alteration",
+        "a minor alteration"
+      ],
+      "note": "alter-는 라틴어로 '다른 (하나)' — 다르게 만드는 것이 alteration이다. alter ego(또 다른 자아)도 같은 뿌리. 복수형 alterations는 '옷 수선'으로 토익에 나온다.",
+      "family": [
+        {
+          "word": "alter",
+          "pos": "v.",
+          "ko": "바꾸다, 고치다"
+        },
+        {
+          "word": "unaltered",
+          "pos": "a.",
+          "ko": "바뀌지 않은"
+        }
+      ],
+      "related": [
+        {
+          "word": "alternation",
+          "ko": "교대, 번갈아 일어남",
+          "note": "n 하나 차이 — alternate(번갈아 하다)의 명사형이라 '변경'이 아니다"
+        },
+        {
+          "word": "altercation",
+          "ko": "언쟁, 다툼",
+          "note": "c가 끼면 '말다툼' — 철자가 비슷해 독해에서 자주 헷갈린다"
+        }
+      ]
+    },
+    {
+      "headword": "embellish",
+      "pos": "v.",
+      "ko": "꾸미다, 장식하다; (이야기를) 과장해 덧붙이다",
+      "example_en": "The candidate admitted that he had embellished his resume.",
+      "example_ko": "그 지원자는 자신의 이력서를 부풀렸다고 인정했다.",
+      "collocations": [
+        "embellish a story",
+        "be embellished with"
+      ],
+      "note": "em-(만들다)+bell(아름다운, 프랑스어 belle) — 예쁘게 만들다. 물건에 쓰면 '장식하다', 이야기·이력서에 쓰면 '사실을 보태 부풀리다'가 된다.",
+      "family": [
+        {
+          "word": "embellishment",
+          "pos": "n.",
+          "ko": "장식; 과장, 윤색"
+        }
+      ],
+      "related": [
+        {
+          "word": "fabricate",
+          "ko": "날조하다",
+          "note": "embellish는 사실에 살을 붙이는 것, fabricate는 없는 것을 통째로 지어내는 것"
+        }
+      ]
+    },
+    {
+      "headword": "predecessor",
+      "pos": "n.",
+      "ko": "전임자; 이전 모델",
+      "example_en": "The new model consumes 20 percent less power than its predecessor.",
+      "example_ko": "신형 모델은 이전 모델보다 전력을 20퍼센트 적게 소비한다.",
+      "collocations": [
+        "immediate predecessor",
+        "unlike its predecessor"
+      ],
+      "note": "pre-(먼저)+de-(떨어져)+cess(가다) — '먼저 떠나간 사람'. 사람만이 아니라 제품의 '이전 버전'에도 쓰여 신제품 기사에 자주 나온다.",
+      "related": [
+        {
+          "word": "successor",
+          "ko": "후임자, 후속 모델",
+          "note": "정반대 짝 — suc-(뒤따라)+cess(가다), 뒤를 이어 오는 사람"
+        },
+        {
+          "word": "precursor",
+          "ko": "전조, 선구자",
+          "note": "predecessor는 같은 자리의 앞사람, precursor는 뒤에 올 것을 예고하는 존재"
+        }
+      ]
+    },
+    {
+      "headword": "unobtrusive",
+      "pos": "a.",
+      "ko": "눈에 띄지 않는, 거슬리지 않는",
+      "example_en": "The hotel staff were attentive yet unobtrusive throughout our stay.",
+      "example_ko": "호텔 직원들은 우리가 머무는 내내 세심하면서도 부담스럽지 않았다.",
+      "collocations": [
+        "an unobtrusive design",
+        "unobtrusive service"
+      ],
+      "note": "ob-(앞으로)+trus(밀다) — 눈앞으로 '들이밀지' 않는. intrusion(안으로 밀고 들어옴=침입)과 같은 뿌리다. '존재감이 없다'가 아니라 '방해되지 않아 좋다'는 칭찬의 뉘앙스.",
+      "family": [
+        {
+          "word": "obtrusive",
+          "pos": "a.",
+          "ko": "눈에 거슬리는, 지나치게 두드러지는"
+        },
+        {
+          "word": "unobtrusively",
+          "pos": "ad.",
+          "ko": "눈에 띄지 않게"
+        }
+      ]
+    },
+    {
+      "headword": "reverence",
+      "pos": "n.",
+      "ko": "경외심, 숭상",
+      "example_en": "The local people speak of the mountain with deep reverence.",
+      "example_ko": "지역 주민들은 그 산에 대해 깊은 경외심을 담아 말한다.",
+      "collocations": [
+        "reverence for tradition",
+        "with reverence"
+      ],
+      "note": "respect보다 한 단계 높은, 두려움이 섞인 존경 — 신성한 것·전통·위대한 인물에 쓴다. 직장 상사에 대한 존중에 쓰면 과하게 들린다.",
+      "family": [
+        {
+          "word": "revere",
+          "pos": "v.",
+          "ko": "숭배하다, 경외하다"
+        },
+        {
+          "word": "reverent",
+          "pos": "a.",
+          "ko": "경건한"
+        },
+        {
+          "word": "irreverent",
+          "pos": "a.",
+          "ko": "불손한, 권위를 우습게 여기는"
+        }
+      ],
+      "related": [
+        {
+          "word": "relevance",
+          "ko": "관련성",
+          "note": "r과 l의 위치가 달라 듣기에서 헷갈린다 — relevant(관련 있는)의 명사형"
+        }
+      ]
+    },
+    {
+      "headword": "deface",
+      "pos": "v.",
+      "ko": "(겉면을) 훼손하다",
+      "example_en": "Vandals defaced the monument with spray paint overnight.",
+      "example_ko": "파손범들이 밤사이 스프레이 페인트로 그 기념물을 훼손했다.",
+      "collocations": [
+        "deface a monument",
+        "deface public property"
+      ],
+      "note": "de-(망가뜨려)+face(얼굴, 표면) — 물건의 '얼굴'을 망치는 것. 낙서·긁힘처럼 겉모습을 고의로 더럽히는 경우에 쓰고, 구조가 부서지는 damage와 구별된다.",
+      "family": [
+        {
+          "word": "defacement",
+          "pos": "n.",
+          "ko": "외관 훼손"
+        }
+      ],
+      "related": [
+        {
+          "word": "efface",
+          "ko": "지우다, 없애다",
+          "note": "ef-(밖으로) — 표면에서 흔적을 지워 없앤다. self-effacing은 자신을 지우는 듯 '나서지 않는, 겸손한'"
+        }
+      ]
+    },
+    {
+      "headword": "meddle",
+      "pos": "v.",
+      "ko": "참견하다, 함부로 손대다",
+      "example_en": "The minister was accused of meddling in the central bank's decisions.",
+      "example_ko": "그 장관은 중앙은행의 결정에 간섭했다는 비난을 받았다.",
+      "collocations": [
+        "meddle in politics",
+        "meddle with"
+      ],
+      "note": "mix와 먼 친척뻘인 말로, 남의 일에 '섞여 드는' 것. meddle in은 남의 일에 참견하다, meddle with는 물건을 함부로 만지다 — 전치사로 뜻이 갈린다.",
+      "family": [
+        {
+          "word": "meddlesome",
+          "pos": "a.",
+          "ko": "참견하기 좋아하는"
+        }
+      ],
+      "related": [
+        {
+          "word": "intervene",
+          "ko": "개입하다",
+          "note": "intervene은 중립적이거나 긍정적인 개입, meddle은 자격 없이 끼어드는 부정적 간섭"
+        }
+      ]
+    },
+    {
+      "headword": "compromise",
+      "pos": "v.",
+      "ko": "타협하다; (안전·품질을) 해치다",
+      "example_en": "The company insists that lower costs will not compromise product safety.",
+      "example_ko": "그 회사는 비용 절감이 제품 안전을 해치지 않을 것이라고 주장한다.",
+      "collocations": [
+        "reach a compromise",
+        "compromise safety",
+        "compromise on price"
+      ],
+      "note": "뜻이 둘로 갈린다 — 목적어 없이 쓰면 '타협하다', safety·quality·security를 목적어로 받으면 '해치다, 위태롭게 하다'. 토익·뉴스에서는 두 번째 뜻이 함정이다.",
+      "family": [
+        {
+          "word": "compromised",
+          "pos": "a.",
+          "ko": "손상된, (보안이) 뚫린 — '타협된'이 아님에 주의"
+        },
+        {
+          "word": "uncompromising",
+          "pos": "a.",
+          "ko": "타협하지 않는, 단호한"
+        }
+      ]
+    },
+    {
+      "headword": "refrain",
+      "pos": "v.",
+      "ko": "삼가다, 자제하다",
+      "example_en": "Visitors are asked to refrain from using flash photography in the gallery.",
+      "example_ko": "방문객들은 전시실에서 플래시 촬영을 삼가 주시기 바랍니다.",
+      "collocations": [
+        "refrain from smoking",
+        "kindly refrain from"
+      ],
+      "note": "항상 refrain from -ing 꼴로 쓴다. 'Please don't ~'를 공손하게 바꾼 안내문 표현의 대표. 명사 refrain은 어원이 다른 별개의 말로 '(노래의) 후렴, 되풀이되는 말'이다.",
+      "related": [
+        {
+          "word": "restrain",
+          "ko": "제지하다, 억누르다",
+          "note": "refrain은 스스로 참는 자동사, restrain은 남이나 감정을 붙잡아 막는 타동사"
+        }
+      ]
+    },
+    {
+      "headword": "preside",
+      "pos": "v.",
+      "ko": "(회의·행사를) 주재하다",
+      "example_en": "The vice chair will preside over the meeting in her absence.",
+      "example_ko": "그 사람이 없는 동안에는 부의장이 회의를 주재할 것이다.",
+      "collocations": [
+        "preside over a meeting",
+        "the presiding judge"
+      ],
+      "note": "pre-(앞에)+sid(앉다) — 맨 앞자리에 앉아 이끄는 것. 그렇게 앞에 앉은 사람이 president다. '~을 주재하다'는 반드시 over와 함께 쓴다.",
+      "family": [
+        {
+          "word": "president",
+          "pos": "n.",
+          "ko": "대통령; 회장, 의장"
+        },
+        {
+          "word": "presidency",
+          "pos": "n.",
+          "ko": "대통령직, 회장직"
+        }
+      ],
+      "related": [
+        {
+          "word": "reside",
+          "ko": "거주하다",
+          "note": "같은 뿌리 sid(앉다)지만 re-(뒤에) — 눌러앉아 사는 것"
+        }
+      ]
+    }
+  ]
+}

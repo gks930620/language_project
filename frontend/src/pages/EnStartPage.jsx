@@ -1,0 +1,86 @@
+import { Link, useNavigate } from "react-router-dom";
+import { ApiErrorCard } from "../components/StateCards.jsx";
+import { useApiQuery } from "../hooks/useApiQuery.js";
+import { canDoChoices, sideChoices } from "../lib/enStart.js";
+import { Card } from "../components/ui/Card.jsx";
+
+/**
+ * 영어 자가진단 `/en/start` (작업자(AI)_문서/06 §11-12) — **진단이 아니라 자기 선택**이다.
+ * 문제도 채점도 정답도 없다: 지금 상태에 가장 가까운 문장을 고르면 그 코스로 간다.
+ * 결과는 저장하지 않는다(08 F-21 — 일본어 진단과 같은 판정).
+ *
+ * 화면에 레벨을 쓰지 않는다 — 코스명이 곧 단계 이름이다(작업자(AI)_문서/05 §16-2).
+ */
+export function EnStartPage() {
+  const { data, loading, error, reload } = useApiQuery("/api/en/courses");
+  const navigate = useNavigate();
+  const choices = canDoChoices(data);
+  const sides = sideChoices(data);
+  const basicGrammar = sides.find((choice) => choice.levelCode === "EBG") ?? null;
+
+  const renderChoices = (list) => (
+    <div className="en-choices">
+      {list.map((choice) => (
+        <button
+          key={choice.courseId}
+          className="en-choice"
+          type="button"
+          onClick={() => navigate(`/en/courses/${choice.courseId}`)}
+        >
+          <span className="en-choice-course">{choice.title}</span>
+          <span className="en-choice-line">{choice.sentence}</span>
+        </button>
+      ))}
+    </div>
+  );
+
+  return (
+    <section>
+      <div className="k-flex page-header">
+        <div aria-hidden="true" className="k-avatar page-avatar">
+          EN
+        </div>
+        <div className="page-head-text">
+          <h1 className="k-page-title">지금 영어로 어디까지 되나요?</h1>
+          <p className="k-page-desc">가장 가까운 문장을 고르면 그 코스로 데려다 드려요</p>
+        </div>
+      </div>
+
+      {loading && (
+        <div aria-hidden="true">
+          {Array.from({ length: 5 }, (_, i) => (
+            <div key={i} className="k-skeleton sk-row" />
+          ))}
+        </div>
+      )}
+      {!loading && error && <ApiErrorCard onRetry={reload} />}
+
+      {!loading && !error && (
+        <Card>
+          {/* 곁길이 있을 때만 머리글 둘 — 머리글 하나짜리 목록은 군더더기다(05 §19-6 · §16-7) */}
+          {sides.length > 0 ? (
+            <>
+              <h2 className="en-choice-group-title">기초부터 다시</h2>
+              {renderChoices(sides)}
+              <h2 className="en-choice-group-title">본 코스</h2>
+              {renderChoices(choices)}
+            </>
+          ) : (
+            renderChoices(choices)
+          )}
+          {/* 가리킬 곳(기본 문법)이 없으면 줄째 없다 */}
+          {basicGrammar && (
+            <p className="en-start-hint">
+              잘 모르겠으면{" "}
+              <Link className="text-link" to={`/en/courses/${basicGrammar.courseId}`}>
+                {basicGrammar.title}
+              </Link>
+              부터 가볍게 시작해 보세요.
+            </p>
+          )}
+          <p className="en-start-note">채점하지 않아요 — 결과는 저장되지 않아요.</p>
+        </Card>
+      )}
+    </section>
+  );
+}

@@ -1,0 +1,6575 @@
+{
+  "schema_version": 2,
+  "words": {
+    "resistance": {
+      "added_on": "2026-07-23"
+    },
+    "pathogen": {
+      "added_on": "2026-07-23"
+    },
+    "antibiotic": {
+      "added_on": "2026-07-23"
+    },
+    "potent": {
+      "added_on": "2026-07-23"
+    },
+    "deter": {
+      "added_on": "2026-07-23"
+    },
+    "oversight": {
+      "added_on": "2026-07-23"
+    },
+    "yield": {
+      "added_on": "2026-07-23"
+    },
+    "compound": {
+      "added_on": "2026-07-23"
+    },
+    "precipitous": {
+      "added_on": "2026-07-23"
+    },
+    "retreat": {
+      "added_on": "2026-07-23"
+    },
+    "persist": {
+      "added_on": "2026-07-23"
+    },
+    "accelerate": {
+      "added_on": "2026-07-23"
+    },
+    "dismiss": {
+      "added_on": "2026-07-23"
+    },
+    "incentive": {
+      "added_on": "2026-07-23"
+    },
+    "coordinate": {
+      "added_on": "2026-07-23"
+    },
+    "curb": {
+      "added_on": "2026-07-24"
+    },
+    "recession": {
+      "added_on": "2026-07-24"
+    },
+    "volatile": {
+      "added_on": "2026-07-24"
+    },
+    "surge": {
+      "added_on": "2026-07-24"
+    },
+    "monetary": {
+      "added_on": "2026-07-24"
+    },
+    "stimulus": {
+      "added_on": "2026-07-24"
+    },
+    "fiscal": {
+      "added_on": "2026-07-24"
+    },
+    "rationale": {
+      "added_on": "2026-07-24"
+    },
+    "imperative": {
+      "added_on": "2026-07-24"
+    },
+    "precarious": {
+      "added_on": "2026-07-24"
+    },
+    "stifle": {
+      "added_on": "2026-07-24"
+    },
+    "exert": {
+      "added_on": "2026-07-24"
+    },
+    "contend": {
+      "added_on": "2026-07-24"
+    },
+    "considerable": {
+      "added_on": "2026-07-24"
+    },
+    "abrupt": {
+      "added_on": "2026-07-24"
+    },
+    "mitigation": {
+      "added_on": "2026-07-25"
+    },
+    "adaptation": {
+      "added_on": "2026-07-25"
+    },
+    "emission": {
+      "added_on": "2026-07-25"
+    },
+    "vulnerable": {
+      "added_on": "2026-07-25"
+    },
+    "pledge": {
+      "added_on": "2026-07-25"
+    },
+    "materialize": {
+      "added_on": "2026-07-25"
+    },
+    "disbursement": {
+      "added_on": "2026-07-25"
+    },
+    "rhetoric": {
+      "added_on": "2026-07-25"
+    },
+    "defer": {
+      "added_on": "2026-07-25"
+    },
+    "brace": {
+      "added_on": "2026-07-25"
+    },
+    "reluctant": {
+      "added_on": "2026-07-25"
+    },
+    "grant": {
+      "added_on": "2026-07-25"
+    },
+    "substantial": {
+      "added_on": "2026-07-25"
+    },
+    "offset": {
+      "added_on": "2026-07-25"
+    },
+    "undermine": {
+      "added_on": "2026-07-25"
+    },
+    "amplify": {
+      "added_on": "2026-07-26"
+    },
+    "inflammatory": {
+      "added_on": "2026-07-26"
+    },
+    "opaque": {
+      "added_on": "2026-07-26"
+    },
+    "entrench": {
+      "added_on": "2026-07-26"
+    },
+    "disclose": {
+      "added_on": "2026-07-26"
+    },
+    "compel": {
+      "added_on": "2026-07-26"
+    },
+    "discretion": {
+      "added_on": "2026-07-26"
+    },
+    "scrutiny": {
+      "added_on": "2026-07-26"
+    },
+    "untenable": {
+      "added_on": "2026-07-26"
+    },
+    "sweeping": {
+      "added_on": "2026-07-26"
+    },
+    "inadvertently": {
+      "added_on": "2026-07-26"
+    },
+    "plausible": {
+      "added_on": "2026-07-26"
+    },
+    "discrepancy": {
+      "added_on": "2026-07-26"
+    },
+    "lucrative": {
+      "added_on": "2026-07-26"
+    },
+    "tentative": {
+      "added_on": "2026-07-26"
+    },
+    "ordinance": {
+      "added_on": "2026-07-27"
+    },
+    "proponent": {
+      "added_on": "2026-07-27"
+    },
+    "incumbent": {
+      "added_on": "2026-07-27"
+    },
+    "windfall": {
+      "added_on": "2026-07-27"
+    },
+    "tenant": {
+      "added_on": "2026-07-27"
+    },
+    "displacement": {
+      "added_on": "2026-07-27"
+    },
+    "contentious": {
+      "added_on": "2026-07-27"
+    },
+    "abolish": {
+      "added_on": "2026-07-27"
+    },
+    "panacea": {
+      "added_on": "2026-07-27"
+    },
+    "sprawl": {
+      "added_on": "2026-07-27"
+    },
+    "chronic": {
+      "added_on": "2026-07-27"
+    },
+    "cumulative": {
+      "added_on": "2026-07-27"
+    },
+    "streamline": {
+      "added_on": "2026-07-27"
+    },
+    "subsidize": {
+      "added_on": "2026-07-27"
+    },
+    "deteriorate": {
+      "added_on": "2026-07-27"
+    },
+    "custodian": {
+      "added_on": "2026-07-28"
+    },
+    "antiquity": {
+      "added_on": "2026-07-28"
+    },
+    "loot": {
+      "added_on": "2026-07-28"
+    },
+    "restitution": {
+      "added_on": "2026-07-28"
+    },
+    "provenance": {
+      "added_on": "2026-07-28"
+    },
+    "heritage": {
+      "added_on": "2026-07-28"
+    },
+    "concession": {
+      "added_on": "2026-07-28"
+    },
+    "legitimacy": {
+      "added_on": "2026-07-28"
+    },
+    "erode": {
+      "added_on": "2026-07-28"
+    },
+    "tangible": {
+      "added_on": "2026-07-28"
+    },
+    "disinterested": {
+      "added_on": "2026-07-28"
+    },
+    "overstate": {
+      "added_on": "2026-07-28"
+    },
+    "arbitrary": {
+      "added_on": "2026-07-28"
+    },
+    "inherent": {
+      "added_on": "2026-07-28"
+    },
+    "deliberate": {
+      "added_on": "2026-07-28"
+    },
+    "extract": {
+      "added_on": "2026-07-29"
+    },
+    "deplete": {
+      "added_on": "2026-07-29"
+    },
+    "terrestrial": {
+      "added_on": "2026-07-29"
+    },
+    "habitat": {
+      "added_on": "2026-07-29"
+    },
+    "sediment": {
+      "added_on": "2026-07-29"
+    },
+    "smother": {
+      "added_on": "2026-07-29"
+    },
+    "supplant": {
+      "added_on": "2026-07-29"
+    },
+    "loophole": {
+      "added_on": "2026-07-29"
+    },
+    "invoke": {
+      "added_on": "2026-07-29"
+    },
+    "moratorium": {
+      "added_on": "2026-07-29"
+    },
+    "curtail": {
+      "added_on": "2026-07-29"
+    },
+    "stringent": {
+      "added_on": "2026-07-29"
+    },
+    "mandate": {
+      "added_on": "2026-07-29"
+    },
+    "waive": {
+      "added_on": "2026-07-29"
+    },
+    "adjacent": {
+      "added_on": "2026-07-29"
+    },
+    "debris": {
+      "added_on": "2026-07-30"
+    },
+    "defunct": {
+      "added_on": "2026-07-30"
+    },
+    "negligible": {
+      "added_on": "2026-07-30"
+    },
+    "congestion": {
+      "added_on": "2026-07-30"
+    },
+    "cascade": {
+      "added_on": "2026-07-30"
+    },
+    "liability": {
+      "added_on": "2026-07-30"
+    },
+    "jurisdiction": {
+      "added_on": "2026-07-30"
+    },
+    "stewardship": {
+      "added_on": "2026-07-30"
+    },
+    "salvage": {
+      "added_on": "2026-07-30"
+    },
+    "proliferation": {
+      "added_on": "2026-07-30"
+    },
+    "prohibitive": {
+      "added_on": "2026-07-30"
+    },
+    "unilateral": {
+      "added_on": "2026-07-30"
+    },
+    "compliance": {
+      "added_on": "2026-07-30"
+    },
+    "feasible": {
+      "added_on": "2026-07-30"
+    },
+    "endorse": {
+      "added_on": "2026-07-30"
+    },
+    "additive": {
+      "added_on": "2026-07-31"
+    },
+    "palatable": {
+      "added_on": "2026-07-31"
+    },
+    "reformulate": {
+      "added_on": "2026-07-31"
+    },
+    "levy": {
+      "added_on": "2026-07-31"
+    },
+    "prevalence": {
+      "added_on": "2026-07-31"
+    },
+    "confound": {
+      "added_on": "2026-07-31"
+    },
+    "culprit": {
+      "added_on": "2026-07-31"
+    },
+    "paternalistic": {
+      "added_on": "2026-07-31"
+    },
+    "regressive": {
+      "added_on": "2026-07-31"
+    },
+    "staple": {
+      "added_on": "2026-07-31"
+    },
+    "inconclusive": {
+      "added_on": "2026-07-31"
+    },
+    "backlash": {
+      "added_on": "2026-07-31"
+    },
+    "ubiquitous": {
+      "added_on": "2026-07-31"
+    },
+    "overhaul": {
+      "added_on": "2026-07-31"
+    },
+    "outweigh": {
+      "added_on": "2026-07-31"
+    },
+    "premise": {
+      "added_on": "2026-08-01"
+    },
+    "indiscriminate": {
+      "added_on": "2026-08-01"
+    },
+    "wary": {
+      "added_on": "2026-08-01"
+    },
+    "augment": {
+      "added_on": "2026-08-01"
+    },
+    "diminish": {
+      "added_on": "2026-08-01"
+    },
+    "curate": {
+      "added_on": "2026-08-01"
+    },
+    "circumvent": {
+      "added_on": "2026-08-01"
+    },
+    "consensus": {
+      "added_on": "2026-08-01"
+    },
+    "exhaustion": {
+      "added_on": "2026-08-01"
+    },
+    "proprietary": {
+      "added_on": "2026-08-01"
+    },
+    "compensate": {
+      "added_on": "2026-08-01"
+    },
+    "prone": {
+      "added_on": "2026-08-01"
+    },
+    "redundant": {
+      "added_on": "2026-08-01"
+    },
+    "threshold": {
+      "added_on": "2026-08-01"
+    },
+    "reconcile": {
+      "added_on": "2026-08-01"
+    },
+    "demographic": {
+      "added_on": "2026-08-02"
+    },
+    "longevity": {
+      "added_on": "2026-08-02"
+    },
+    "solvency": {
+      "added_on": "2026-08-02"
+    },
+    "entitlement": {
+      "added_on": "2026-08-02"
+    },
+    "austerity": {
+      "added_on": "2026-08-02"
+    },
+    "cohort": {
+      "added_on": "2026-08-02"
+    },
+    "accrue": {
+      "added_on": "2026-08-02"
+    },
+    "shortfall": {
+      "added_on": "2026-08-02"
+    },
+    "dwindle": {
+      "added_on": "2026-08-02"
+    },
+    "onerous": {
+      "added_on": "2026-08-02"
+    },
+    "viable": {
+      "added_on": "2026-08-02"
+    },
+    "abate": {
+      "added_on": "2026-08-02"
+    },
+    "discern": {
+      "added_on": "2026-08-02"
+    },
+    "imminent": {
+      "added_on": "2026-08-02"
+    },
+    "lapse": {
+      "added_on": "2026-08-02"
+    },
+    "severance": {
+      "added_on": "2026-08-03"
+    },
+    "payroll": {
+      "added_on": "2026-08-03"
+    },
+    "contractor": {
+      "added_on": "2026-08-03"
+    },
+    "rebut": {
+      "added_on": "2026-08-03"
+    },
+    "presumption": {
+      "added_on": "2026-08-03"
+    },
+    "remuneration": {
+      "added_on": "2026-08-03"
+    },
+    "bargain": {
+      "added_on": "2026-08-03"
+    },
+    "arbitration": {
+      "added_on": "2026-08-03"
+    },
+    "grievance": {
+      "added_on": "2026-08-03"
+    },
+    "reinstate": {
+      "added_on": "2026-08-03"
+    },
+    "wholesale": {
+      "added_on": "2026-08-03"
+    },
+    "slash": {
+      "added_on": "2026-08-03"
+    },
+    "gravitate": {
+      "added_on": "2026-08-03"
+    },
+    "advocate": {
+      "added_on": "2026-08-03"
+    },
+    "ostensible": {
+      "added_on": "2026-08-03"
+    },
+    "influx": {
+      "added_on": "2026-08-04"
+    },
+    "exodus": {
+      "added_on": "2026-08-04"
+    },
+    "gentrification": {
+      "added_on": "2026-08-04"
+    },
+    "saturation": {
+      "added_on": "2026-08-04"
+    },
+    "amenity": {
+      "added_on": "2026-08-04"
+    },
+    "lodging": {
+      "added_on": "2026-08-04"
+    },
+    "surcharge": {
+      "added_on": "2026-08-04"
+    },
+    "revitalize": {
+      "added_on": "2026-08-04"
+    },
+    "dilapidated": {
+      "added_on": "2026-08-04"
+    },
+    "peripheral": {
+      "added_on": "2026-08-04"
+    },
+    "culminate": {
+      "added_on": "2026-08-04"
+    },
+    "forfeit": {
+      "added_on": "2026-08-04"
+    },
+    "warrant": {
+      "added_on": "2026-08-04"
+    },
+    "concede": {
+      "added_on": "2026-08-04"
+    },
+    "provisional": {
+      "added_on": "2026-08-04"
+    },
+    "aquifer": {
+      "added_on": "2026-08-05"
+    },
+    "replenish": {
+      "added_on": "2026-08-05"
+    },
+    "irrigation": {
+      "added_on": "2026-08-05"
+    },
+    "inexhaustible": {
+      "added_on": "2026-08-05"
+    },
+    "subsidence": {
+      "added_on": "2026-08-05"
+    },
+    "quota": {
+      "added_on": "2026-08-05"
+    },
+    "allocation": {
+      "added_on": "2026-08-05"
+    },
+    "arable": {
+      "added_on": "2026-08-05"
+    },
+    "scarcity": {
+      "added_on": "2026-08-05"
+    },
+    "punitive": {
+      "added_on": "2026-08-05"
+    },
+    "daunting": {
+      "added_on": "2026-08-05"
+    },
+    "disproportionate": {
+      "added_on": "2026-08-05"
+    },
+    "stipulate": {
+      "added_on": "2026-08-05"
+    },
+    "contingent": {
+      "added_on": "2026-08-05"
+    },
+    "expedite": {
+      "added_on": "2026-08-05"
+    },
+    "transmission": {
+      "added_on": "2026-08-06"
+    },
+    "intermittent": {
+      "added_on": "2026-08-06"
+    },
+    "backlog": {
+      "added_on": "2026-08-06"
+    },
+    "obsolete": {
+      "added_on": "2026-08-06"
+    },
+    "retrofit": {
+      "added_on": "2026-08-06"
+    },
+    "utility": {
+      "added_on": "2026-08-06"
+    },
+    "deploy": {
+      "added_on": "2026-08-06"
+    },
+    "procure": {
+      "added_on": "2026-08-06"
+    },
+    "conspicuous": {
+      "added_on": "2026-08-06"
+    },
+    "paradox": {
+      "added_on": "2026-08-06"
+    },
+    "parochial": {
+      "added_on": "2026-08-06"
+    },
+    "alleviate": {
+      "added_on": "2026-08-06"
+    },
+    "deem": {
+      "added_on": "2026-08-06"
+    },
+    "forgo": {
+      "added_on": "2026-08-06"
+    },
+    "inevitable": {
+      "added_on": "2026-08-06"
+    },
+    "tariff": {
+      "added_on": "2026-08-07"
+    },
+    "retaliate": {
+      "added_on": "2026-08-07"
+    },
+    "protectionism": {
+      "added_on": "2026-08-07"
+    },
+    "stockpile": {
+      "added_on": "2026-08-07"
+    },
+    "bottleneck": {
+      "added_on": "2026-08-07"
+    },
+    "decouple": {
+      "added_on": "2026-08-07"
+    },
+    "embargo": {
+      "added_on": "2026-08-07"
+    },
+    "exempt": {
+      "added_on": "2026-08-07"
+    },
+    "undercut": {
+      "added_on": "2026-08-07"
+    },
+    "glut": {
+      "added_on": "2026-08-07"
+    },
+    "leverage": {
+      "added_on": "2026-08-07"
+    },
+    "resilience": {
+      "added_on": "2026-08-07"
+    },
+    "spur": {
+      "added_on": "2026-08-07"
+    },
+    "entail": {
+      "added_on": "2026-08-07"
+    },
+    "counterpart": {
+      "added_on": "2026-08-07"
+    },
+    "bedrock": {
+      "added_on": "2026-08-08"
+    },
+    "outlet": {
+      "added_on": "2026-08-08"
+    },
+    "circulation": {
+      "added_on": "2026-08-08"
+    },
+    "turnout": {
+      "added_on": "2026-08-08"
+    },
+    "municipal": {
+      "added_on": "2026-08-08"
+    },
+    "accountability": {
+      "added_on": "2026-08-08"
+    },
+    "watchdog": {
+      "added_on": "2026-08-08"
+    },
+    "malfeasance": {
+      "added_on": "2026-08-08"
+    },
+    "partisan": {
+      "added_on": "2026-08-08"
+    },
+    "disseminate": {
+      "added_on": "2026-08-08"
+    },
+    "philanthropy": {
+      "added_on": "2026-08-08"
+    },
+    "credibility": {
+      "added_on": "2026-08-08"
+    },
+    "constitute": {
+      "added_on": "2026-08-08"
+    },
+    "consolidate": {
+      "added_on": "2026-08-08"
+    },
+    "patchy": {
+      "added_on": "2026-08-08"
+    },
+    "underwrite": {
+      "added_on": "2026-08-09"
+    },
+    "premium": {
+      "added_on": "2026-08-09"
+    },
+    "actuarial": {
+      "added_on": "2026-08-09"
+    },
+    "peril": {
+      "added_on": "2026-08-09"
+    },
+    "indemnify": {
+      "added_on": "2026-08-09"
+    },
+    "reinsurance": {
+      "added_on": "2026-08-09"
+    },
+    "deductible": {
+      "added_on": "2026-08-09"
+    },
+    "catastrophic": {
+      "added_on": "2026-08-09"
+    },
+    "payout": {
+      "added_on": "2026-08-09"
+    },
+    "exposure": {
+      "added_on": "2026-08-09"
+    },
+    "hedge": {
+      "added_on": "2026-08-09"
+    },
+    "adverse": {
+      "added_on": "2026-08-09"
+    },
+    "onset": {
+      "added_on": "2026-08-09"
+    },
+    "subsidiary": {
+      "added_on": "2026-08-09"
+    },
+    "redress": {
+      "added_on": "2026-08-09"
+    },
+    "replicate": {
+      "added_on": "2026-08-10"
+    },
+    "retraction": {
+      "added_on": "2026-08-10"
+    },
+    "spurious": {
+      "added_on": "2026-08-10"
+    },
+    "rigorous": {
+      "added_on": "2026-08-10"
+    },
+    "corroborate": {
+      "added_on": "2026-08-10"
+    },
+    "tenure": {
+      "added_on": "2026-08-10"
+    },
+    "anomaly": {
+      "added_on": "2026-08-10"
+    },
+    "underpin": {
+      "added_on": "2026-08-10"
+    },
+    "pervasive": {
+      "added_on": "2026-08-10"
+    },
+    "skew": {
+      "added_on": "2026-08-10"
+    },
+    "misconduct": {
+      "added_on": "2026-08-10"
+    },
+    "refute": {
+      "added_on": "2026-08-10"
+    },
+    "reimburse": {
+      "added_on": "2026-08-10"
+    },
+    "prospective": {
+      "added_on": "2026-08-10"
+    },
+    "commensurate": {
+      "added_on": "2026-08-10"
+    },
+    "credential": {
+      "added_on": "2026-08-12"
+    },
+    "accreditation": {
+      "added_on": "2026-08-12"
+    },
+    "apprenticeship": {
+      "added_on": "2026-08-12"
+    },
+    "vocational": {
+      "added_on": "2026-08-12"
+    },
+    "tuition": {
+      "added_on": "2026-08-12"
+    },
+    "enrollment": {
+      "added_on": "2026-08-12"
+    },
+    "attainment": {
+      "added_on": "2026-08-12"
+    },
+    "proxy": {
+      "added_on": "2026-08-12"
+    },
+    "aptitude": {
+      "added_on": "2026-08-12"
+    },
+    "meritocracy": {
+      "added_on": "2026-08-12"
+    },
+    "prerequisite": {
+      "added_on": "2026-08-12"
+    },
+    "devalue": {
+      "added_on": "2026-08-12"
+    },
+    "exacerbate": {
+      "added_on": "2026-08-12"
+    },
+    "bolster": {
+      "added_on": "2026-08-12"
+    },
+    "outset": {
+      "added_on": "2026-08-12"
+    },
+    "vessel": {
+      "added_on": "2026-08-13"
+    },
+    "fleet": {
+      "added_on": "2026-08-13"
+    },
+    "bycatch": {
+      "added_on": "2026-08-13"
+    },
+    "spawn": {
+      "added_on": "2026-08-13"
+    },
+    "artisanal": {
+      "added_on": "2026-08-13"
+    },
+    "livelihood": {
+      "added_on": "2026-08-13"
+    },
+    "enforcement": {
+      "added_on": "2026-08-13"
+    },
+    "traceability": {
+      "added_on": "2026-08-13"
+    },
+    "illicit": {
+      "added_on": "2026-08-13"
+    },
+    "lax": {
+      "added_on": "2026-08-13"
+    },
+    "perverse": {
+      "added_on": "2026-08-13"
+    },
+    "ratify": {
+      "added_on": "2026-08-13"
+    },
+    "signatory": {
+      "added_on": "2026-08-13"
+    },
+    "binding": {
+      "added_on": "2026-08-13"
+    },
+    "concerted": {
+      "added_on": "2026-08-13"
+    },
+    "creditor": {
+      "added_on": "2026-08-14"
+    },
+    "default": {
+      "added_on": "2026-08-14"
+    },
+    "arrears": {
+      "added_on": "2026-08-14"
+    },
+    "restructure": {
+      "added_on": "2026-08-14"
+    },
+    "maturity": {
+      "added_on": "2026-08-14"
+    },
+    "collateral": {
+      "added_on": "2026-08-14"
+    },
+    "sovereign": {
+      "added_on": "2026-08-14"
+    },
+    "bilateral": {
+      "added_on": "2026-08-14"
+    },
+    "indebted": {
+      "added_on": "2026-08-14"
+    },
+    "holdout": {
+      "added_on": "2026-08-14"
+    },
+    "liquidity": {
+      "added_on": "2026-08-14"
+    },
+    "bailout": {
+      "added_on": "2026-08-14"
+    },
+    "principal": {
+      "added_on": "2026-08-14"
+    },
+    "forbearance": {
+      "added_on": "2026-08-14"
+    },
+    "impasse": {
+      "added_on": "2026-08-14"
+    },
+    "ignite": {
+      "added_on": "2026-08-15"
+    },
+    "blaze": {
+      "added_on": "2026-08-15"
+    },
+    "suppression": {
+      "added_on": "2026-08-15"
+    },
+    "ember": {
+      "added_on": "2026-08-15"
+    },
+    "smolder": {
+      "added_on": "2026-08-15"
+    },
+    "tinder": {
+      "added_on": "2026-08-15"
+    },
+    "undergrowth": {
+      "added_on": "2026-08-15"
+    },
+    "evacuation": {
+      "added_on": "2026-08-15"
+    },
+    "containment": {
+      "added_on": "2026-08-15"
+    },
+    "flammable": {
+      "added_on": "2026-08-15"
+    },
+    "hazard": {
+      "added_on": "2026-08-15"
+    },
+    "aftermath": {
+      "added_on": "2026-08-15"
+    },
+    "prescribe": {
+      "added_on": "2026-08-15"
+    },
+    "adhere": {
+      "added_on": "2026-08-15"
+    },
+    "incur": {
+      "added_on": "2026-08-15"
+    },
+    "extortion": {
+      "added_on": "2026-08-16"
+    },
+    "breach": {
+      "added_on": "2026-08-16"
+    },
+    "intrusion": {
+      "added_on": "2026-08-16"
+    },
+    "encryption": {
+      "added_on": "2026-08-16"
+    },
+    "adversary": {
+      "added_on": "2026-08-16"
+    },
+    "perpetrator": {
+      "added_on": "2026-08-16"
+    },
+    "paralyze": {
+      "added_on": "2026-08-16"
+    },
+    "outage": {
+      "added_on": "2026-08-16"
+    },
+    "coerce": {
+      "added_on": "2026-08-16"
+    },
+    "covert": {
+      "added_on": "2026-08-16"
+    },
+    "succumb": {
+      "added_on": "2026-08-16"
+    },
+    "legacy": {
+      "added_on": "2026-08-16"
+    },
+    "prudent": {
+      "added_on": "2026-08-16"
+    },
+    "consecutive": {
+      "added_on": "2026-08-16"
+    },
+    "indispensable": {
+      "added_on": "2026-08-16"
+    },
+    "patent": {
+      "added_on": "2026-08-17"
+    },
+    "exclusivity": {
+      "added_on": "2026-08-17"
+    },
+    "infringement": {
+      "added_on": "2026-08-17"
+    },
+    "generic": {
+      "added_on": "2026-08-17"
+    },
+    "efficacy": {
+      "added_on": "2026-08-17"
+    },
+    "compulsory": {
+      "added_on": "2026-08-17"
+    },
+    "royalty": {
+      "added_on": "2026-08-17"
+    },
+    "litigation": {
+      "added_on": "2026-08-17"
+    },
+    "recoup": {
+      "added_on": "2026-08-17"
+    },
+    "regimen": {
+      "added_on": "2026-08-17"
+    },
+    "ailment": {
+      "added_on": "2026-08-17"
+    },
+    "markup": {
+      "added_on": "2026-08-17"
+    },
+    "disparity": {
+      "added_on": "2026-08-17"
+    },
+    "intermediary": {
+      "added_on": "2026-08-17"
+    },
+    "outlay": {
+      "added_on": "2026-08-17"
+    },
+    "refurbish": {
+      "added_on": "2026-08-19"
+    },
+    "dismantle": {
+      "added_on": "2026-08-19"
+    },
+    "landfill": {
+      "added_on": "2026-08-19"
+    },
+    "leach": {
+      "added_on": "2026-08-19"
+    },
+    "scrap": {
+      "added_on": "2026-08-19"
+    },
+    "warranty": {
+      "added_on": "2026-08-19"
+    },
+    "discard": {
+      "added_on": "2026-08-19"
+    },
+    "embed": {
+      "added_on": "2026-08-19"
+    },
+    "tamper": {
+      "added_on": "2026-08-19"
+    },
+    "adhesive": {
+      "added_on": "2026-08-19"
+    },
+    "obsolescence": {
+      "added_on": "2026-08-19"
+    },
+    "jeopardize": {
+      "added_on": "2026-08-19"
+    },
+    "pretext": {
+      "added_on": "2026-08-19"
+    },
+    "render": {
+      "added_on": "2026-08-19"
+    },
+    "rebuke": {
+      "added_on": "2026-08-19"
+    },
+    "emigration": {
+      "added_on": "2026-08-20"
+    },
+    "remittance": {
+      "added_on": "2026-08-20"
+    },
+    "diaspora": {
+      "added_on": "2026-08-20"
+    },
+    "poach": {
+      "added_on": "2026-08-20"
+    },
+    "attrition": {
+      "added_on": "2026-08-20"
+    },
+    "retention": {
+      "added_on": "2026-08-20"
+    },
+    "repatriate": {
+      "added_on": "2026-08-20"
+    },
+    "outflow": {
+      "added_on": "2026-08-20"
+    },
+    "shortage": {
+      "added_on": "2026-08-20"
+    },
+    "brain drain": {
+      "added_on": "2026-08-20"
+    },
+    "destitute": {
+      "added_on": "2026-08-20"
+    },
+    "stagnate": {
+      "added_on": "2026-08-20"
+    },
+    "lure": {
+      "added_on": "2026-08-20"
+    },
+    "impede": {
+      "added_on": "2026-08-20"
+    },
+    "seductive": {
+      "added_on": "2026-08-20"
+    },
+    "perishable": {
+      "added_on": "2026-08-21"
+    },
+    "repository": {
+      "added_on": "2026-08-21"
+    },
+    "retrieve": {
+      "added_on": "2026-08-21"
+    },
+    "archive": {
+      "added_on": "2026-08-21"
+    },
+    "ephemeral": {
+      "added_on": "2026-08-21"
+    },
+    "perpetuity": {
+      "added_on": "2026-08-21"
+    },
+    "degrade": {
+      "added_on": "2026-08-21"
+    },
+    "discontinue": {
+      "added_on": "2026-08-21"
+    },
+    "custody": {
+      "added_on": "2026-08-21"
+    },
+    "illegible": {
+      "added_on": "2026-08-21"
+    },
+    "migrate": {
+      "added_on": "2026-08-21"
+    },
+    "underlying": {
+      "added_on": "2026-08-21"
+    },
+    "meticulous": {
+      "added_on": "2026-08-21"
+    },
+    "forestall": {
+      "added_on": "2026-08-21"
+    },
+    "unprecedented": {
+      "added_on": "2026-08-21"
+    },
+    "outpace": {
+      "added_on": "2026-08-22"
+    },
+    "grueling": {
+      "added_on": "2026-08-22"
+    },
+    "frail": {
+      "added_on": "2026-08-22"
+    },
+    "stipend": {
+      "added_on": "2026-08-22"
+    },
+    "turnover": {
+      "added_on": "2026-08-22"
+    },
+    "vacancy": {
+      "added_on": "2026-08-22"
+    },
+    "eligibility": {
+      "added_on": "2026-08-22"
+    },
+    "recruit": {
+      "added_on": "2026-08-22"
+    },
+    "shoulder": {
+      "added_on": "2026-08-22"
+    },
+    "brunt": {
+      "added_on": "2026-08-22"
+    },
+    "toll": {
+      "added_on": "2026-08-22"
+    },
+    "strain": {
+      "added_on": "2026-08-22"
+    },
+    "earmark": {
+      "added_on": "2026-08-22"
+    },
+    "stopgap": {
+      "added_on": "2026-08-22"
+    },
+    "languish": {
+      "added_on": "2026-08-22"
+    },
+    "bid": {
+      "added_on": "2026-08-23"
+    },
+    "venue": {
+      "added_on": "2026-08-23"
+    },
+    "overrun": {
+      "added_on": "2026-08-23"
+    },
+    "upkeep": {
+      "added_on": "2026-08-23"
+    },
+    "white elephant": {
+      "added_on": "2026-08-23"
+    },
+    "referendum": {
+      "added_on": "2026-08-23"
+    },
+    "tout": {
+      "added_on": "2026-08-23"
+    },
+    "divert": {
+      "added_on": "2026-08-23"
+    },
+    "evict": {
+      "added_on": "2026-08-23"
+    },
+    "spectacle": {
+      "added_on": "2026-08-23"
+    },
+    "lavish": {
+      "added_on": "2026-08-23"
+    },
+    "deficit": {
+      "added_on": "2026-08-23"
+    },
+    "surplus": {
+      "added_on": "2026-08-23"
+    },
+    "expenditure": {
+      "added_on": "2026-08-23"
+    },
+    "audit": {
+      "added_on": "2026-08-23"
+    },
+    "canopy": {
+      "added_on": "2026-08-24"
+    },
+    "albedo": {
+      "added_on": "2026-08-24"
+    },
+    "impervious": {
+      "added_on": "2026-08-24"
+    },
+    "swelter": {
+      "added_on": "2026-08-24"
+    },
+    "mortality": {
+      "added_on": "2026-08-24"
+    },
+    "respite": {
+      "added_on": "2026-08-24"
+    },
+    "acclimatize": {
+      "added_on": "2026-08-24"
+    },
+    "ventilation": {
+      "added_on": "2026-08-24"
+    },
+    "insulation": {
+      "added_on": "2026-08-24"
+    },
+    "parched": {
+      "added_on": "2026-08-24"
+    },
+    "elicit": {
+      "added_on": "2026-08-24"
+    },
+    "tacit": {
+      "added_on": "2026-08-24"
+    },
+    "salient": {
+      "added_on": "2026-08-24"
+    },
+    "wane": {
+      "added_on": "2026-08-24"
+    },
+    "prevail": {
+      "added_on": "2026-08-24"
+    },
+    "cultivar": {
+      "added_on": "2026-08-26"
+    },
+    "germplasm": {
+      "added_on": "2026-08-26"
+    },
+    "blight": {
+      "added_on": "2026-08-26"
+    },
+    "monoculture": {
+      "added_on": "2026-08-26"
+    },
+    "smallholder": {
+      "added_on": "2026-08-26"
+    },
+    "agronomist": {
+      "added_on": "2026-08-26"
+    },
+    "pollinator": {
+      "added_on": "2026-08-26"
+    },
+    "perennial": {
+      "added_on": "2026-08-26"
+    },
+    "fallow": {
+      "added_on": "2026-08-26"
+    },
+    "heirloom": {
+      "added_on": "2026-08-26"
+    },
+    "subsistence": {
+      "added_on": "2026-08-26"
+    },
+    "ascertain": {
+      "added_on": "2026-08-26"
+    },
+    "galvanize": {
+      "added_on": "2026-08-26"
+    },
+    "inundate": {
+      "added_on": "2026-08-26"
+    },
+    "meager": {
+      "added_on": "2026-08-26"
+    },
+    "grid": {
+      "added_on": "2026-08-27"
+    },
+    "soar": {
+      "added_on": "2026-08-27"
+    },
+    "footprint": {
+      "added_on": "2026-08-27"
+    },
+    "proximity": {
+      "added_on": "2026-08-27"
+    },
+    "commission": {
+      "added_on": "2026-08-27"
+    },
+    "dispatch": {
+      "added_on": "2026-08-27"
+    },
+    "throttle": {
+      "added_on": "2026-08-27"
+    },
+    "tap": {
+      "added_on": "2026-08-27"
+    },
+    "reliance": {
+      "added_on": "2026-08-27"
+    },
+    "lag": {
+      "added_on": "2026-08-27"
+    },
+    "incremental": {
+      "added_on": "2026-08-27"
+    },
+    "forthcoming": {
+      "added_on": "2026-08-27"
+    },
+    "discrete": {
+      "added_on": "2026-08-27"
+    },
+    "complimentary": {
+      "added_on": "2026-08-27"
+    },
+    "adjourn": {
+      "added_on": "2026-08-27"
+    },
+    "surveillance": {
+      "added_on": "2026-08-28"
+    },
+    "biometric": {
+      "added_on": "2026-08-28"
+    },
+    "anonymity": {
+      "added_on": "2026-08-28"
+    },
+    "safeguard": {
+      "added_on": "2026-08-28"
+    },
+    "fallible": {
+      "added_on": "2026-08-28"
+    },
+    "veneer": {
+      "added_on": "2026-08-28"
+    },
+    "wrongful": {
+      "added_on": "2026-08-28"
+    },
+    "inference": {
+      "added_on": "2026-08-28"
+    },
+    "statute": {
+      "added_on": "2026-08-28"
+    },
+    "injunction": {
+      "added_on": "2026-08-28"
+    },
+    "encroach": {
+      "added_on": "2026-08-28"
+    },
+    "consent": {
+      "added_on": "2026-08-28"
+    },
+    "solicit": {
+      "added_on": "2026-08-28"
+    },
+    "liaison": {
+      "added_on": "2026-08-28"
+    },
+    "adept": {
+      "added_on": "2026-08-28"
+    },
+    "buyout": {
+      "added_on": "2026-08-29"
+    },
+    "takeover": {
+      "added_on": "2026-08-29"
+    },
+    "divest": {
+      "added_on": "2026-08-29"
+    },
+    "overhead": {
+      "added_on": "2026-08-29"
+    },
+    "profitability": {
+      "added_on": "2026-08-29"
+    },
+    "valuation": {
+      "added_on": "2026-08-29"
+    },
+    "covenant": {
+      "added_on": "2026-08-29"
+    },
+    "distressed": {
+      "added_on": "2026-08-29"
+    },
+    "pare": {
+      "added_on": "2026-08-29"
+    },
+    "malpractice": {
+      "added_on": "2026-08-29"
+    },
+    "whistleblower": {
+      "added_on": "2026-08-29"
+    },
+    "stakeholder": {
+      "added_on": "2026-08-29"
+    },
+    "offload": {
+      "added_on": "2026-08-29"
+    },
+    "skimp": {
+      "added_on": "2026-08-29"
+    },
+    "notorious": {
+      "added_on": "2026-08-29"
+    },
+    "bail": {
+      "added_on": "2026-08-30"
+    },
+    "defendant": {
+      "added_on": "2026-08-30"
+    },
+    "indigent": {
+      "added_on": "2026-08-30"
+    },
+    "recidivism": {
+      "added_on": "2026-08-30"
+    },
+    "incarceration": {
+      "added_on": "2026-08-30"
+    },
+    "remand": {
+      "added_on": "2026-08-30"
+    },
+    "magistrate": {
+      "added_on": "2026-08-30"
+    },
+    "plea": {
+      "added_on": "2026-08-30"
+    },
+    "acquit": {
+      "added_on": "2026-08-30"
+    },
+    "probation": {
+      "added_on": "2026-08-30"
+    },
+    "docket": {
+      "added_on": "2026-08-30"
+    },
+    "outcry": {
+      "added_on": "2026-08-30"
+    },
+    "tenuous": {
+      "added_on": "2026-08-30"
+    },
+    "hinge": {
+      "added_on": "2026-08-30"
+    },
+    "vet": {
+      "added_on": "2026-08-30"
+    },
+    "collision": {
+      "added_on": "2026-08-31"
+    },
+    "maneuver": {
+      "added_on": "2026-08-31"
+    },
+    "decommission": {
+      "added_on": "2026-08-31"
+    },
+    "constellation": {
+      "added_on": "2026-08-31"
+    },
+    "trajectory": {
+      "added_on": "2026-08-31"
+    },
+    "fragment": {
+      "added_on": "2026-08-31"
+    },
+    "remnant": {
+      "added_on": "2026-08-31"
+    },
+    "avert": {
+      "added_on": "2026-08-31"
+    },
+    "onus": {
+      "added_on": "2026-08-31"
+    },
+    "abide": {
+      "added_on": "2026-08-31"
+    },
+    "spiral": {
+      "added_on": "2026-08-31"
+    },
+    "voluntary": {
+      "added_on": "2026-08-31"
+    },
+    "staggering": {
+      "added_on": "2026-08-31"
+    },
+    "forge": {
+      "added_on": "2026-08-31"
+    },
+    "unveil": {
+      "added_on": "2026-08-31"
+    },
+    "chokepoint": {
+      "added_on": "2026-09-01"
+    },
+    "laden": {
+      "added_on": "2026-09-01"
+    },
+    "reroute": {
+      "added_on": "2026-09-01"
+    },
+    "dredge": {
+      "added_on": "2026-09-01"
+    },
+    "freight": {
+      "added_on": "2026-09-01"
+    },
+    "ration": {
+      "added_on": "2026-09-01"
+    },
+    "drought": {
+      "added_on": "2026-09-01"
+    },
+    "detour": {
+      "added_on": "2026-09-01"
+    },
+    "queue": {
+      "added_on": "2026-09-01"
+    },
+    "reservoir": {
+      "added_on": "2026-09-01"
+    },
+    "fragile": {
+      "added_on": "2026-09-01"
+    },
+    "itinerary": {
+      "added_on": "2026-09-01"
+    },
+    "reciprocal": {
+      "added_on": "2026-09-01"
+    },
+    "arduous": {
+      "added_on": "2026-09-01"
+    },
+    "vigilant": {
+      "added_on": "2026-09-01"
+    },
+    "vernacular": {
+      "added_on": "2026-09-02"
+    },
+    "assimilation": {
+      "added_on": "2026-09-02"
+    },
+    "stigma": {
+      "added_on": "2026-09-02"
+    },
+    "fluency": {
+      "added_on": "2026-09-02"
+    },
+    "immersion": {
+      "added_on": "2026-09-02"
+    },
+    "dormant": {
+      "added_on": "2026-09-02"
+    },
+    "marginalize": {
+      "added_on": "2026-09-02"
+    },
+    "intergenerational": {
+      "added_on": "2026-09-02"
+    },
+    "literacy": {
+      "added_on": "2026-09-02"
+    },
+    "hamper": {
+      "added_on": "2026-09-02"
+    },
+    "adamant": {
+      "added_on": "2026-09-02"
+    },
+    "cursory": {
+      "added_on": "2026-09-02"
+    },
+    "innocuous": {
+      "added_on": "2026-09-02"
+    },
+    "wield": {
+      "added_on": "2026-09-02"
+    },
+    "quell": {
+      "added_on": "2026-09-02"
+    },
+    "seismic": {
+      "added_on": "2026-09-03"
+    },
+    "tremor": {
+      "added_on": "2026-09-03"
+    },
+    "masonry": {
+      "added_on": "2026-09-03"
+    },
+    "facade": {
+      "added_on": "2026-09-03"
+    },
+    "rubble": {
+      "added_on": "2026-09-03"
+    },
+    "collapse": {
+      "added_on": "2026-09-03"
+    },
+    "reinforce": {
+      "added_on": "2026-09-03"
+    },
+    "demolish": {
+      "added_on": "2026-09-03"
+    },
+    "occupant": {
+      "added_on": "2026-09-03"
+    },
+    "condemn": {
+      "added_on": "2026-09-03"
+    },
+    "enact": {
+      "added_on": "2026-09-03"
+    },
+    "legislature": {
+      "added_on": "2026-09-03"
+    },
+    "sporadic": {
+      "added_on": "2026-09-03"
+    },
+    "inertia": {
+      "added_on": "2026-09-03"
+    },
+    "complacency": {
+      "added_on": "2026-09-03"
+    },
+    "contaminant": {
+      "added_on": "2026-09-04"
+    },
+    "remediation": {
+      "added_on": "2026-09-04"
+    },
+    "residue": {
+      "added_on": "2026-09-04"
+    },
+    "filtration": {
+      "added_on": "2026-09-04"
+    },
+    "potable": {
+      "added_on": "2026-09-04"
+    },
+    "discharge": {
+      "added_on": "2026-09-04"
+    },
+    "linger": {
+      "added_on": "2026-09-04"
+    },
+    "precautionary": {
+      "added_on": "2026-09-04"
+    },
+    "advisory": {
+      "added_on": "2026-09-04"
+    },
+    "settlement": {
+      "added_on": "2026-09-04"
+    },
+    "durability": {
+      "added_on": "2026-09-04"
+    },
+    "adjudicate": {
+      "added_on": "2026-09-04"
+    },
+    "supersede": {
+      "added_on": "2026-09-04"
+    },
+    "preclude": {
+      "added_on": "2026-09-04"
+    },
+    "candid": {
+      "added_on": "2026-09-04"
+    },
+    "wager": {
+      "added_on": "2026-09-05"
+    },
+    "addictive": {
+      "added_on": "2026-09-05"
+    },
+    "compulsive": {
+      "added_on": "2026-09-05"
+    },
+    "predatory": {
+      "added_on": "2026-09-05"
+    },
+    "entice": {
+      "added_on": "2026-09-05"
+    },
+    "coffers": {
+      "added_on": "2026-09-05"
+    },
+    "crackdown": {
+      "added_on": "2026-09-05"
+    },
+    "proceeds": {
+      "added_on": "2026-09-05"
+    },
+    "stake": {
+      "added_on": "2026-09-05"
+    },
+    "sanction": {
+      "added_on": "2026-09-05"
+    },
+    "rampant": {
+      "added_on": "2026-09-05"
+    },
+    "concurrent": {
+      "added_on": "2026-09-05"
+    },
+    "ambivalent": {
+      "added_on": "2026-09-05"
+    },
+    "scrupulous": {
+      "added_on": "2026-09-05"
+    },
+    "affluent": {
+      "added_on": "2026-09-05"
+    },
+    "fabricate": {
+      "added_on": "2026-09-06"
+    },
+    "debunk": {
+      "added_on": "2026-09-06"
+    },
+    "veracity": {
+      "added_on": "2026-09-06"
+    },
+    "authenticate": {
+      "added_on": "2026-09-06"
+    },
+    "impersonate": {
+      "added_on": "2026-09-06"
+    },
+    "hoax": {
+      "added_on": "2026-09-06"
+    },
+    "deception": {
+      "added_on": "2026-09-06"
+    },
+    "doctor": {
+      "added_on": "2026-09-06"
+    },
+    "gullible": {
+      "added_on": "2026-09-06"
+    },
+    "discredit": {
+      "added_on": "2026-09-06"
+    },
+    "purported": {
+      "added_on": "2026-09-06"
+    },
+    "sway": {
+      "added_on": "2026-09-06"
+    },
+    "outstrip": {
+      "added_on": "2026-09-06"
+    },
+    "sheer": {
+      "added_on": "2026-09-06"
+    },
+    "inflict": {
+      "added_on": "2026-09-06"
+    },
+    "disposal": {
+      "added_on": "2026-09-07"
+    },
+    "canister": {
+      "added_on": "2026-09-07"
+    },
+    "corrode": {
+      "added_on": "2026-09-07"
+    },
+    "seep": {
+      "added_on": "2026-09-07"
+    },
+    "decay": {
+      "added_on": "2026-09-07"
+    },
+    "inert": {
+      "added_on": "2026-09-07"
+    },
+    "permeable": {
+      "added_on": "2026-09-07"
+    },
+    "millennium": {
+      "added_on": "2026-09-07"
+    },
+    "interim": {
+      "added_on": "2026-09-07"
+    },
+    "burial": {
+      "added_on": "2026-09-07"
+    },
+    "veto": {
+      "added_on": "2026-09-07"
+    },
+    "sequester": {
+      "added_on": "2026-09-07"
+    },
+    "protracted": {
+      "added_on": "2026-09-07"
+    },
+    "shelve": {
+      "added_on": "2026-09-07"
+    },
+    "deadlock": {
+      "added_on": "2026-09-07"
+    },
+    "motorist": {
+      "added_on": "2026-09-08"
+    },
+    "gridlock": {
+      "added_on": "2026-09-08"
+    },
+    "commute": {
+      "added_on": "2026-09-08"
+    },
+    "transit": {
+      "added_on": "2026-09-08"
+    },
+    "ridership": {
+      "added_on": "2026-09-08"
+    },
+    "pedestrian": {
+      "added_on": "2026-09-08"
+    },
+    "thoroughfare": {
+      "added_on": "2026-09-08"
+    },
+    "pollutant": {
+      "added_on": "2026-09-08"
+    },
+    "metropolis": {
+      "added_on": "2026-09-08"
+    },
+    "penalize": {
+      "added_on": "2026-09-08"
+    },
+    "denounce": {
+      "added_on": "2026-09-08"
+    },
+    "skeptic": {
+      "added_on": "2026-09-08"
+    },
+    "outperform": {
+      "added_on": "2026-09-08"
+    },
+    "impartial": {
+      "added_on": "2026-09-08"
+    },
+    "delegate": {
+      "added_on": "2026-09-08"
+    },
+    "haven": {
+      "added_on": "2026-09-09"
+    },
+    "evasion": {
+      "added_on": "2026-09-09"
+    },
+    "arbitrage": {
+      "added_on": "2026-09-09"
+    },
+    "offshore": {
+      "added_on": "2026-09-09"
+    },
+    "intangible": {
+      "added_on": "2026-09-09"
+    },
+    "conduit": {
+      "added_on": "2026-09-09"
+    },
+    "domicile": {
+      "added_on": "2026-09-09"
+    },
+    "treaty": {
+      "added_on": "2026-09-09"
+    },
+    "amortize": {
+      "added_on": "2026-09-09"
+    },
+    "itemize": {
+      "added_on": "2026-09-09"
+    },
+    "harmonize": {
+      "added_on": "2026-09-09"
+    },
+    "collusion": {
+      "added_on": "2026-09-09"
+    },
+    "acquiesce": {
+      "added_on": "2026-09-09"
+    },
+    "nascent": {
+      "added_on": "2026-09-09"
+    },
+    "espouse": {
+      "added_on": "2026-09-09"
+    },
+    "adolescent": {
+      "added_on": "2026-09-10"
+    },
+    "longitudinal": {
+      "added_on": "2026-09-10"
+    },
+    "causation": {
+      "added_on": "2026-09-10"
+    },
+    "correlate": {
+      "added_on": "2026-09-10"
+    },
+    "anecdotal": {
+      "added_on": "2026-09-10"
+    },
+    "susceptible": {
+      "added_on": "2026-09-10"
+    },
+    "deprivation": {
+      "added_on": "2026-09-10"
+    },
+    "curfew": {
+      "added_on": "2026-09-10"
+    },
+    "plummet": {
+      "added_on": "2026-09-10"
+    },
+    "backfire": {
+      "added_on": "2026-09-10"
+    },
+    "attribute": {
+      "added_on": "2026-09-10"
+    },
+    "inhibit": {
+      "added_on": "2026-09-10"
+    },
+    "abstain": {
+      "added_on": "2026-09-10"
+    },
+    "ambiguous": {
+      "added_on": "2026-09-10"
+    },
+    "articulate": {
+      "added_on": "2026-09-10"
+    },
+    "wharf": {
+      "added_on": "2026-09-11"
+    },
+    "walkout": {
+      "added_on": "2026-09-11"
+    },
+    "throughput": {
+      "added_on": "2026-09-11"
+    },
+    "idle": {
+      "added_on": "2026-09-11"
+    },
+    "automate": {
+      "added_on": "2026-09-11"
+    },
+    "seniority": {
+      "added_on": "2026-09-11"
+    },
+    "collective bargaining": {
+      "added_on": "2026-09-11"
+    },
+    "picket": {
+      "added_on": "2026-09-11"
+    },
+    "layoff": {
+      "added_on": "2026-09-11"
+    },
+    "berth": {
+      "added_on": "2026-09-11"
+    },
+    "clout": {
+      "added_on": "2026-09-11"
+    },
+    "illusory": {
+      "added_on": "2026-09-11"
+    },
+    "dubious": {
+      "added_on": "2026-09-11"
+    },
+    "reckoning": {
+      "added_on": "2026-09-11"
+    },
+    "superfluous": {
+      "added_on": "2026-09-11"
+    },
+    "aggregate": {
+      "added_on": "2026-09-12"
+    },
+    "quarry": {
+      "added_on": "2026-09-12"
+    },
+    "silt": {
+      "added_on": "2026-09-12"
+    },
+    "scour": {
+      "added_on": "2026-09-12"
+    },
+    "levee": {
+      "added_on": "2026-09-12"
+    },
+    "barge": {
+      "added_on": "2026-09-12"
+    },
+    "reclamation": {
+      "added_on": "2026-09-12"
+    },
+    "impunity": {
+      "added_on": "2026-09-12"
+    },
+    "cartel": {
+      "added_on": "2026-09-12"
+    },
+    "smuggle": {
+      "added_on": "2026-09-12"
+    },
+    "outlaw": {
+      "added_on": "2026-09-12"
+    },
+    "stem": {
+      "added_on": "2026-09-12"
+    },
+    "ramification": {
+      "added_on": "2026-09-12"
+    },
+    "prosecute": {
+      "added_on": "2026-09-12"
+    },
+    "condone": {
+      "added_on": "2026-09-12"
+    },
+    "aviation": {
+      "added_on": "2026-09-13"
+    },
+    "decarbonize": {
+      "added_on": "2026-09-13"
+    },
+    "propulsion": {
+      "added_on": "2026-09-13"
+    },
+    "kerosene": {
+      "added_on": "2026-09-13"
+    },
+    "feedstock": {
+      "added_on": "2026-09-13"
+    },
+    "refinery": {
+      "added_on": "2026-09-13"
+    },
+    "contrail": {
+      "added_on": "2026-09-13"
+    },
+    "uptake": {
+      "added_on": "2026-09-13"
+    },
+    "long-haul": {
+      "added_on": "2026-09-13"
+    },
+    "discreet": {
+      "added_on": "2026-09-13"
+    },
+    "eminent": {
+      "added_on": "2026-09-13"
+    },
+    "expedient": {
+      "added_on": "2026-09-13"
+    },
+    "conducive": {
+      "added_on": "2026-09-13"
+    },
+    "cumbersome": {
+      "added_on": "2026-09-13"
+    },
+    "pragmatic": {
+      "added_on": "2026-09-13"
+    },
+    "traverse": {
+      "added_on": "2026-09-14"
+    },
+    "altitude": {
+      "added_on": "2026-09-14"
+    },
+    "payload": {
+      "added_on": "2026-09-14"
+    },
+    "deorbit": {
+      "added_on": "2026-09-14"
+    },
+    "telemetry": {
+      "added_on": "2026-09-14"
+    },
+    "shrapnel": {
+      "added_on": "2026-09-14"
+    },
+    "swarm": {
+      "added_on": "2026-09-14"
+    },
+    "glare": {
+      "added_on": "2026-09-14"
+    },
+    "streak": {
+      "added_on": "2026-09-14"
+    },
+    "astronomical": {
+      "added_on": "2026-09-14"
+    },
+    "impair": {
+      "added_on": "2026-09-14"
+    },
+    "aloft": {
+      "added_on": "2026-09-14"
+    },
+    "cede": {
+      "added_on": "2026-09-14"
+    },
+    "inexorable": {
+      "added_on": "2026-09-14"
+    },
+    "delineate": {
+      "added_on": "2026-09-14"
+    },
+    "ledger": {
+      "added_on": "2026-09-16"
+    },
+    "unbanked": {
+      "added_on": "2026-09-16"
+    },
+    "disintermediation": {
+      "added_on": "2026-09-16"
+    },
+    "tender": {
+      "added_on": "2026-09-16"
+    },
+    "merchant": {
+      "added_on": "2026-09-16"
+    },
+    "deposit": {
+      "added_on": "2026-09-16"
+    },
+    "insolvent": {
+      "added_on": "2026-09-16"
+    },
+    "issuance": {
+      "added_on": "2026-09-16"
+    },
+    "denomination": {
+      "added_on": "2026-09-16"
+    },
+    "counterfeit": {
+      "added_on": "2026-09-16"
+    },
+    "hoard": {
+      "added_on": "2026-09-16"
+    },
+    "interoperable": {
+      "added_on": "2026-09-16"
+    },
+    "impetus": {
+      "added_on": "2026-09-16"
+    },
+    "inception": {
+      "added_on": "2026-09-16"
+    },
+    "outmoded": {
+      "added_on": "2026-09-16"
+    },
+    "antimicrobial": {
+      "added_on": "2026-09-17"
+    },
+    "dispense": {
+      "added_on": "2026-09-17"
+    },
+    "therapeutic": {
+      "added_on": "2026-09-17"
+    },
+    "dosage": {
+      "added_on": "2026-09-17"
+    },
+    "virulent": {
+      "added_on": "2026-09-17"
+    },
+    "contagion": {
+      "added_on": "2026-09-17"
+    },
+    "outbreak": {
+      "added_on": "2026-09-17"
+    },
+    "eradicate": {
+      "added_on": "2026-09-17"
+    },
+    "mutation": {
+      "added_on": "2026-09-17"
+    },
+    "commodity": {
+      "added_on": "2026-09-17"
+    },
+    "bankruptcy": {
+      "added_on": "2026-09-17"
+    },
+    "subscription": {
+      "added_on": "2026-09-17"
+    },
+    "hinder": {
+      "added_on": "2026-09-17"
+    },
+    "unravel": {
+      "added_on": "2026-09-17"
+    },
+    "spearhead": {
+      "added_on": "2026-09-17"
+    },
+    "transplant": {
+      "added_on": "2026-09-18"
+    },
+    "donor": {
+      "added_on": "2026-09-18"
+    },
+    "recipient": {
+      "added_on": "2026-09-18"
+    },
+    "cadaver": {
+      "added_on": "2026-09-18"
+    },
+    "opt-out": {
+      "added_on": "2026-09-18"
+    },
+    "bereaved": {
+      "added_on": "2026-09-18"
+    },
+    "altruism": {
+      "added_on": "2026-09-18"
+    },
+    "registry": {
+      "added_on": "2026-09-18"
+    },
+    "graft": {
+      "added_on": "2026-09-18"
+    },
+    "morbidity": {
+      "added_on": "2026-09-18"
+    },
+    "next of kin": {
+      "added_on": "2026-09-18"
+    },
+    "dignity": {
+      "added_on": "2026-09-18"
+    },
+    "tantamount": {
+      "added_on": "2026-09-18"
+    },
+    "quandary": {
+      "added_on": "2026-09-18"
+    },
+    "grapple": {
+      "added_on": "2026-09-18"
+    },
+    "pensioner": {
+      "added_on": "2026-09-19"
+    },
+    "annuity": {
+      "added_on": "2026-09-19"
+    },
+    "retiree": {
+      "added_on": "2026-09-19"
+    },
+    "beneficiary": {
+      "added_on": "2026-09-19"
+    },
+    "bequeath": {
+      "added_on": "2026-09-19"
+    },
+    "clawback": {
+      "added_on": "2026-09-19"
+    },
+    "vest": {
+      "added_on": "2026-09-19"
+    },
+    "indexation": {
+      "added_on": "2026-09-19"
+    },
+    "means-tested": {
+      "added_on": "2026-09-19"
+    },
+    "unfunded": {
+      "added_on": "2026-09-19"
+    },
+    "taper": {
+      "added_on": "2026-09-19"
+    },
+    "shore up": {
+      "added_on": "2026-09-19"
+    },
+    "loom": {
+      "added_on": "2026-09-19"
+    },
+    "thrift": {
+      "added_on": "2026-09-19"
+    },
+    "frugal": {
+      "added_on": "2026-09-19"
+    },
+    "ratepayer": {
+      "added_on": "2026-09-20"
+    },
+    "interconnection": {
+      "added_on": "2026-09-20"
+    },
+    "siting": {
+      "added_on": "2026-09-20"
+    },
+    "baseload": {
+      "added_on": "2026-09-20"
+    },
+    "abatement": {
+      "added_on": "2026-09-20"
+    },
+    "evaporative": {
+      "added_on": "2026-09-20"
+    },
+    "zoning": {
+      "added_on": "2026-09-20"
+    },
+    "latency": {
+      "added_on": "2026-09-20"
+    },
+    "drawdown": {
+      "added_on": "2026-09-20"
+    },
+    "pushback": {
+      "added_on": "2026-09-20"
+    },
+    "conciliatory": {
+      "added_on": "2026-09-20"
+    },
+    "culpable": {
+      "added_on": "2026-09-20"
+    },
+    "vindicate": {
+      "added_on": "2026-09-20"
+    },
+    "germane": {
+      "added_on": "2026-09-20"
+    },
+    "inordinate": {
+      "added_on": "2026-09-20"
+    },
+    "garment": {
+      "added_on": "2026-09-21"
+    },
+    "apparel": {
+      "added_on": "2026-09-21"
+    },
+    "textile": {
+      "added_on": "2026-09-21"
+    },
+    "incinerate": {
+      "added_on": "2026-09-21"
+    },
+    "secondhand": {
+      "added_on": "2026-09-21"
+    },
+    "consignment": {
+      "added_on": "2026-09-21"
+    },
+    "synthetic": {
+      "added_on": "2026-09-21"
+    },
+    "biodegradable": {
+      "added_on": "2026-09-21"
+    },
+    "effluent": {
+      "added_on": "2026-09-21"
+    },
+    "dump": {
+      "added_on": "2026-09-21"
+    },
+    "inventory": {
+      "added_on": "2026-09-21"
+    },
+    "markdown": {
+      "added_on": "2026-09-21"
+    },
+    "logistics": {
+      "added_on": "2026-09-21"
+    },
+    "discretionary": {
+      "added_on": "2026-09-21"
+    },
+    "repercussion": {
+      "added_on": "2026-09-21"
+    },
+    "occupancy": {
+      "added_on": "2026-09-22"
+    },
+    "foreclosure": {
+      "added_on": "2026-09-22"
+    },
+    "delinquency": {
+      "added_on": "2026-09-22"
+    },
+    "refinance": {
+      "added_on": "2026-09-22"
+    },
+    "appraisal": {
+      "added_on": "2026-09-22"
+    },
+    "repurpose": {
+      "added_on": "2026-09-22"
+    },
+    "overhang": {
+      "added_on": "2026-09-22"
+    },
+    "mothball": {
+      "added_on": "2026-09-22"
+    },
+    "egress": {
+      "added_on": "2026-09-22"
+    },
+    "setback": {
+      "added_on": "2026-09-22"
+    },
+    "foot traffic": {
+      "added_on": "2026-09-22"
+    },
+    "vacate": {
+      "added_on": "2026-09-22"
+    },
+    "unanimous": {
+      "added_on": "2026-09-22"
+    },
+    "belated": {
+      "added_on": "2026-09-22"
+    },
+    "hamstring": {
+      "added_on": "2026-09-22"
+    },
+    "disguise": {
+      "added_on": "2026-09-23"
+    },
+    "defect": {
+      "added_on": "2026-09-23"
+    },
+    "outright": {
+      "added_on": "2026-09-23"
+    },
+    "prominent": {
+      "added_on": "2026-09-23"
+    },
+    "counter": {
+      "added_on": "2026-09-23"
+    },
+    "fine print": {
+      "added_on": "2026-09-23"
+    },
+    "surreptitious": {
+      "added_on": "2026-09-23"
+    },
+    "stealth": {
+      "added_on": "2026-09-23"
+    },
+    "gouge": {
+      "added_on": "2026-09-23"
+    },
+    "conceal": {
+      "added_on": "2026-09-23"
+    },
+    "mislead": {
+      "added_on": "2026-09-23"
+    },
+    "transparency": {
+      "added_on": "2026-09-23"
+    },
+    "heuristic": {
+      "added_on": "2026-09-23"
+    },
+    "margin": {
+      "added_on": "2026-09-23"
+    },
+    "pass on": {
+      "added_on": "2026-09-23"
+    },
+    "illuminate": {
+      "added_on": "2026-09-24"
+    },
+    "nocturnal": {
+      "added_on": "2026-09-24"
+    },
+    "disorient": {
+      "added_on": "2026-09-24"
+    },
+    "aesthetic": {
+      "added_on": "2026-09-24"
+    },
+    "circadian": {
+      "added_on": "2026-09-24"
+    },
+    "luminous": {
+      "added_on": "2026-09-24"
+    },
+    "fixture": {
+      "added_on": "2026-09-24"
+    },
+    "rebound": {
+      "added_on": "2026-09-24"
+    },
+    "dim": {
+      "added_on": "2026-09-24"
+    },
+    "metabolic": {
+      "added_on": "2026-09-24"
+    },
+    "reversible": {
+      "added_on": "2026-09-24"
+    },
+    "invariably": {
+      "added_on": "2026-09-24"
+    },
+    "lenient": {
+      "added_on": "2026-09-24"
+    },
+    "exorbitant": {
+      "added_on": "2026-09-24"
+    },
+    "commence": {
+      "added_on": "2026-09-24"
+    },
+    "reproducibility": {
+      "added_on": "2026-09-25"
+    },
+    "peer review": {
+      "added_on": "2026-09-25"
+    },
+    "falsify": {
+      "added_on": "2026-09-25"
+    },
+    "fraudulent": {
+      "added_on": "2026-09-25"
+    },
+    "hypothesis": {
+      "added_on": "2026-09-25"
+    },
+    "bias": {
+      "added_on": "2026-09-25"
+    },
+    "flaw": {
+      "added_on": "2026-09-25"
+    },
+    "robust": {
+      "added_on": "2026-09-25"
+    },
+    "sensational": {
+      "added_on": "2026-09-25"
+    },
+    "prestigious": {
+      "added_on": "2026-09-25"
+    },
+    "plagiarism": {
+      "added_on": "2026-09-25"
+    },
+    "elusive": {
+      "added_on": "2026-09-25"
+    },
+    "inflate": {
+      "added_on": "2026-09-25"
+    },
+    "premature": {
+      "added_on": "2026-09-25"
+    },
+    "rectify": {
+      "added_on": "2026-09-25"
+    },
+    "invasive": {
+      "added_on": "2026-09-26"
+    },
+    "foothold": {
+      "added_on": "2026-09-26"
+    },
+    "quarantine": {
+      "added_on": "2026-09-26"
+    },
+    "infestation": {
+      "added_on": "2026-09-26"
+    },
+    "stowaway": {
+      "added_on": "2026-09-26"
+    },
+    "perish": {
+      "added_on": "2026-09-26"
+    },
+    "outcompete": {
+      "added_on": "2026-09-26"
+    },
+    "unchecked": {
+      "added_on": "2026-09-26"
+    },
+    "manifest": {
+      "added_on": "2026-09-26"
+    },
+    "biodiversity": {
+      "added_on": "2026-09-26"
+    },
+    "indigenous": {
+      "added_on": "2026-09-26"
+    },
+    "disperse": {
+      "added_on": "2026-09-26"
+    },
+    "lodge": {
+      "added_on": "2026-09-26"
+    },
+    "suspend": {
+      "added_on": "2026-09-26"
+    },
+    "preemptive": {
+      "added_on": "2026-09-26"
+    },
+    "edible": {
+      "added_on": "2026-09-27"
+    },
+    "spoilage": {
+      "added_on": "2026-09-27"
+    },
+    "expiration": {
+      "added_on": "2026-09-27"
+    },
+    "interchangeable": {
+      "added_on": "2026-09-27"
+    },
+    "upstream": {
+      "added_on": "2026-09-27"
+    },
+    "cosmetic": {
+      "added_on": "2026-09-27"
+    },
+    "produce": {
+      "added_on": "2026-09-27"
+    },
+    "redistribute": {
+      "added_on": "2026-09-27"
+    },
+    "compost": {
+      "added_on": "2026-09-27"
+    },
+    "stale": {
+      "added_on": "2026-09-27"
+    },
+    "blemish": {
+      "added_on": "2026-09-27"
+    },
+    "oblige": {
+      "added_on": "2026-09-27"
+    },
+    "negligent": {
+      "added_on": "2026-09-27"
+    },
+    "conscientious": {
+      "added_on": "2026-09-27"
+    },
+    "encompass": {
+      "added_on": "2026-09-27"
+    },
+    "installment": {
+      "added_on": "2026-09-28"
+    },
+    "splurge": {
+      "added_on": "2026-09-28"
+    },
+    "overextend": {
+      "added_on": "2026-09-28"
+    },
+    "creditworthiness": {
+      "added_on": "2026-09-28"
+    },
+    "lender": {
+      "added_on": "2026-09-28"
+    },
+    "frictionless": {
+      "added_on": "2026-09-28"
+    },
+    "impulsive": {
+      "added_on": "2026-09-28"
+    },
+    "obscure": {
+      "added_on": "2026-09-28"
+    },
+    "hardship": {
+      "added_on": "2026-09-28"
+    },
+    "overdraft": {
+      "added_on": "2026-09-28"
+    },
+    "garnish": {
+      "added_on": "2026-09-28"
+    },
+    "outstanding": {
+      "added_on": "2026-09-28"
+    },
+    "gratification": {
+      "added_on": "2026-09-28"
+    },
+    "reprieve": {
+      "added_on": "2026-09-28"
+    },
+    "pitfall": {
+      "added_on": "2026-09-28"
+    },
+    "isolation": {
+      "added_on": "2026-09-29"
+    },
+    "solitude": {
+      "added_on": "2026-09-29"
+    },
+    "epidemic": {
+      "added_on": "2026-09-29"
+    },
+    "sedentary": {
+      "added_on": "2026-09-29"
+    },
+    "dementia": {
+      "added_on": "2026-09-29"
+    },
+    "estrange": {
+      "added_on": "2026-09-29"
+    },
+    "recluse": {
+      "added_on": "2026-09-29"
+    },
+    "gregarious": {
+      "added_on": "2026-09-29"
+    },
+    "rapport": {
+      "added_on": "2026-09-29"
+    },
+    "camaraderie": {
+      "added_on": "2026-09-29"
+    },
+    "kinship": {
+      "added_on": "2026-09-29"
+    },
+    "confide": {
+      "added_on": "2026-09-29"
+    },
+    "fray": {
+      "added_on": "2026-09-29"
+    },
+    "insidious": {
+      "added_on": "2026-09-29"
+    },
+    "detrimental": {
+      "added_on": "2026-09-29"
+    },
+    "ridicule": {
+      "added_on": "2026-09-30"
+    },
+    "mundane": {
+      "added_on": "2026-09-30"
+    },
+    "trivial": {
+      "added_on": "2026-09-30"
+    },
+    "blur": {
+      "added_on": "2026-09-30"
+    },
+    "burnout": {
+      "added_on": "2026-09-30"
+    },
+    "tether": {
+      "added_on": "2026-09-30"
+    },
+    "incessant": {
+      "added_on": "2026-09-30"
+    },
+    "unwind": {
+      "added_on": "2026-09-30"
+    },
+    "absenteeism": {
+      "added_on": "2026-09-30"
+    },
+    "telecommute": {
+      "added_on": "2026-09-30"
+    },
+    "explicit": {
+      "added_on": "2026-09-30"
+    },
+    "telling": {
+      "added_on": "2026-09-30"
+    },
+    "reprimand": {
+      "added_on": "2026-09-30"
+    },
+    "tedious": {
+      "added_on": "2026-09-30"
+    },
+    "reiterate": {
+      "added_on": "2026-09-30"
+    },
+    "shrinkflation": {
+      "added_on": "2026-10-01"
+    },
+    "downsize": {
+      "added_on": "2026-10-01"
+    },
+    "imperceptible": {
+      "added_on": "2026-10-01"
+    },
+    "gauge": {
+      "added_on": "2026-10-01"
+    },
+    "savvy": {
+      "added_on": "2026-10-01"
+    },
+    "dilute": {
+      "added_on": "2026-10-01"
+    },
+    "disgruntled": {
+      "added_on": "2026-10-01"
+    },
+    "sleight of hand": {
+      "added_on": "2026-10-01"
+    },
+    "pricing power": {
+      "added_on": "2026-10-01"
+    },
+    "recalibrate": {
+      "added_on": "2026-10-01"
+    },
+    "rebate": {
+      "added_on": "2026-10-01"
+    },
+    "hefty": {
+      "added_on": "2026-10-01"
+    },
+    "nominal": {
+      "added_on": "2026-10-01"
+    },
+    "tally": {
+      "added_on": "2026-10-01"
+    },
+    "rife": {
+      "added_on": "2026-10-01"
+    },
+    "groggy": {
+      "added_on": "2026-10-02"
+    },
+    "drowsy": {
+      "added_on": "2026-10-02"
+    },
+    "doze": {
+      "added_on": "2026-10-02"
+    },
+    "tardiness": {
+      "added_on": "2026-10-02"
+    },
+    "punctual": {
+      "added_on": "2026-10-02"
+    },
+    "truancy": {
+      "added_on": "2026-10-02"
+    },
+    "fatigue": {
+      "added_on": "2026-10-02"
+    },
+    "lethargy": {
+      "added_on": "2026-10-02"
+    },
+    "sluggish": {
+      "added_on": "2026-10-02"
+    },
+    "insomnia": {
+      "added_on": "2026-10-02"
+    },
+    "ripple": {
+      "added_on": "2026-10-02"
+    },
+    "upheaval": {
+      "added_on": "2026-10-02"
+    },
+    "foster": {
+      "added_on": "2026-10-02"
+    },
+    "pivotal": {
+      "added_on": "2026-10-02"
+    },
+    "proficient": {
+      "added_on": "2026-10-02"
+    },
+    "tinker": {
+      "added_on": "2026-10-03"
+    },
+    "void": {
+      "added_on": "2026-10-03"
+    },
+    "monopolize": {
+      "added_on": "2026-10-03"
+    },
+    "diagnostic": {
+      "added_on": "2026-10-03"
+    },
+    "coalition": {
+      "added_on": "2026-10-03"
+    },
+    "lobby": {
+      "added_on": "2026-10-03"
+    },
+    "authorize": {
+      "added_on": "2026-10-03"
+    },
+    "restrictive": {
+      "added_on": "2026-10-03"
+    },
+    "disassemble": {
+      "added_on": "2026-10-03"
+    },
+    "pry": {
+      "added_on": "2026-10-03"
+    },
+    "incompatible": {
+      "added_on": "2026-10-03"
+    },
+    "aftermarket": {
+      "added_on": "2026-10-03"
+    },
+    "disposable": {
+      "added_on": "2026-10-03"
+    },
+    "amend": {
+      "added_on": "2026-10-03"
+    },
+    "squander": {
+      "added_on": "2026-10-03"
+    },
+    "desalination": {
+      "added_on": "2026-10-04"
+    },
+    "brine": {
+      "added_on": "2026-10-04"
+    },
+    "salinity": {
+      "added_on": "2026-10-04"
+    },
+    "membrane": {
+      "added_on": "2026-10-04"
+    },
+    "arid": {
+      "added_on": "2026-10-04"
+    },
+    "brackish": {
+      "added_on": "2026-10-04"
+    },
+    "plume": {
+      "added_on": "2026-10-04"
+    },
+    "seabed": {
+      "added_on": "2026-10-04"
+    },
+    "quench": {
+      "added_on": "2026-10-04"
+    },
+    "leakage": {
+      "added_on": "2026-10-04"
+    },
+    "wastewater": {
+      "added_on": "2026-10-04"
+    },
+    "conservation": {
+      "added_on": "2026-10-04"
+    },
+    "intractable": {
+      "added_on": "2026-10-04"
+    },
+    "hail": {
+      "added_on": "2026-10-04"
+    },
+    "finite": {
+      "added_on": "2026-10-04"
+    },
+    "fluctuate": {
+      "added_on": "2026-10-05"
+    },
+    "siphon": {
+      "added_on": "2026-10-05"
+    },
+    "scalper": {
+      "added_on": "2026-10-05"
+    },
+    "escalation": {
+      "added_on": "2026-10-05"
+    },
+    "bristle": {
+      "added_on": "2026-10-05"
+    },
+    "exploit": {
+      "added_on": "2026-10-05"
+    },
+    "spike": {
+      "added_on": "2026-10-05"
+    },
+    "tailor": {
+      "added_on": "2026-10-05"
+    },
+    "elasticity": {
+      "added_on": "2026-10-05"
+    },
+    "equitable": {
+      "added_on": "2026-10-05"
+    },
+    "rescind": {
+      "added_on": "2026-10-05"
+    },
+    "relinquish": {
+      "added_on": "2026-10-05"
+    },
+    "precedent": {
+      "added_on": "2026-10-05"
+    },
+    "contemplate": {
+      "added_on": "2026-10-05"
+    },
+    "endeavor": {
+      "added_on": "2026-10-05"
+    },
+    "transcript": {
+      "added_on": "2026-10-06"
+    },
+    "rubric": {
+      "added_on": "2026-10-06"
+    },
+    "differentiate": {
+      "added_on": "2026-10-06"
+    },
+    "compress": {
+      "added_on": "2026-10-06"
+    },
+    "indistinguishable": {
+      "added_on": "2026-10-06"
+    },
+    "antagonize": {
+      "added_on": "2026-10-06"
+    },
+    "placate": {
+      "added_on": "2026-10-06"
+    },
+    "confer": {
+      "added_on": "2026-10-06"
+    },
+    "mediocre": {
+      "added_on": "2026-10-06"
+    },
+    "exemplary": {
+      "added_on": "2026-10-06"
+    },
+    "benchmark": {
+      "added_on": "2026-10-06"
+    },
+    "deflate": {
+      "added_on": "2026-10-06"
+    },
+    "pander": {
+      "added_on": "2026-10-06"
+    },
+    "attest": {
+      "added_on": "2026-10-06"
+    },
+    "lament": {
+      "added_on": "2026-10-06"
+    },
+    "placebo": {
+      "added_on": "2026-10-07"
+    },
+    "physiological": {
+      "added_on": "2026-10-07"
+    },
+    "attenuate": {
+      "added_on": "2026-10-07"
+    },
+    "administer": {
+      "added_on": "2026-10-07"
+    },
+    "benign": {
+      "added_on": "2026-10-07"
+    },
+    "counterintuitive": {
+      "added_on": "2026-10-07"
+    },
+    "fraught": {
+      "added_on": "2026-10-07"
+    },
+    "clinician": {
+      "added_on": "2026-10-07"
+    },
+    "sham": {
+      "added_on": "2026-10-07"
+    },
+    "mimic": {
+      "added_on": "2026-10-07"
+    },
+    "analgesic": {
+      "added_on": "2026-10-07"
+    },
+    "endemic": {
+      "added_on": "2026-10-07"
+    },
+    "lucid": {
+      "added_on": "2026-10-07"
+    },
+    "reticent": {
+      "added_on": "2026-10-07"
+    },
+    "prerogative": {
+      "added_on": "2026-10-07"
+    },
+    "acoustic": {
+      "added_on": "2026-10-08"
+    },
+    "reverberate": {
+      "added_on": "2026-10-08"
+    },
+    "drown out": {
+      "added_on": "2026-10-08"
+    },
+    "navigate": {
+      "added_on": "2026-10-08"
+    },
+    "intensify": {
+      "added_on": "2026-10-08"
+    },
+    "abandon": {
+      "added_on": "2026-10-08"
+    },
+    "runoff": {
+      "added_on": "2026-10-08"
+    },
+    "slick": {
+      "added_on": "2026-10-08"
+    },
+    "frequency": {
+      "added_on": "2026-10-08"
+    },
+    "toxic": {
+      "added_on": "2026-10-08"
+    },
+    "hull": {
+      "added_on": "2026-10-08"
+    },
+    "muffle": {
+      "added_on": "2026-10-08"
+    },
+    "din": {
+      "added_on": "2026-10-08"
+    },
+    "modest": {
+      "added_on": "2026-10-08"
+    },
+    "document": {
+      "added_on": "2026-10-08"
+    },
+    "decipher": {
+      "added_on": "2026-10-09"
+    },
+    "posterity": {
+      "added_on": "2026-10-09"
+    },
+    "intact": {
+      "added_on": "2026-10-09"
+    },
+    "emulate": {
+      "added_on": "2026-10-09"
+    },
+    "preservation": {
+      "added_on": "2026-10-09"
+    },
+    "oblivion": {
+      "added_on": "2026-10-09"
+    },
+    "erasure": {
+      "added_on": "2026-10-09"
+    },
+    "fidelity": {
+      "added_on": "2026-10-09"
+    },
+    "artifact": {
+      "added_on": "2026-10-09"
+    },
+    "inscribe": {
+      "added_on": "2026-10-09"
+    },
+    "corrupt": {
+      "added_on": "2026-10-09"
+    },
+    "consign": {
+      "added_on": "2026-10-09"
+    },
+    "tenacious": {
+      "added_on": "2026-10-09"
+    },
+    "proactive": {
+      "added_on": "2026-10-09"
+    },
+    "facilitate": {
+      "added_on": "2026-10-09"
+    },
+    "cultivate": {
+      "added_on": "2026-10-10"
+    },
+    "livestock": {
+      "added_on": "2026-10-10"
+    },
+    "slaughter": {
+      "added_on": "2026-10-10"
+    },
+    "sterile": {
+      "added_on": "2026-10-10"
+    },
+    "hurdle": {
+      "added_on": "2026-10-10"
+    },
+    "parity": {
+      "added_on": "2026-10-10"
+    },
+    "scalable": {
+      "added_on": "2026-10-10"
+    },
+    "aversion": {
+      "added_on": "2026-10-10"
+    },
+    "squeamish": {
+      "added_on": "2026-10-10"
+    },
+    "misnomer": {
+      "added_on": "2026-10-10"
+    },
+    "inroads": {
+      "added_on": "2026-10-10"
+    },
+    "prototype": {
+      "added_on": "2026-10-10"
+    },
+    "authenticity": {
+      "added_on": "2026-10-10"
+    },
+    "allay": {
+      "added_on": "2026-10-10"
+    },
+    "dissuade": {
+      "added_on": "2026-10-10"
+    },
+    "gratuity": {
+      "added_on": "2026-10-11"
+    },
+    "patron": {
+      "added_on": "2026-10-11"
+    },
+    "customary": {
+      "added_on": "2026-10-11"
+    },
+    "masquerade": {
+      "added_on": "2026-10-11"
+    },
+    "resentful": {
+      "added_on": "2026-10-11"
+    },
+    "nudge": {
+      "added_on": "2026-10-11"
+    },
+    "supplement": {
+      "added_on": "2026-10-11"
+    },
+    "swivel": {
+      "added_on": "2026-10-11"
+    },
+    "etiquette": {
+      "added_on": "2026-10-11"
+    },
+    "begrudge": {
+      "added_on": "2026-10-11"
+    },
+    "relentless": {
+      "added_on": "2026-10-11"
+    },
+    "complicit": {
+      "added_on": "2026-10-11"
+    },
+    "frivolous": {
+      "added_on": "2026-10-11"
+    },
+    "fickle": {
+      "added_on": "2026-10-11"
+    },
+    "exasperate": {
+      "added_on": "2026-10-11"
+    },
+    "drudgery": {
+      "added_on": "2026-10-12"
+    },
+    "morale": {
+      "added_on": "2026-10-12"
+    },
+    "presenteeism": {
+      "added_on": "2026-10-12"
+    },
+    "pad": {
+      "added_on": "2026-10-12"
+    },
+    "busywork": {
+      "added_on": "2026-10-12"
+    },
+    "understaffed": {
+      "added_on": "2026-10-12"
+    },
+    "moonlight": {
+      "added_on": "2026-10-12"
+    },
+    "disengaged": {
+      "added_on": "2026-10-12"
+    },
+    "trim": {
+      "added_on": "2026-10-12"
+    },
+    "leeway": {
+      "added_on": "2026-10-12"
+    },
+    "sabbatical": {
+      "added_on": "2026-10-12"
+    },
+    "caveat": {
+      "added_on": "2026-10-12"
+    },
+    "extrapolate": {
+      "added_on": "2026-10-12"
+    },
+    "conflate": {
+      "added_on": "2026-10-12"
+    },
+    "outlier": {
+      "added_on": "2026-10-12"
+    },
+    "eyewitness": {
+      "added_on": "2026-10-13"
+    },
+    "testimony": {
+      "added_on": "2026-10-13"
+    },
+    "recollection": {
+      "added_on": "2026-10-13"
+    },
+    "malleable": {
+      "added_on": "2026-10-13"
+    },
+    "exonerate": {
+      "added_on": "2026-10-13"
+    },
+    "conviction": {
+      "added_on": "2026-10-13"
+    },
+    "distort": {
+      "added_on": "2026-10-13"
+    },
+    "reconstruct": {
+      "added_on": "2026-10-13"
+    },
+    "lineup": {
+      "added_on": "2026-10-13"
+    },
+    "suggestible": {
+      "added_on": "2026-10-13"
+    },
+    "erroneous": {
+      "added_on": "2026-10-13"
+    },
+    "vivid": {
+      "added_on": "2026-10-13"
+    },
+    "admissible": {
+      "added_on": "2026-10-13"
+    },
+    "juror": {
+      "added_on": "2026-10-13"
+    },
+    "overturn": {
+      "added_on": "2026-10-13"
+    },
+    "boon": {
+      "added_on": "2026-10-14"
+    },
+    "bane": {
+      "added_on": "2026-10-14"
+    },
+    "hollow out": {
+      "added_on": "2026-10-14"
+    },
+    "sour": {
+      "added_on": "2026-10-14"
+    },
+    "ashore": {
+      "added_on": "2026-10-14"
+    },
+    "falter": {
+      "added_on": "2026-10-14"
+    },
+    "lifeblood": {
+      "added_on": "2026-10-14"
+    },
+    "throng": {
+      "added_on": "2026-10-14"
+    },
+    "quaint": {
+      "added_on": "2026-10-14"
+    },
+    "commodify": {
+      "added_on": "2026-10-14"
+    },
+    "hospitality": {
+      "added_on": "2026-10-14"
+    },
+    "price out": {
+      "added_on": "2026-10-14"
+    },
+    "court": {
+      "added_on": "2026-10-14"
+    },
+    "garner": {
+      "added_on": "2026-10-14"
+    },
+    "relegate": {
+      "added_on": "2026-10-14"
+    },
+    "rarity": {
+      "added_on": "2026-10-15"
+    },
+    "contrived": {
+      "added_on": "2026-10-15"
+    },
+    "mystique": {
+      "added_on": "2026-10-15"
+    },
+    "plunge": {
+      "added_on": "2026-10-15"
+    },
+    "spurn": {
+      "added_on": "2026-10-15"
+    },
+    "ploy": {
+      "added_on": "2026-10-15"
+    },
+    "cachet": {
+      "added_on": "2026-10-15"
+    },
+    "resale": {
+      "added_on": "2026-10-15"
+    },
+    "depreciate": {
+      "added_on": "2026-10-15"
+    },
+    "covet": {
+      "added_on": "2026-10-15"
+    },
+    "allure": {
+      "added_on": "2026-10-15"
+    },
+    "flaunt": {
+      "added_on": "2026-10-15"
+    },
+    "connoisseur": {
+      "added_on": "2026-10-15"
+    },
+    "fungible": {
+      "added_on": "2026-10-15"
+    },
+    "erstwhile": {
+      "added_on": "2026-10-15"
+    },
+    "fallacy": {
+      "added_on": "2026-10-16"
+    },
+    "irretrievable": {
+      "added_on": "2026-10-16"
+    },
+    "cling": {
+      "added_on": "2026-10-16"
+    },
+    "doomed": {
+      "added_on": "2026-10-16"
+    },
+    "stubborn": {
+      "added_on": "2026-10-16"
+    },
+    "admission": {
+      "added_on": "2026-10-16"
+    },
+    "sting": {
+      "added_on": "2026-10-16"
+    },
+    "immune": {
+      "added_on": "2026-10-16"
+    },
+    "champion": {
+      "added_on": "2026-10-16"
+    },
+    "perseverance": {
+      "added_on": "2026-10-16"
+    },
+    "reassess": {
+      "added_on": "2026-10-16"
+    },
+    "ruinous": {
+      "added_on": "2026-10-16"
+    },
+    "rationalize": {
+      "added_on": "2026-10-16"
+    },
+    "hindsight": {
+      "added_on": "2026-10-16"
+    },
+    "write off": {
+      "added_on": "2026-10-16"
+    },
+    "predator": {
+      "added_on": "2026-10-17"
+    },
+    "prey": {
+      "added_on": "2026-10-17"
+    },
+    "graze": {
+      "added_on": "2026-10-17"
+    },
+    "reintroduce": {
+      "added_on": "2026-10-17"
+    },
+    "regenerate": {
+      "added_on": "2026-10-17"
+    },
+    "extinct": {
+      "added_on": "2026-10-17"
+    },
+    "cull": {
+      "added_on": "2026-10-17"
+    },
+    "carcass": {
+      "added_on": "2026-10-17"
+    },
+    "scavenger": {
+      "added_on": "2026-10-17"
+    },
+    "keystone": {
+      "added_on": "2026-10-17"
+    },
+    "compelling": {
+      "added_on": "2026-10-17"
+    },
+    "oversimplify": {
+      "added_on": "2026-10-17"
+    },
+    "plight": {
+      "added_on": "2026-10-17"
+    },
+    "embolden": {
+      "added_on": "2026-10-17"
+    },
+    "misgiving": {
+      "added_on": "2026-10-17"
+    },
+    "infiltrate": {
+      "added_on": "2026-10-18"
+    },
+    "murky": {
+      "added_on": "2026-10-18"
+    },
+    "ingest": {
+      "added_on": "2026-10-18"
+    },
+    "unfounded": {
+      "added_on": "2026-10-18"
+    },
+    "standardize": {
+      "added_on": "2026-10-18"
+    },
+    "magnitude": {
+      "added_on": "2026-10-18"
+    },
+    "alarmist": {
+      "added_on": "2026-10-18"
+    },
+    "accumulate": {
+      "added_on": "2026-10-18"
+    },
+    "pristine": {
+      "added_on": "2026-10-18"
+    },
+    "rule out": {
+      "added_on": "2026-10-18"
+    },
+    "substantiate": {
+      "added_on": "2026-10-18"
+    },
+    "speculate": {
+      "added_on": "2026-10-18"
+    },
+    "allege": {
+      "added_on": "2026-10-18"
+    },
+    "incidence": {
+      "added_on": "2026-10-18"
+    },
+    "exaggerate": {
+      "added_on": "2026-10-18"
+    },
+    "anchor": {
+      "added_on": "2026-10-19"
+    },
+    "quirk": {
+      "added_on": "2026-10-19"
+    },
+    "latch onto": {
+      "added_on": "2026-10-19"
+    },
+    "timid": {
+      "added_on": "2026-10-19"
+    },
+    "seasoned": {
+      "added_on": "2026-10-19"
+    },
+    "scarcely": {
+      "added_on": "2026-10-19"
+    },
+    "neutralize": {
+      "added_on": "2026-10-19"
+    },
+    "blunt": {
+      "added_on": "2026-10-19"
+    },
+    "remedy": {
+      "added_on": "2026-10-19"
+    },
+    "haggle": {
+      "added_on": "2026-10-19"
+    },
+    "lowball": {
+      "added_on": "2026-10-19"
+    },
+    "impressionable": {
+      "added_on": "2026-10-19"
+    },
+    "cognitive": {
+      "added_on": "2026-10-19"
+    },
+    "irrational": {
+      "added_on": "2026-10-19"
+    },
+    "verdict": {
+      "added_on": "2026-10-19"
+    },
+    "vagary": {
+      "added_on": "2026-10-20"
+    },
+    "erratic": {
+      "added_on": "2026-10-20"
+    },
+    "saddle": {
+      "added_on": "2026-10-20"
+    },
+    "niche": {
+      "added_on": "2026-10-20"
+    },
+    "hydroponics": {
+      "added_on": "2026-10-20"
+    },
+    "photosynthesis": {
+      "added_on": "2026-10-20"
+    },
+    "horticulture": {
+      "added_on": "2026-10-20"
+    },
+    "capital-intensive": {
+      "added_on": "2026-10-20"
+    },
+    "hype": {
+      "added_on": "2026-10-20"
+    },
+    "liquidate": {
+      "added_on": "2026-10-20"
+    },
+    "swell": {
+      "added_on": "2026-10-20"
+    },
+    "pesticide": {
+      "added_on": "2026-10-20"
+    },
+    "high-profile": {
+      "added_on": "2026-10-20"
+    },
+    "ameliorate": {
+      "added_on": "2026-10-20"
+    },
+    "unwieldy": {
+      "added_on": "2026-10-20"
+    },
+    "obliterate": {
+      "added_on": "2026-10-21"
+    },
+    "advent": {
+      "added_on": "2026-10-21"
+    },
+    "incandescent": {
+      "added_on": "2026-10-21"
+    },
+    "hue": {
+      "added_on": "2026-10-21"
+    },
+    "celestial": {
+      "added_on": "2026-10-21"
+    },
+    "hatchling": {
+      "added_on": "2026-10-21"
+    },
+    "dazzle": {
+      "added_on": "2026-10-21"
+    },
+    "beacon": {
+      "added_on": "2026-10-21"
+    },
+    "extinguish": {
+      "added_on": "2026-10-21"
+    },
+    "ambient": {
+      "added_on": "2026-10-21"
+    },
+    "dusk": {
+      "added_on": "2026-10-21"
+    },
+    "disrupt": {
+      "added_on": "2026-10-21"
+    },
+    "byproduct": {
+      "added_on": "2026-10-21"
+    },
+    "trade-off": {
+      "added_on": "2026-10-21"
+    },
+    "subtle": {
+      "added_on": "2026-10-21"
+    },
+    "grudgingly": {
+      "added_on": "2026-10-22"
+    },
+    "ritual": {
+      "added_on": "2026-10-22"
+    },
+    "biannual": {
+      "added_on": "2026-10-22"
+    },
+    "uptick": {
+      "added_on": "2026-10-22"
+    },
+    "rob": {
+      "added_on": "2026-10-22"
+    },
+    "quarrel": {
+      "added_on": "2026-10-22"
+    },
+    "stall": {
+      "added_on": "2026-10-22"
+    },
+    "dilemma": {
+      "added_on": "2026-10-22"
+    },
+    "synchronize": {
+      "added_on": "2026-10-22"
+    },
+    "irony": {
+      "added_on": "2026-10-22"
+    },
+    "supposed": {
+      "added_on": "2026-10-22"
+    },
+    "prolong": {
+      "added_on": "2026-10-22"
+    },
+    "precede": {
+      "added_on": "2026-10-22"
+    },
+    "incidental": {
+      "added_on": "2026-10-22"
+    },
+    "pertinent": {
+      "added_on": "2026-10-22"
+    },
+    "microbe": {
+      "added_on": "2026-10-23"
+    },
+    "reside": {
+      "added_on": "2026-10-23"
+    },
+    "upend": {
+      "added_on": "2026-10-23"
+    },
+    "ferment": {
+      "added_on": "2026-10-23"
+    },
+    "inflammation": {
+      "added_on": "2026-10-23"
+    },
+    "probiotic": {
+      "added_on": "2026-10-23"
+    },
+    "symbiotic": {
+      "added_on": "2026-10-23"
+    },
+    "colonize": {
+      "added_on": "2026-10-23"
+    },
+    "dietary": {
+      "added_on": "2026-10-23"
+    },
+    "digestion": {
+      "added_on": "2026-10-23"
+    },
+    "marked": {
+      "added_on": "2026-10-23"
+    },
+    "composition": {
+      "added_on": "2026-10-23"
+    },
+    "tolerate": {
+      "added_on": "2026-10-23"
+    },
+    "caution": {
+      "added_on": "2026-10-23"
+    },
+    "salutary": {
+      "added_on": "2026-10-23"
+    },
+    "overwhelm": {
+      "added_on": "2026-10-24"
+    },
+    "assortment": {
+      "added_on": "2026-10-24"
+    },
+    "indecisive": {
+      "added_on": "2026-10-24"
+    },
+    "procrastinate": {
+      "added_on": "2026-10-24"
+    },
+    "remorse": {
+      "added_on": "2026-10-24"
+    },
+    "fastidious": {
+      "added_on": "2026-10-24"
+    },
+    "upscale": {
+      "added_on": "2026-10-24"
+    },
+    "cater": {
+      "added_on": "2026-10-24"
+    },
+    "conceivable": {
+      "added_on": "2026-10-24"
+    },
+    "abundance": {
+      "added_on": "2026-10-24"
+    },
+    "plethora": {
+      "added_on": "2026-10-24"
+    },
+    "empower": {
+      "added_on": "2026-10-24"
+    },
+    "subsequent": {
+      "added_on": "2026-10-24"
+    },
+    "taxing": {
+      "added_on": "2026-10-24"
+    },
+    "striking": {
+      "added_on": "2026-10-24"
+    },
+    "bleach": {
+      "added_on": "2026-10-25"
+    },
+    "expel": {
+      "added_on": "2026-10-25"
+    },
+    "tolerance": {
+      "added_on": "2026-10-25"
+    },
+    "ingenious": {
+      "added_on": "2026-10-25"
+    },
+    "painstaking": {
+      "added_on": "2026-10-25"
+    },
+    "lull": {
+      "added_on": "2026-10-25"
+    },
+    "acidification": {
+      "added_on": "2026-10-25"
+    },
+    "decimate": {
+      "added_on": "2026-10-25"
+    },
+    "marine": {
+      "added_on": "2026-10-25"
+    },
+    "propagate": {
+      "added_on": "2026-10-25"
+    },
+    "dissipate": {
+      "added_on": "2026-10-25"
+    },
+    "intervene": {
+      "added_on": "2026-10-25"
+    },
+    "pinpoint": {
+      "added_on": "2026-10-25"
+    },
+    "underscore": {
+      "added_on": "2026-10-25"
+    },
+    "envisage": {
+      "added_on": "2026-10-25"
+    },
+    "referral": {
+      "added_on": "2026-10-26"
+    },
+    "affliction": {
+      "added_on": "2026-10-26"
+    },
+    "holistic": {
+      "added_on": "2026-10-26"
+    },
+    "pharmaceutical": {
+      "added_on": "2026-10-26"
+    },
+    "alienation": {
+      "added_on": "2026-10-26"
+    },
+    "overburdened": {
+      "added_on": "2026-10-26"
+    },
+    "medicalize": {
+      "added_on": "2026-10-26"
+    },
+    "scant": {
+      "added_on": "2026-10-26"
+    },
+    "quantify": {
+      "added_on": "2026-10-26"
+    },
+    "beleaguered": {
+      "added_on": "2026-10-26"
+    },
+    "fledgling": {
+      "added_on": "2026-10-26"
+    },
+    "ostracize": {
+      "added_on": "2026-10-26"
+    },
+    "sociable": {
+      "added_on": "2026-10-26"
+    },
+    "triage": {
+      "added_on": "2026-10-26"
+    },
+    "palliative": {
+      "added_on": "2026-10-26"
+    },
+    "redeem": {
+      "added_on": "2026-10-27"
+    },
+    "perk": {
+      "added_on": "2026-10-27"
+    },
+    "issuer": {
+      "added_on": "2026-10-27"
+    },
+    "mint": {
+      "added_on": "2026-10-27"
+    },
+    "breakage": {
+      "added_on": "2026-10-27"
+    },
+    "ancillary": {
+      "added_on": "2026-10-27"
+    },
+    "tier": {
+      "added_on": "2026-10-27"
+    },
+    "voucher": {
+      "added_on": "2026-10-27"
+    },
+    "lock-in": {
+      "added_on": "2026-10-27"
+    },
+    "recourse": {
+      "added_on": "2026-10-27"
+    },
+    "fiduciary": {
+      "added_on": "2026-10-27"
+    },
+    "prorate": {
+      "added_on": "2026-10-27"
+    },
+    "unequivocal": {
+      "added_on": "2026-10-27"
+    },
+    "deplore": {
+      "added_on": "2026-10-27"
+    },
+    "reprisal": {
+      "added_on": "2026-10-27"
+    },
+    "pedometer": {
+      "added_on": "2026-10-28"
+    },
+    "originate": {
+      "added_on": "2026-10-28"
+    },
+    "plateau": {
+      "added_on": "2026-10-28"
+    },
+    "fixate": {
+      "added_on": "2026-10-28"
+    },
+    "craze": {
+      "added_on": "2026-10-28"
+    },
+    "humbling": {
+      "added_on": "2026-10-28"
+    },
+    "reassuring": {
+      "added_on": "2026-10-28"
+    },
+    "steep": {
+      "added_on": "2026-10-28"
+    },
+    "cardiovascular": {
+      "added_on": "2026-10-28"
+    },
+    "brisk": {
+      "added_on": "2026-10-28"
+    },
+    "gimmick": {
+      "added_on": "2026-10-28"
+    },
+    "catchy": {
+      "added_on": "2026-10-28"
+    },
+    "metric": {
+      "added_on": "2026-10-28"
+    },
+    "physician": {
+      "added_on": "2026-10-28"
+    },
+    "discourage": {
+      "added_on": "2026-10-28"
+    },
+    "thwart": {
+      "added_on": "2026-10-29"
+    },
+    "coax": {
+      "added_on": "2026-10-29"
+    },
+    "recurring": {
+      "added_on": "2026-10-29"
+    },
+    "convoluted": {
+      "added_on": "2026-10-29"
+    },
+    "churn": {
+      "added_on": "2026-10-29"
+    },
+    "terminate": {
+      "added_on": "2026-10-29"
+    },
+    "revoke": {
+      "added_on": "2026-10-29"
+    },
+    "clamp down": {
+      "added_on": "2026-10-29"
+    },
+    "unwitting": {
+      "added_on": "2026-10-29"
+    },
+    "manipulative": {
+      "added_on": "2026-10-29"
+    },
+    "obstruct": {
+      "added_on": "2026-10-29"
+    },
+    "dupe": {
+      "added_on": "2026-10-29"
+    },
+    "rein in": {
+      "added_on": "2026-10-29"
+    },
+    "nuisance": {
+      "added_on": "2026-10-29"
+    },
+    "heed": {
+      "added_on": "2026-10-29"
+    },
+    "resin": {
+      "added_on": "2026-10-30"
+    },
+    "polymer": {
+      "added_on": "2026-10-30"
+    },
+    "virgin": {
+      "added_on": "2026-10-30"
+    },
+    "downcycle": {
+      "added_on": "2026-10-30"
+    },
+    "greenwashing": {
+      "added_on": "2026-10-30"
+    },
+    "bale": {
+      "added_on": "2026-10-30"
+    },
+    "sift": {
+      "added_on": "2026-10-30"
+    },
+    "brittle": {
+      "added_on": "2026-10-30"
+    },
+    "apathy": {
+      "added_on": "2026-10-30"
+    },
+    "deflect": {
+      "added_on": "2026-10-30"
+    },
+    "conscience": {
+      "added_on": "2026-10-30"
+    },
+    "soothe": {
+      "added_on": "2026-10-30"
+    },
+    "concur": {
+      "added_on": "2026-10-30"
+    },
+    "outsource": {
+      "added_on": "2026-10-30"
+    },
+    "beholden": {
+      "added_on": "2026-10-30"
+    },
+    "exhilarate": {
+      "added_on": "2026-10-31"
+    },
+    "savor": {
+      "added_on": "2026-10-31"
+    },
+    "hone": {
+      "added_on": "2026-10-31"
+    },
+    "trepidation": {
+      "added_on": "2026-10-31"
+    },
+    "macabre": {
+      "added_on": "2026-10-31"
+    },
+    "visceral": {
+      "added_on": "2026-10-31"
+    },
+    "catharsis": {
+      "added_on": "2026-10-31"
+    },
+    "desensitize": {
+      "added_on": "2026-10-31"
+    },
+    "uncanny": {
+      "added_on": "2026-10-31"
+    },
+    "innate": {
+      "added_on": "2026-10-31"
+    },
+    "insatiable": {
+      "added_on": "2026-10-31"
+    },
+    "complementary": {
+      "added_on": "2026-10-31"
+    },
+    "conjecture": {
+      "added_on": "2026-10-31"
+    },
+    "lackluster": {
+      "added_on": "2026-10-31"
+    },
+    "headwind": {
+      "added_on": "2026-10-31"
+    },
+    "vestige": {
+      "added_on": "2026-11-01"
+    },
+    "archaic": {
+      "added_on": "2026-11-01"
+    },
+    "negate": {
+      "added_on": "2026-11-01"
+    },
+    "misalignment": {
+      "added_on": "2026-11-01"
+    },
+    "cardiac": {
+      "added_on": "2026-11-01"
+    },
+    "coincide": {
+      "added_on": "2026-11-01"
+    },
+    "latitude": {
+      "added_on": "2026-11-01"
+    },
+    "solstice": {
+      "added_on": "2026-11-01"
+    },
+    "stalemate": {
+      "added_on": "2026-11-01"
+    },
+    "bicker": {
+      "added_on": "2026-11-01"
+    },
+    "grumble": {
+      "added_on": "2026-11-01"
+    },
+    "sentiment": {
+      "added_on": "2026-11-01"
+    },
+    "vociferous": {
+      "added_on": "2026-11-01"
+    },
+    "amenable": {
+      "added_on": "2026-11-01"
+    },
+    "perfunctory": {
+      "added_on": "2026-11-01"
+    },
+    "spatial": {
+      "added_on": "2026-11-02"
+    },
+    "landmark": {
+      "added_on": "2026-11-02"
+    },
+    "atrophy": {
+      "added_on": "2026-11-02"
+    },
+    "recall": {
+      "added_on": "2026-11-02"
+    },
+    "orientation": {
+      "added_on": "2026-11-02"
+    },
+    "habitual": {
+      "added_on": "2026-11-02"
+    },
+    "conversely": {
+      "added_on": "2026-11-02"
+    },
+    "inclined": {
+      "added_on": "2026-11-02"
+    },
+    "substitute": {
+      "added_on": "2026-11-02"
+    },
+    "plasticity": {
+      "added_on": "2026-11-02"
+    },
+    "vicinity": {
+      "added_on": "2026-11-02"
+    },
+    "meander": {
+      "added_on": "2026-11-02"
+    },
+    "rudimentary": {
+      "added_on": "2026-11-02"
+    },
+    "prolific": {
+      "added_on": "2026-11-02"
+    },
+    "deficiency": {
+      "added_on": "2026-11-02"
+    },
+    "erupt": {
+      "added_on": "2026-11-03"
+    },
+    "magma": {
+      "added_on": "2026-11-03"
+    },
+    "molten": {
+      "added_on": "2026-11-03"
+    },
+    "precursor": {
+      "added_on": "2026-11-03"
+    },
+    "subterranean": {
+      "added_on": "2026-11-03"
+    },
+    "fissure": {
+      "added_on": "2026-11-03"
+    },
+    "tectonic": {
+      "added_on": "2026-11-03"
+    },
+    "ominous": {
+      "added_on": "2026-11-03"
+    },
+    "rumble": {
+      "added_on": "2026-11-03"
+    },
+    "preparedness": {
+      "added_on": "2026-11-03"
+    },
+    "cordon off": {
+      "added_on": "2026-11-03"
+    },
+    "unscathed": {
+      "added_on": "2026-11-03"
+    },
+    "hasten": {
+      "added_on": "2026-11-03"
+    },
+    "exponential": {
+      "added_on": "2026-11-03"
+    },
+    "brink": {
+      "added_on": "2026-11-03"
+    },
+    "antitrust": {
+      "added_on": "2026-11-05"
+    },
+    "merger": {
+      "added_on": "2026-11-05"
+    },
+    "yardstick": {
+      "added_on": "2026-11-05"
+    },
+    "dominant": {
+      "added_on": "2026-11-05"
+    },
+    "harvest": {
+      "added_on": "2026-11-05"
+    },
+    "behemoth": {
+      "added_on": "2026-11-05"
+    },
+    "acquisition": {
+      "added_on": "2026-11-05"
+    },
+    "dub": {
+      "added_on": "2026-11-05"
+    },
+    "regulator": {
+      "added_on": "2026-11-05"
+    },
+    "conglomerate": {
+      "added_on": "2026-11-05"
+    },
+    "rival": {
+      "added_on": "2026-11-05"
+    },
+    "burden of proof": {
+      "added_on": "2026-11-05"
+    },
+    "amicable": {
+      "added_on": "2026-11-05"
+    },
+    "succinct": {
+      "added_on": "2026-11-05"
+    },
+    "impending": {
+      "added_on": "2026-11-05"
+    },
+    "resurrect": {
+      "added_on": "2026-11-11"
+    },
+    "revive": {
+      "added_on": "2026-11-11"
+    },
+    "hybrid": {
+      "added_on": "2026-11-11"
+    },
+    "ancestor": {
+      "added_on": "2026-11-11"
+    },
+    "genome": {
+      "added_on": "2026-11-11"
+    },
+    "tweak": {
+      "added_on": "2026-11-11"
+    },
+    "endangered": {
+      "added_on": "2026-11-11"
+    },
+    "roam": {
+      "added_on": "2026-11-11"
+    },
+    "surrogate": {
+      "added_on": "2026-11-11"
+    },
+    "embryo": {
+      "added_on": "2026-11-11"
+    },
+    "specimen": {
+      "added_on": "2026-11-11"
+    },
+    "hubris": {
+      "added_on": "2026-11-11"
+    },
+    "lifeline": {
+      "added_on": "2026-11-11"
+    },
+    "herald": {
+      "added_on": "2026-11-11"
+    },
+    "distraction": {
+      "added_on": "2026-11-11"
+    },
+    "fungus": {
+      "added_on": "2026-11-12"
+    },
+    "seedling": {
+      "added_on": "2026-11-12"
+    },
+    "nourish": {
+      "added_on": "2026-11-12"
+    },
+    "nutrient": {
+      "added_on": "2026-11-12"
+    },
+    "ecologist": {
+      "added_on": "2026-11-12"
+    },
+    "germinate": {
+      "added_on": "2026-11-12"
+    },
+    "channel": {
+      "added_on": "2026-11-12"
+    },
+    "anthropomorphize": {
+      "added_on": "2026-11-12"
+    },
+    "decompose": {
+      "added_on": "2026-11-12"
+    },
+    "narrative": {
+      "added_on": "2026-11-12"
+    },
+    "seize on": {
+      "added_on": "2026-11-12"
+    },
+    "captivating": {
+      "added_on": "2026-11-12"
+    },
+    "metaphor": {
+      "added_on": "2026-11-12"
+    },
+    "outrun": {
+      "added_on": "2026-11-12"
+    },
+    "imaginary": {
+      "added_on": "2026-11-12"
+    },
+    "balloon": {
+      "added_on": "2026-11-13"
+    },
+    "juggle": {
+      "added_on": "2026-11-13"
+    },
+    "revolving": {
+      "added_on": "2026-11-13"
+    },
+    "bureau": {
+      "added_on": "2026-11-13"
+    },
+    "max out": {
+      "added_on": "2026-11-13"
+    },
+    "bounce": {
+      "added_on": "2026-11-13"
+    },
+    "stretched": {
+      "added_on": "2026-11-13"
+    },
+    "phantom": {
+      "added_on": "2026-11-13"
+    },
+    "usury": {
+      "added_on": "2026-11-13"
+    },
+    "amass": {
+      "added_on": "2026-11-13"
+    },
+    "mounting": {
+      "added_on": "2026-11-13"
+    },
+    "repossess": {
+      "added_on": "2026-11-13"
+    },
+    "loan shark": {
+      "added_on": "2026-11-13"
+    },
+    "grasp": {
+      "added_on": "2026-11-13"
+    },
+    "embezzle": {
+      "added_on": "2026-11-13"
+    },
+    "companionship": {
+      "added_on": "2026-11-14"
+    },
+    "seclusion": {
+      "added_on": "2026-11-14"
+    },
+    "debilitating": {
+      "added_on": "2026-11-14"
+    },
+    "outreach": {
+      "added_on": "2026-11-14"
+    },
+    "solace": {
+      "added_on": "2026-11-14"
+    },
+    "communal": {
+      "added_on": "2026-11-14"
+    },
+    "preventive": {
+      "added_on": "2026-11-14"
+    },
+    "cohesion": {
+      "added_on": "2026-11-14"
+    },
+    "cost-effective": {
+      "added_on": "2026-11-14"
+    },
+    "underserved": {
+      "added_on": "2026-11-14"
+    },
+    "forthright": {
+      "added_on": "2026-11-14"
+    },
+    "renege": {
+      "added_on": "2026-11-14"
+    },
+    "embroil": {
+      "added_on": "2026-11-14"
+    },
+    "headway": {
+      "added_on": "2026-11-14"
+    },
+    "deluge": {
+      "added_on": "2026-11-14"
+    },
+    "spring up": {
+      "added_on": "2026-11-15"
+    },
+    "prime": {
+      "added_on": "2026-11-15"
+    },
+    "shaky": {
+      "added_on": "2026-11-15"
+    },
+    "booster": {
+      "added_on": "2026-11-15"
+    },
+    "funnel": {
+      "added_on": "2026-11-15"
+    },
+    "skim": {
+      "added_on": "2026-11-15"
+    },
+    "fold": {
+      "added_on": "2026-11-15"
+    },
+    "gatekeeper": {
+      "added_on": "2026-11-15"
+    },
+    "clientele": {
+      "added_on": "2026-11-15"
+    },
+    "cannibalize": {
+      "added_on": "2026-11-15"
+    },
+    "monopsony": {
+      "added_on": "2026-11-15"
+    },
+    "bottom line": {
+      "added_on": "2026-11-15"
+    },
+    "perpetual": {
+      "added_on": "2026-11-15"
+    },
+    "endow": {
+      "added_on": "2026-11-15"
+    },
+    "renounce": {
+      "added_on": "2026-11-15"
+    },
+    "combustible": {
+      "added_on": "2026-11-16"
+    },
+    "certify": {
+      "added_on": "2026-11-16"
+    },
+    "fatality": {
+      "added_on": "2026-11-16"
+    },
+    "cramped": {
+      "added_on": "2026-11-16"
+    },
+    "faulty": {
+      "added_on": "2026-11-16"
+    },
+    "flout": {
+      "added_on": "2026-11-16"
+    },
+    "inhale": {
+      "added_on": "2026-11-16"
+    },
+    "substandard": {
+      "added_on": "2026-11-16"
+    },
+    "confiscate": {
+      "added_on": "2026-11-16"
+    },
+    "rogue": {
+      "added_on": "2026-11-16"
+    },
+    "fume": {
+      "added_on": "2026-11-16"
+    },
+    "mandatory": {
+      "added_on": "2026-11-16"
+    },
+    "impose": {
+      "added_on": "2026-11-16"
+    },
+    "egregious": {
+      "added_on": "2026-11-16"
+    },
+    "catalyst": {
+      "added_on": "2026-11-16"
+    },
+    "copyright": {
+      "added_on": "2026-11-18"
+    },
+    "lawsuit": {
+      "added_on": "2026-11-18"
+    },
+    "plaintiff": {
+      "added_on": "2026-11-18"
+    },
+    "derivative": {
+      "added_on": "2026-11-18"
+    },
+    "transformative": {
+      "added_on": "2026-11-18"
+    },
+    "authorship": {
+      "added_on": "2026-11-18"
+    },
+    "originality": {
+      "added_on": "2026-11-18"
+    },
+    "verbatim": {
+      "added_on": "2026-11-18"
+    },
+    "scrape": {
+      "added_on": "2026-11-18"
+    },
+    "license": {
+      "added_on": "2026-11-18"
+    },
+    "fair use": {
+      "added_on": "2026-11-18"
+    },
+    "monetize": {
+      "added_on": "2026-11-18"
+    },
+    "pittance": {
+      "added_on": "2026-11-18"
+    },
+    "homogenize": {
+      "added_on": "2026-11-18"
+    },
+    "uphold": {
+      "added_on": "2026-11-18"
+    },
+    "rollout": {
+      "added_on": "2026-11-19"
+    },
+    "tepid": {
+      "added_on": "2026-11-19"
+    },
+    "programmable": {
+      "added_on": "2026-11-19"
+    },
+    "pseudonymous": {
+      "added_on": "2026-11-19"
+    },
+    "cap": {
+      "added_on": "2026-11-19"
+    },
+    "holdings": {
+      "added_on": "2026-11-19"
+    },
+    "bank run": {
+      "added_on": "2026-11-19"
+    },
+    "pilot": {
+      "added_on": "2026-11-19"
+    },
+    "dystopian": {
+      "added_on": "2026-11-19"
+    },
+    "far-fetched": {
+      "added_on": "2026-11-19"
+    },
+    "staunch": {
+      "added_on": "2026-11-19"
+    },
+    "vehement": {
+      "added_on": "2026-11-19"
+    },
+    "fend off": {
+      "added_on": "2026-11-19"
+    },
+    "stablecoin": {
+      "added_on": "2026-11-19"
+    },
+    "peg": {
+      "added_on": "2026-11-19"
+    },
+    "bioreactor": {
+      "added_on": "2026-11-20"
+    },
+    "stem cell": {
+      "added_on": "2026-11-20"
+    },
+    "serum": {
+      "added_on": "2026-11-20"
+    },
+    "commercialize": {
+      "added_on": "2026-11-20"
+    },
+    "unit economics": {
+      "added_on": "2026-11-20"
+    },
+    "rancher": {
+      "added_on": "2026-11-20"
+    },
+    "agrarian": {
+      "added_on": "2026-11-20"
+    },
+    "culinary": {
+      "added_on": "2026-11-20"
+    },
+    "nomenclature": {
+      "added_on": "2026-11-20"
+    },
+    "agribusiness": {
+      "added_on": "2026-11-20"
+    },
+    "insurmountable": {
+      "added_on": "2026-11-20"
+    },
+    "flounder": {
+      "added_on": "2026-11-20"
+    },
+    "foray": {
+      "added_on": "2026-11-20"
+    },
+    "lofty": {
+      "added_on": "2026-11-20"
+    },
+    "fanfare": {
+      "added_on": "2026-11-20"
+    },
+    "resort": {
+      "added_on": "2026-11-21"
+    },
+    "precipitation": {
+      "added_on": "2026-11-21"
+    },
+    "elevation": {
+      "added_on": "2026-11-21"
+    },
+    "thaw": {
+      "added_on": "2026-11-21"
+    },
+    "unseasonably": {
+      "added_on": "2026-11-21"
+    },
+    "seasonality": {
+      "added_on": "2026-11-21"
+    },
+    "hemorrhage": {
+      "added_on": "2026-11-21"
+    },
+    "stave off": {
+      "added_on": "2026-11-21"
+    },
+    "diversify": {
+      "added_on": "2026-11-21"
+    },
+    "futile": {
+      "added_on": "2026-11-21"
+    },
+    "detract": {
+      "added_on": "2026-11-21"
+    },
+    "outlast": {
+      "added_on": "2026-11-21"
+    },
+    "foreseeable": {
+      "added_on": "2026-11-21"
+    },
+    "relocate": {
+      "added_on": "2026-11-21"
+    },
+    "downturn": {
+      "added_on": "2026-11-21"
+    },
+    "paywall": {
+      "added_on": "2026-11-22"
+    },
+    "latent": {
+      "added_on": "2026-11-22"
+    },
+    "backtrack": {
+      "added_on": "2026-11-22"
+    },
+    "brick": {
+      "added_on": "2026-11-22"
+    },
+    "unbundle": {
+      "added_on": "2026-11-22"
+    },
+    "nickel-and-dime": {
+      "added_on": "2026-11-22"
+    },
+    "bait-and-switch": {
+      "added_on": "2026-11-22"
+    },
+    "lease": {
+      "added_on": "2026-11-22"
+    },
+    "infuriate": {
+      "added_on": "2026-11-22"
+    },
+    "irk": {
+      "added_on": "2026-11-22"
+    },
+    "outrage": {
+      "added_on": "2026-11-22"
+    },
+    "revenue stream": {
+      "added_on": "2026-11-22"
+    },
+    "rent-seeking": {
+      "added_on": "2026-11-22"
+    },
+    "fleece": {
+      "added_on": "2026-11-22"
+    },
+    "enshrine": {
+      "added_on": "2026-11-22"
+    },
+    "astroturfing": {
+      "added_on": "2026-11-23"
+    },
+    "glowing": {
+      "added_on": "2026-11-23"
+    },
+    "testimonial": {
+      "added_on": "2026-11-23"
+    },
+    "reputable": {
+      "added_on": "2026-11-23"
+    },
+    "vouch": {
+      "added_on": "2026-11-23"
+    },
+    "tarnish": {
+      "added_on": "2026-11-23"
+    },
+    "clandestine": {
+      "added_on": "2026-11-23"
+    },
+    "bogus": {
+      "added_on": "2026-11-23"
+    },
+    "credulous": {
+      "added_on": "2026-11-23"
+    },
+    "word of mouth": {
+      "added_on": "2026-11-23"
+    },
+    "kickback": {
+      "added_on": "2026-11-23"
+    },
+    "incentivize": {
+      "added_on": "2026-11-23"
+    },
+    "plague": {
+      "added_on": "2026-11-23"
+    },
+    "lopsided": {
+      "added_on": "2026-11-23"
+    },
+    "mar": {
+      "added_on": "2026-11-23"
+    },
+    "myopia": {
+      "added_on": "2026-11-24"
+    },
+    "ophthalmologist": {
+      "added_on": "2026-11-24"
+    },
+    "hereditary": {
+      "added_on": "2026-11-24"
+    },
+    "predisposition": {
+      "added_on": "2026-11-24"
+    },
+    "retina": {
+      "added_on": "2026-11-24"
+    },
+    "elongate": {
+      "added_on": "2026-11-24"
+    },
+    "acuity": {
+      "added_on": "2026-11-24"
+    },
+    "hunch": {
+      "added_on": "2026-11-24"
+    },
+    "restrain": {
+      "added_on": "2026-11-24"
+    },
+    "recess": {
+      "added_on": "2026-11-24"
+    },
+    "implausible": {
+      "added_on": "2026-11-24"
+    },
+    "intuitive": {
+      "added_on": "2026-11-24"
+    },
+    "uphill battle": {
+      "added_on": "2026-11-24"
+    },
+    "propensity": {
+      "added_on": "2026-11-24"
+    },
+    "deference": {
+      "added_on": "2026-11-24"
+    },
+    "disconnect": {
+      "added_on": "2026-11-25"
+    },
+    "deride": {
+      "added_on": "2026-11-25"
+    },
+    "quixotic": {
+      "added_on": "2026-11-25"
+    },
+    "legislate": {
+      "added_on": "2026-11-25"
+    },
+    "second nature": {
+      "added_on": "2026-11-25"
+    },
+    "roster": {
+      "added_on": "2026-11-25"
+    },
+    "round-the-clock": {
+      "added_on": "2026-11-25"
+    },
+    "shield": {
+      "added_on": "2026-11-25"
+    },
+    "protocol": {
+      "added_on": "2026-11-25"
+    },
+    "prize": {
+      "added_on": "2026-11-25"
+    },
+    "ingrained": {
+      "added_on": "2026-11-25"
+    },
+    "downtime": {
+      "added_on": "2026-11-25"
+    },
+    "decompress": {
+      "added_on": "2026-11-25"
+    },
+    "ruminate": {
+      "added_on": "2026-11-25"
+    },
+    "codify": {
+      "added_on": "2026-11-25"
+    },
+    "gratitude": {
+      "added_on": "2026-11-26"
+    },
+    "underestimate": {
+      "added_on": "2026-11-26"
+    },
+    "appreciation": {
+      "added_on": "2026-11-26"
+    },
+    "resonate": {
+      "added_on": "2026-11-26"
+    },
+    "heartfelt": {
+      "added_on": "2026-11-26"
+    },
+    "awkward": {
+      "added_on": "2026-11-26"
+    },
+    "overlook": {
+      "added_on": "2026-11-26"
+    },
+    "perceive": {
+      "added_on": "2026-11-26"
+    },
+    "reap": {
+      "added_on": "2026-11-26"
+    },
+    "sincere": {
+      "added_on": "2026-11-26"
+    },
+    "cynical": {
+      "added_on": "2026-11-26"
+    },
+    "buffer": {
+      "added_on": "2026-11-26"
+    },
+    "self-conscious": {
+      "added_on": "2026-11-26"
+    },
+    "contentment": {
+      "added_on": "2026-11-26"
+    },
+    "benefactor": {
+      "added_on": "2026-11-26"
+    },
+    "frenzy": {
+      "added_on": "2026-11-27"
+    },
+    "doorbuster": {
+      "added_on": "2026-11-27"
+    },
+    "fictitious": {
+      "added_on": "2026-11-27"
+    },
+    "misrepresent": {
+      "added_on": "2026-11-27"
+    },
+    "clearance": {
+      "added_on": "2026-11-27"
+    },
+    "loss leader": {
+      "added_on": "2026-11-27"
+    },
+    "hike": {
+      "added_on": "2026-11-27"
+    },
+    "tempt": {
+      "added_on": "2026-11-27"
+    },
+    "overstock": {
+      "added_on": "2026-11-27"
+    },
+    "refund": {
+      "added_on": "2026-11-27"
+    },
+    "disclaimer": {
+      "added_on": "2026-11-27"
+    },
+    "consumerism": {
+      "added_on": "2026-11-27"
+    },
+    "stampede": {
+      "added_on": "2026-11-27"
+    },
+    "eventual": {
+      "added_on": "2026-11-27"
+    },
+    "sizable": {
+      "added_on": "2026-11-27"
+    },
+    "shrinkage": {
+      "added_on": "2026-11-28"
+    },
+    "pilfer": {
+      "added_on": "2026-11-28"
+    },
+    "shoplift": {
+      "added_on": "2026-11-28"
+    },
+    "unattended": {
+      "added_on": "2026-11-28"
+    },
+    "foist": {
+      "added_on": "2026-11-28"
+    },
+    "deputize": {
+      "added_on": "2026-11-28"
+    },
+    "skeleton crew": {
+      "added_on": "2026-11-28"
+    },
+    "revert": {
+      "added_on": "2026-11-28"
+    },
+    "scale back": {
+      "added_on": "2026-11-28"
+    },
+    "headcount": {
+      "added_on": "2026-11-28"
+    },
+    "glitch": {
+      "added_on": "2026-11-28"
+    },
+    "accost": {
+      "added_on": "2026-11-28"
+    },
+    "opportunistic": {
+      "added_on": "2026-11-28"
+    },
+    "retrench": {
+      "added_on": "2026-11-28"
+    },
+    "foot the bill": {
+      "added_on": "2026-11-28"
+    },
+    "geomagnetic": {
+      "added_on": "2026-11-29"
+    },
+    "flare": {
+      "added_on": "2026-11-29"
+    },
+    "glimpse": {
+      "added_on": "2026-11-29"
+    },
+    "aurora": {
+      "added_on": "2026-11-29"
+    },
+    "acute": {
+      "added_on": "2026-11-29"
+    },
+    "induce": {
+      "added_on": "2026-11-29"
+    },
+    "stray": {
+      "added_on": "2026-11-29"
+    },
+    "scramble": {
+      "added_on": "2026-11-29"
+    },
+    "ionosphere": {
+      "added_on": "2026-11-29"
+    },
+    "cautionary": {
+      "added_on": "2026-11-29"
+    },
+    "cripple": {
+      "added_on": "2026-11-29"
+    },
+    "transformer": {
+      "added_on": "2026-11-29"
+    },
+    "comparable": {
+      "added_on": "2026-11-29"
+    },
+    "imprecise": {
+      "added_on": "2026-11-29"
+    },
+    "gamble": {
+      "added_on": "2026-11-29"
+    },
+    "sleeper": {
+      "added_on": "2026-11-30"
+    },
+    "buoy": {
+      "added_on": "2026-11-30"
+    },
+    "embrace": {
+      "added_on": "2026-11-30"
+    },
+    "sustain": {
+      "added_on": "2026-11-30"
+    },
+    "unforgiving": {
+      "added_on": "2026-11-30"
+    },
+    "carriage": {
+      "added_on": "2026-11-30"
+    },
+    "rolling stock": {
+      "added_on": "2026-11-30"
+    },
+    "novelty": {
+      "added_on": "2026-11-30"
+    },
+    "nostalgic": {
+      "added_on": "2026-11-30"
+    },
+    "renaissance": {
+      "added_on": "2026-11-30"
+    },
+    "fleeting": {
+      "added_on": "2026-11-30"
+    },
+    "fare": {
+      "added_on": "2026-11-30"
+    },
+    "layover": {
+      "added_on": "2026-11-30"
+    },
+    "flight shame": {
+      "added_on": "2026-11-30"
+    },
+    "ramp up": {
+      "added_on": "2026-11-30"
+    },
+    "watershed": {
+      "added_on": "2026-12-01"
+    },
+    "verify": {
+      "added_on": "2026-12-01"
+    },
+    "crude": {
+      "added_on": "2026-12-01"
+    },
+    "workaround": {
+      "added_on": "2026-12-01"
+    },
+    "scapegoat": {
+      "added_on": "2026-12-01"
+    },
+    "supervise": {
+      "added_on": "2026-12-01"
+    },
+    "well-intentioned": {
+      "added_on": "2026-12-01"
+    },
+    "minor": {
+      "added_on": "2026-12-01"
+    },
+    "moral panic": {
+      "added_on": "2026-12-01"
+    },
+    "infantilize": {
+      "added_on": "2026-12-01"
+    },
+    "lean on": {
+      "added_on": "2026-12-01"
+    },
+    "pending": {
+      "added_on": "2026-12-01"
+    },
+    "diligent": {
+      "added_on": "2026-12-01"
+    },
+    "earnest": {
+      "added_on": "2026-12-01"
+    },
+    "impeccable": {
+      "added_on": "2026-12-01"
+    },
+    "overpass": {
+      "added_on": "2026-12-02"
+    },
+    "roadkill": {
+      "added_on": "2026-12-02"
+    },
+    "swerve": {
+      "added_on": "2026-12-02"
+    },
+    "sever": {
+      "added_on": "2026-12-02"
+    },
+    "corridor": {
+      "added_on": "2026-12-02"
+    },
+    "gene pool": {
+      "added_on": "2026-12-02"
+    },
+    "inbreeding": {
+      "added_on": "2026-12-02"
+    },
+    "fauna": {
+      "added_on": "2026-12-02"
+    },
+    "vegetation": {
+      "added_on": "2026-12-02"
+    },
+    "connectivity": {
+      "added_on": "2026-12-02"
+    },
+    "crumble": {
+      "added_on": "2026-12-02"
+    },
+    "inaction": {
+      "added_on": "2026-12-02"
+    },
+    "upfront": {
+      "added_on": "2026-12-02"
+    },
+    "appropriation": {
+      "added_on": "2026-12-02"
+    },
+    "deferred maintenance": {
+      "added_on": "2026-12-02"
+    },
+    "heir": {
+      "added_on": "2026-12-04"
+    },
+    "derelict": {
+      "added_on": "2026-12-04"
+    },
+    "decrepit": {
+      "added_on": "2026-12-04"
+    },
+    "eyesore": {
+      "added_on": "2026-12-04"
+    },
+    "inheritance": {
+      "added_on": "2026-12-04"
+    },
+    "unclaimed": {
+      "added_on": "2026-12-04"
+    },
+    "renovate": {
+      "added_on": "2026-12-04"
+    },
+    "rejuvenate": {
+      "added_on": "2026-12-04"
+    },
+    "depopulation": {
+      "added_on": "2026-12-04"
+    },
+    "outskirts": {
+      "added_on": "2026-12-04"
+    },
+    "squatter": {
+      "added_on": "2026-12-04"
+    },
+    "forsake": {
+      "added_on": "2026-12-04"
+    },
+    "deed": {
+      "added_on": "2026-12-04"
+    },
+    "burgeon": {
+      "added_on": "2026-12-04"
+    },
+    "allot": {
+      "added_on": "2026-12-04"
+    },
+    "angular": {
+      "added_on": "2026-12-05"
+    },
+    "abrasion": {
+      "added_on": "2026-12-05"
+    },
+    "riverbed": {
+      "added_on": "2026-12-05"
+    },
+    "estuary": {
+      "added_on": "2026-12-05"
+    },
+    "embankment": {
+      "added_on": "2026-12-05"
+    },
+    "syndicate": {
+      "added_on": "2026-12-05"
+    },
+    "plunder": {
+      "added_on": "2026-12-05"
+    },
+    "voracious": {
+      "added_on": "2026-12-05"
+    },
+    "unfettered": {
+      "added_on": "2026-12-05"
+    },
+    "contraband": {
+      "added_on": "2026-12-05"
+    },
+    "irreparable": {
+      "added_on": "2026-12-05"
+    },
+    "wreak": {
+      "added_on": "2026-12-05"
+    },
+    "nonrenewable": {
+      "added_on": "2026-12-05"
+    },
+    "breakneck": {
+      "added_on": "2026-12-05"
+    },
+    "consortium": {
+      "added_on": "2026-12-05"
+    },
+    "monotony": {
+      "added_on": "2026-12-06"
+    },
+    "endure": {
+      "added_on": "2026-12-06"
+    },
+    "reflexive": {
+      "added_on": "2026-12-06"
+    },
+    "prod": {
+      "added_on": "2026-12-06"
+    },
+    "inventive": {
+      "added_on": "2026-12-06"
+    },
+    "wander": {
+      "added_on": "2026-12-06"
+    },
+    "restless": {
+      "added_on": "2026-12-06"
+    },
+    "daydream": {
+      "added_on": "2026-12-06"
+    },
+    "fidget": {
+      "added_on": "2026-12-06"
+    },
+    "listless": {
+      "added_on": "2026-12-06"
+    },
+    "stimulate": {
+      "added_on": "2026-12-06"
+    },
+    "attention span": {
+      "added_on": "2026-12-06"
+    },
+    "ponder": {
+      "added_on": "2026-12-06"
+    },
+    "indulge": {
+      "added_on": "2026-12-06"
+    },
+    "dwell on": {
+      "added_on": "2026-12-06"
+    },
+    "appetite": {
+      "added_on": "2026-12-07"
+    },
+    "satiety": {
+      "added_on": "2026-12-07"
+    },
+    "craving": {
+      "added_on": "2026-12-07"
+    },
+    "obesity": {
+      "added_on": "2026-12-07"
+    },
+    "hormone": {
+      "added_on": "2026-12-07"
+    },
+    "injection": {
+      "added_on": "2026-12-07"
+    },
+    "nausea": {
+      "added_on": "2026-12-07"
+    },
+    "regain": {
+      "added_on": "2026-12-07"
+    },
+    "fad": {
+      "added_on": "2026-12-07"
+    },
+    "portion": {
+      "added_on": "2026-12-07"
+    },
+    "blockbuster": {
+      "added_on": "2026-12-07"
+    },
+    "anticipate": {
+      "added_on": "2026-12-07"
+    },
+    "rattle": {
+      "added_on": "2026-12-07"
+    },
+    "aisle": {
+      "added_on": "2026-12-07"
+    },
+    "structural": {
+      "added_on": "2026-12-07"
+    },
+    "dearth": {
+      "added_on": "2026-12-08"
+    },
+    "shutter": {
+      "added_on": "2026-12-08"
+    },
+    "civic": {
+      "added_on": "2026-12-08"
+    },
+    "polarization": {
+      "added_on": "2026-12-08"
+    },
+    "disinformation": {
+      "added_on": "2026-12-08"
+    },
+    "readership": {
+      "added_on": "2026-12-08"
+    },
+    "vacuum": {
+      "added_on": "2026-12-08"
+    },
+    "cronyism": {
+      "added_on": "2026-12-08"
+    },
+    "underreport": {
+      "added_on": "2026-12-08"
+    },
+    "hyperlocal": {
+      "added_on": "2026-12-08"
+    },
+    "decry": {
+      "added_on": "2026-12-08"
+    },
+    "echo chamber": {
+      "added_on": "2026-12-08"
+    },
+    "shoestring": {
+      "added_on": "2026-12-08"
+    },
+    "ascribe": {
+      "added_on": "2026-12-08"
+    },
+    "verbose": {
+      "added_on": "2026-12-08"
+    },
+    "nodule": {
+      "added_on": "2026-12-09"
+    },
+    "abyssal": {
+      "added_on": "2026-12-09"
+    },
+    "ore": {
+      "added_on": "2026-12-09"
+    },
+    "excavate": {
+      "added_on": "2026-12-09"
+    },
+    "raze": {
+      "added_on": "2026-12-09"
+    },
+    "tailings": {
+      "added_on": "2026-12-09"
+    },
+    "smelt": {
+      "added_on": "2026-12-09"
+    },
+    "stir up": {
+      "added_on": "2026-12-09"
+    },
+    "bloc": {
+      "added_on": "2026-12-09"
+    },
+    "lest": {
+      "added_on": "2026-12-09"
+    },
+    "hold off": {
+      "added_on": "2026-12-09"
+    },
+    "trawl": {
+      "added_on": "2026-12-09"
+    },
+    "unearth": {
+      "added_on": "2026-12-09"
+    },
+    "dissent": {
+      "added_on": "2026-12-09"
+    },
+    "embark": {
+      "added_on": "2026-12-09"
+    },
+    "meteorologist": {
+      "added_on": "2026-12-10"
+    },
+    "turbulence": {
+      "added_on": "2026-12-10"
+    },
+    "deterministic": {
+      "added_on": "2026-12-10"
+    },
+    "probabilistic": {
+      "added_on": "2026-12-10"
+    },
+    "granular": {
+      "added_on": "2026-12-10"
+    },
+    "foresight": {
+      "added_on": "2026-12-10"
+    },
+    "lead time": {
+      "added_on": "2026-12-10"
+    },
+    "sparse": {
+      "added_on": "2026-12-10"
+    },
+    "parasitic": {
+      "added_on": "2026-12-10"
+    },
+    "harbinger": {
+      "added_on": "2026-12-10"
+    },
+    "leapfrog": {
+      "added_on": "2026-12-10"
+    },
+    "obviate": {
+      "added_on": "2026-12-10"
+    },
+    "glean": {
+      "added_on": "2026-12-10"
+    },
+    "wither": {
+      "added_on": "2026-12-10"
+    },
+    "usurp": {
+      "added_on": "2026-12-10"
+    },
+    "taboo": {
+      "added_on": "2026-12-11"
+    },
+    "bracket": {
+      "added_on": "2026-12-11"
+    },
+    "counteroffer": {
+      "added_on": "2026-12-11"
+    },
+    "headhunter": {
+      "added_on": "2026-12-11"
+    },
+    "egalitarian": {
+      "added_on": "2026-12-11"
+    },
+    "discriminatory": {
+      "added_on": "2026-12-11"
+    },
+    "retroactive": {
+      "added_on": "2026-12-11"
+    },
+    "rancor": {
+      "added_on": "2026-12-11"
+    },
+    "obfuscate": {
+      "added_on": "2026-12-11"
+    },
+    "inequity": {
+      "added_on": "2026-12-11"
+    },
+    "simmer": {
+      "added_on": "2026-12-11"
+    },
+    "mollify": {
+      "added_on": "2026-12-11"
+    },
+    "deduce": {
+      "added_on": "2026-12-11"
+    },
+    "unfold": {
+      "added_on": "2026-12-11"
+    },
+    "proclivity": {
+      "added_on": "2026-12-11"
+    },
+    "allergen": {
+      "added_on": "2026-12-12"
+    },
+    "anaphylaxis": {
+      "added_on": "2026-12-12"
+    },
+    "infancy": {
+      "added_on": "2026-12-12"
+    },
+    "wean": {
+      "added_on": "2026-12-12"
+    },
+    "pediatrician": {
+      "added_on": "2026-12-12"
+    },
+    "hygiene": {
+      "added_on": "2026-12-12"
+    },
+    "counterproductive": {
+      "added_on": "2026-12-12"
+    },
+    "about-face": {
+      "added_on": "2026-12-12"
+    },
+    "conventional wisdom": {
+      "added_on": "2026-12-12"
+    },
+    "randomize": {
+      "added_on": "2026-12-12"
+    },
+    "overprotective": {
+      "added_on": "2026-12-12"
+    },
+    "heighten": {
+      "added_on": "2026-12-12"
+    },
+    "resurgence": {
+      "added_on": "2026-12-12"
+    },
+    "jettison": {
+      "added_on": "2026-12-12"
+    },
+    "uncharted": {
+      "added_on": "2026-12-12"
+    },
+    "forage": {
+      "added_on": "2026-12-13"
+    },
+    "nectar": {
+      "added_on": "2026-12-13"
+    },
+    "apiary": {
+      "added_on": "2026-12-13"
+    },
+    "domesticate": {
+      "added_on": "2026-12-13"
+    },
+    "emblem": {
+      "added_on": "2026-12-13"
+    },
+    "burnish": {
+      "added_on": "2026-12-13"
+    },
+    "solitary": {
+      "added_on": "2026-12-13"
+    },
+    "carrying capacity": {
+      "added_on": "2026-12-13"
+    },
+    "crowd out": {
+      "added_on": "2026-12-13"
+    },
+    "outnumber": {
+      "added_on": "2026-12-13"
+    },
+    "tokenism": {
+      "added_on": "2026-12-13"
+    },
+    "ornamental": {
+      "added_on": "2026-12-13"
+    },
+    "laudable": {
+      "added_on": "2026-12-13"
+    },
+    "misguided": {
+      "added_on": "2026-12-13"
+    },
+    "ostentatious": {
+      "added_on": "2026-12-13"
+    },
+    "cloudburst": {
+      "added_on": "2026-12-14"
+    },
+    "downpour": {
+      "added_on": "2026-12-14"
+    },
+    "torrent": {
+      "added_on": "2026-12-14"
+    },
+    "drainage": {
+      "added_on": "2026-12-14"
+    },
+    "porous": {
+      "added_on": "2026-12-14"
+    },
+    "pave": {
+      "added_on": "2026-12-14"
+    },
+    "expanse": {
+      "added_on": "2026-12-14"
+    },
+    "asphalt": {
+      "added_on": "2026-12-14"
+    },
+    "concrete": {
+      "added_on": "2026-12-14"
+    },
+    "groundwater": {
+      "added_on": "2026-12-14"
+    },
+    "catchment": {
+      "added_on": "2026-12-14"
+    },
+    "piecemeal": {
+      "added_on": "2026-12-14"
+    },
+    "implement": {
+      "added_on": "2026-12-14"
+    },
+    "contingency": {
+      "added_on": "2026-12-14"
+    },
+    "inclement": {
+      "added_on": "2026-12-14"
+    },
+    "trade down": {
+      "added_on": "2026-12-15"
+    },
+    "resignation": {
+      "added_on": "2026-12-15"
+    },
+    "defiant": {
+      "added_on": "2026-12-15"
+    },
+    "rigged": {
+      "added_on": "2026-12-15"
+    },
+    "unattainable": {
+      "added_on": "2026-12-15"
+    },
+    "slump": {
+      "added_on": "2026-12-15"
+    },
+    "flimsy": {
+      "added_on": "2026-12-15"
+    },
+    "extravagant": {
+      "added_on": "2026-12-15"
+    },
+    "belt-tightening": {
+      "added_on": "2026-12-15"
+    },
+    "pent-up": {
+      "added_on": "2026-12-15"
+    },
+    "consumer confidence": {
+      "added_on": "2026-12-15"
+    },
+    "pinch": {
+      "added_on": "2026-12-15"
+    },
+    "countercyclical": {
+      "added_on": "2026-12-15"
+    },
+    "aspirational": {
+      "added_on": "2026-12-15"
+    },
+    "materialistic": {
+      "added_on": "2026-12-15"
+    },
+    "frost": {
+      "added_on": "2026-12-16"
+    },
+    "plantation": {
+      "added_on": "2026-12-16"
+    },
+    "futures": {
+      "added_on": "2026-12-16"
+    },
+    "deforestation": {
+      "added_on": "2026-12-16"
+    },
+    "scorch": {
+      "added_on": "2026-12-16"
+    },
+    "wilt": {
+      "added_on": "2026-12-16"
+    },
+    "hardy": {
+      "added_on": "2026-12-16"
+    },
+    "ripen": {
+      "added_on": "2026-12-16"
+    },
+    "crossbreed": {
+      "added_on": "2026-12-16"
+    },
+    "palate": {
+      "added_on": "2026-12-16"
+    },
+    "bumper crop": {
+      "added_on": "2026-12-16"
+    },
+    "affordability": {
+      "added_on": "2026-12-16"
+    },
+    "devastate": {
+      "added_on": "2026-12-16"
+    },
+    "absorb": {
+      "added_on": "2026-12-16"
+    },
+    "dent": {
+      "added_on": "2026-12-16"
+    },
+    "luster": {
+      "added_on": "2026-12-17"
+    },
+    "intrinsic": {
+      "added_on": "2026-12-17"
+    },
+    "proposition": {
+      "added_on": "2026-12-17"
+    },
+    "oversupply": {
+      "added_on": "2026-12-17"
+    },
+    "nosedive": {
+      "added_on": "2026-12-17"
+    },
+    "stranglehold": {
+      "added_on": "2026-12-17"
+    },
+    "rebrand": {
+      "added_on": "2026-12-17"
+    },
+    "pedigree": {
+      "added_on": "2026-12-17"
+    },
+    "hallmark": {
+      "added_on": "2026-12-17"
+    },
+    "upstart": {
+      "added_on": "2026-12-17"
+    },
+    "eclipse": {
+      "added_on": "2026-12-17"
+    },
+    "dethrone": {
+      "added_on": "2026-12-17"
+    },
+    "sticker shock": {
+      "added_on": "2026-12-17"
+    },
+    "opulent": {
+      "added_on": "2026-12-17"
+    },
+    "embattled": {
+      "added_on": "2026-12-17"
+    },
+    "moribund": {
+      "added_on": "2026-12-18"
+    },
+    "dialect": {
+      "added_on": "2026-12-18"
+    },
+    "lexicon": {
+      "added_on": "2026-12-18"
+    },
+    "bilingual": {
+      "added_on": "2026-12-18"
+    },
+    "colloquial": {
+      "added_on": "2026-12-18"
+    },
+    "idiom": {
+      "added_on": "2026-12-18"
+    },
+    "hegemony": {
+      "added_on": "2026-12-18"
+    },
+    "nuance": {
+      "added_on": "2026-12-18"
+    },
+    "lingua franca": {
+      "added_on": "2026-12-18"
+    },
+    "relic": {
+      "added_on": "2026-12-18"
+    },
+    "resuscitate": {
+      "added_on": "2026-12-18"
+    },
+    "mother tongue": {
+      "added_on": "2026-12-18"
+    },
+    "inadequate": {
+      "added_on": "2026-12-18"
+    },
+    "apprehensive": {
+      "added_on": "2026-12-18"
+    },
+    "dispel": {
+      "added_on": "2026-12-18"
+    },
+    "harness": {
+      "added_on": "2026-12-19"
+    },
+    "maritime": {
+      "added_on": "2026-12-19"
+    },
+    "propel": {
+      "added_on": "2026-12-19"
+    },
+    "auxiliary": {
+      "added_on": "2026-12-19"
+    },
+    "gust": {
+      "added_on": "2026-12-19"
+    },
+    "voyage": {
+      "added_on": "2026-12-19"
+    },
+    "charter": {
+      "added_on": "2026-12-19"
+    },
+    "tonnage": {
+      "added_on": "2026-12-19"
+    },
+    "outfit": {
+      "added_on": "2026-12-19"
+    },
+    "payback period": {
+      "added_on": "2026-12-19"
+    },
+    "laggard": {
+      "added_on": "2026-12-19"
+    },
+    "dwarf": {
+      "added_on": "2026-12-19"
+    },
+    "lukewarm": {
+      "added_on": "2026-12-19"
+    },
+    "nimble": {
+      "added_on": "2026-12-19"
+    },
+    "versatile": {
+      "added_on": "2026-12-19"
+    },
+    "salinization": {
+      "added_on": "2026-12-20"
+    },
+    "chloride": {
+      "added_on": "2026-12-20"
+    },
+    "de-icer": {
+      "added_on": "2026-12-20"
+    },
+    "taint": {
+      "added_on": "2026-12-20"
+    },
+    "aquatic": {
+      "added_on": "2026-12-20"
+    },
+    "traction": {
+      "added_on": "2026-12-20"
+    },
+    "treacherous": {
+      "added_on": "2026-12-20"
+    },
+    "calibrate": {
+      "added_on": "2026-12-20"
+    },
+    "scatter": {
+      "added_on": "2026-12-20"
+    },
+    "diffuse": {
+      "added_on": "2026-12-20"
+    },
+    "slush": {
+      "added_on": "2026-12-20"
+    },
+    "tributary": {
+      "added_on": "2026-12-20"
+    },
+    "liable": {
+      "added_on": "2026-12-20"
+    },
+    "litigious": {
+      "added_on": "2026-12-20"
+    },
+    "overkill": {
+      "added_on": "2026-12-20"
+    },
+    "tinnitus": {
+      "added_on": "2026-12-21"
+    },
+    "decibel": {
+      "added_on": "2026-12-21"
+    },
+    "cochlea": {
+      "added_on": "2026-12-21"
+    },
+    "audiologist": {
+      "added_on": "2026-12-21"
+    },
+    "auditory": {
+      "added_on": "2026-12-21"
+    },
+    "irreversible": {
+      "added_on": "2026-12-21"
+    },
+    "deafening": {
+      "added_on": "2026-12-21"
+    },
+    "subside": {
+      "added_on": "2026-12-21"
+    },
+    "oblivious": {
+      "added_on": "2026-12-21"
+    },
+    "stark": {
+      "added_on": "2026-12-21"
+    },
+    "admonish": {
+      "added_on": "2026-12-21"
+    },
+    "detectable": {
+      "added_on": "2026-12-21"
+    },
+    "sensory": {
+      "added_on": "2026-12-21"
+    },
+    "sobering": {
+      "added_on": "2026-12-21"
+    },
+    "screening": {
+      "added_on": "2026-12-21"
+    },
+    "truce": {
+      "added_on": "2026-12-22"
+    },
+    "hostility": {
+      "added_on": "2026-12-22"
+    },
+    "envoy": {
+      "added_on": "2026-12-22"
+    },
+    "broker": {
+      "added_on": "2026-12-22"
+    },
+    "faction": {
+      "added_on": "2026-12-22"
+    },
+    "belligerent": {
+      "added_on": "2026-12-22"
+    },
+    "provoke": {
+      "added_on": "2026-12-22"
+    },
+    "animosity": {
+      "added_on": "2026-12-22"
+    },
+    "precondition": {
+      "added_on": "2026-12-22"
+    },
+    "flagrant": {
+      "added_on": "2026-12-22"
+    },
+    "disarm": {
+      "added_on": "2026-12-22"
+    },
+    "skirmish": {
+      "added_on": "2026-12-22"
+    },
+    "allegiance": {
+      "added_on": "2026-12-22"
+    },
+    "commend": {
+      "added_on": "2026-12-22"
+    },
+    "designate": {
+      "added_on": "2026-12-22"
+    },
+    "cartographer": {
+      "added_on": "2026-12-23"
+    },
+    "depict": {
+      "added_on": "2026-12-23"
+    },
+    "omit": {
+      "added_on": "2026-12-23"
+    },
+    "projection": {
+      "added_on": "2026-12-23"
+    },
+    "proportion": {
+      "added_on": "2026-12-23"
+    },
+    "hemisphere": {
+      "added_on": "2026-12-23"
+    },
+    "preconception": {
+      "added_on": "2026-12-23"
+    },
+    "territory": {
+      "added_on": "2026-12-23"
+    },
+    "annex": {
+      "added_on": "2026-12-23"
+    },
+    "demarcate": {
+      "added_on": "2026-12-23"
+    },
+    "inhabitant": {
+      "added_on": "2026-12-23"
+    },
+    "contour": {
+      "added_on": "2026-12-23"
+    },
+    "supremacy": {
+      "added_on": "2026-12-23"
+    },
+    "comprehensive": {
+      "added_on": "2026-12-23"
+    },
+    "respective": {
+      "added_on": "2026-12-23"
+    },
+    "reciprocity": {
+      "added_on": "2026-12-24"
+    },
+    "gesture": {
+      "added_on": "2026-12-24"
+    },
+    "deadweight loss": {
+      "added_on": "2026-12-24"
+    },
+    "bestow": {
+      "added_on": "2026-12-24"
+    },
+    "considerate": {
+      "added_on": "2026-12-24"
+    },
+    "sentimental": {
+      "added_on": "2026-12-24"
+    },
+    "cherish": {
+      "added_on": "2026-12-24"
+    },
+    "keepsake": {
+      "added_on": "2026-12-24"
+    },
+    "stingy": {
+      "added_on": "2026-12-24"
+    },
+    "intimate": {
+      "added_on": "2026-12-24"
+    },
+    "mismatch": {
+      "added_on": "2026-12-24"
+    },
+    "tactful": {
+      "added_on": "2026-12-24"
+    },
+    "proceed": {
+      "added_on": "2026-12-24"
+    },
+    "exhaustive": {
+      "added_on": "2026-12-24"
+    },
+    "confidential": {
+      "added_on": "2026-12-24"
+    },
+    "acknowledge": {
+      "added_on": "2026-12-25"
+    },
+    "wrongdoing": {
+      "added_on": "2026-12-25"
+    },
+    "blunder": {
+      "added_on": "2026-12-25"
+    },
+    "indignation": {
+      "added_on": "2026-12-25"
+    },
+    "candor": {
+      "added_on": "2026-12-25"
+    },
+    "reparation": {
+      "added_on": "2026-12-25"
+    },
+    "contrition": {
+      "added_on": "2026-12-25"
+    },
+    "spokesperson": {
+      "added_on": "2026-12-25"
+    },
+    "defuse": {
+      "added_on": "2026-12-25"
+    },
+    "vague": {
+      "added_on": "2026-12-25"
+    },
+    "appease": {
+      "added_on": "2026-12-25"
+    },
+    "atone": {
+      "added_on": "2026-12-25"
+    },
+    "inept": {
+      "added_on": "2026-12-25"
+    },
+    "preliminary": {
+      "added_on": "2026-12-25"
+    },
+    "oversee": {
+      "added_on": "2026-12-25"
+    },
+    "cursive": {
+      "added_on": "2026-12-26"
+    },
+    "curriculum": {
+      "added_on": "2026-12-26"
+    },
+    "transcribe": {
+      "added_on": "2026-12-26"
+    },
+    "paraphrase": {
+      "added_on": "2026-12-26"
+    },
+    "rote": {
+      "added_on": "2026-12-26"
+    },
+    "intricate": {
+      "added_on": "2026-12-26"
+    },
+    "dexterity": {
+      "added_on": "2026-12-26"
+    },
+    "tactile": {
+      "added_on": "2026-12-26"
+    },
+    "comprehension": {
+      "added_on": "2026-12-26"
+    },
+    "stationery": {
+      "added_on": "2026-12-26"
+    },
+    "scribble": {
+      "added_on": "2026-12-26"
+    },
+    "demise": {
+      "added_on": "2026-12-26"
+    },
+    "proofread": {
+      "added_on": "2026-12-26"
+    },
+    "deviate": {
+      "added_on": "2026-12-26"
+    },
+    "commemorate": {
+      "added_on": "2026-12-26"
+    },
+    "restoration": {
+      "added_on": "2026-12-27"
+    },
+    "varnish": {
+      "added_on": "2026-12-27"
+    },
+    "pigment": {
+      "added_on": "2026-12-27"
+    },
+    "masterpiece": {
+      "added_on": "2026-12-27"
+    },
+    "discolor": {
+      "added_on": "2026-12-27"
+    },
+    "alteration": {
+      "added_on": "2026-12-27"
+    },
+    "embellish": {
+      "added_on": "2026-12-27"
+    },
+    "predecessor": {
+      "added_on": "2026-12-27"
+    },
+    "unobtrusive": {
+      "added_on": "2026-12-27"
+    },
+    "reverence": {
+      "added_on": "2026-12-27"
+    },
+    "deface": {
+      "added_on": "2026-12-27"
+    },
+    "meddle": {
+      "added_on": "2026-12-27"
+    },
+    "compromise": {
+      "added_on": "2026-12-27"
+    },
+    "refrain": {
+      "added_on": "2026-12-27"
+    },
+    "preside": {
+      "added_on": "2026-12-27"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+# 매일 읽기 콘텐츠 생성 — daily-pipeline (설명은 그 폴더의 README.md)
+# 트랙(en → ja-n1 → ja-n2)을 하나씩 차례로 돌린다. 한 트랙이 실패해도 나머지는 계속한다.
+#
+# AI(generate)는 구독 토큰(CLAUDE_CODE_OAUTH_TOKEN 시크릿)으로 claude -p 헤드리스 실행.
+# ⚠️ ANTHROPIC_API_KEY는 절대 넣지 않는다(있으면 API 토큰당 과금이 우선 적용됨).
+#
+# 이 커밋은 state/·data/ 만 바꾼다 — CI(paths-ignore)도 Railway(Watch Paths)도 이 폴더를 무시해야
+# 매일 새벽 모든 서비스가 다시 배포되지 않는다.
+name: daily
+
+permissions:
+  contents: write # 결과 커밋·push용 (GITHUB_TOKEN)
+
+on:
+  # 전환 때 주석을 푼다 — 옛 저장소(gks930620/daily-language)의 daily 워크플로를 끈 뒤에.
+  # 둘이 같이 돌면 단어 장부가 갈린다.
+  # schedule:
+  #   - cron: "0 18 * * *" # UTC — 03:00 KST (Actions cron은 수 분~수십 분 지연될 수 있음)
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "생성하지 않고 저장소의 전체 글을 사이트로 다시 보낸다"
+        type: boolean
+        default: false
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash # -eo pipefail — 없으면 tee가 settle 실패를 가려 재시도 분기가 죽는다
+    working-directory: daily-pipeline
+
+env:
+  PUBLISH_URL: ${{ secrets.DAILY_PUBLISH_URL }}
+  INGEST_TOKEN: ${{ secrets.DAILY_INGEST_TOKEN }}
+
+jobs:
+  generate:
+    if: ${{ !inputs.backfill }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40 # 생성 + 실패 시 재시도 1회. 매달리면 여기서 끊는다.
+    strategy:
+      fail-fast: false # 트랙 독립
+      max-parallel: 1 # 같은 브랜치에 push하므로 하나씩
+      matrix:
+        include:
+          - { lang: en, prompt: prompts/generator.en.md }
+          - { lang: ja-n1, prompt: prompts/generator.ja.md }
+          - { lang: ja-n2, prompt: prompts/generator.ja.md }
+    env:
+      TRACK: ${{ matrix.lang }}
+      PROMPT: ${{ matrix.prompt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # 앞 트랙이 방금 push한 커밋 위에서 시작한다
+          # 이 폴더만 받는다 — 빠르고, 다른 모듈의 CLAUDE.md가 생성 AI에 섞이지 않는다
+          sparse-checkout: daily-pipeline
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: prepare — 날짜 결정, brief 생성
+        id: prepare
+        run: |
+          OUT="$(node scripts/prepare.js --lang "$TRACK")"
+          echo "$OUT"
+          echo "date=$(echo "$OUT" | sed -n 's/^DATE=//p')" >> "$GITHUB_OUTPUT"
+          if echo "$OUT" | grep -qx 'ALREADY_DONE'; then
+            echo "done=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "done=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Claude Code 설치
+        if: steps.prepare.outputs.done == 'false'
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: generate — content.json 작성 (AI, 구독 사용량)
+        if: steps.prepare.outputs.done == 'false'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATE: ${{ steps.prepare.outputs.date }}
+        run: |
+          claude -p "${PROMPT}와 data/$TRACK/$DATE/brief.json을 읽고 지침 그대로 data/$TRACK/$DATE/content.json 하나만 작성하라(트랙: $TRACK, lang 필드도 $TRACK). 다른 파일 절대 생성·수정 금지. 단어 선별은 네 일이 아니다." \
+            --model opus \
+            --allowedTools "Read,Write,Edit,Glob,Grep" \
+            --max-turns 30
+
+      - name: settle — 검증·단어 장부 반영 (검증 실패 시 정확히 1회 재생성)
+        if: steps.prepare.outputs.done == 'false'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATE: ${{ steps.prepare.outputs.date }}
+        run: |
+          if node scripts/settle.js --lang "$TRACK" --date "$DATE" 2>&1 | tee /tmp/settle.log; then
+            exit 0
+          fi
+          echo "::warning::settle($TRACK) 검증 실패 — content.json 수정 후 1회 재시도"
+          claude -p "data/$TRACK/$DATE/content.json이 검증에 실패했다. /tmp/settle.log의 에러 메시지를 읽고, $PROMPT 지침에 맞게 data/$TRACK/$DATE/content.json만 고쳐라(트랙: $TRACK). 다른 파일은 절대 만들거나 수정하지 마라." \
+            --model opus \
+            --allowedTools "Read,Write,Edit,Glob,Grep" \
+            --max-turns 30
+          node scripts/settle.js --lang "$TRACK" --date "$DATE"
+
+      - name: verify — 커밋 전 게이트
+        if: steps.prepare.outputs.done == 'false'
+        env:
+          DATE: ${{ steps.prepare.outputs.date }}
+        run: node scripts/verify.js --lang "$TRACK" --date "$DATE"
+
+      - name: commit & push
+        if: steps.prepare.outputs.done == 'false'
+        env:
+          DATE: ${{ steps.prepare.outputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state data
+          git commit -m "daily($TRACK): $DATE"
+          git pull --rebase # 보험: 수동 커밋 등으로 원격이 앞서 있을 수 있음
+          git push
+
+      - name: publish — 사이트로 보내기
+        continue-on-error: true # 글은 이미 커밋됐다. 실패한 날은 backfill 실행으로 따라잡는다.
+        env:
+          DATE: ${{ steps.prepare.outputs.date }}
+        run: |
+          if [ -z "$INGEST_TOKEN" ] || [ -z "$PUBLISH_URL" ]; then
+            echo "::warning::DAILY_PUBLISH_URL·DAILY_INGEST_TOKEN 시크릿이 없어 사이트로 보내지 않았습니다."
+            exit 0
+          fi
+          node scripts/publish.js --lang "$TRACK" --date "$DATE"
+
+  backfill:
+    if: ${{ inputs.backfill }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: daily-pipeline
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          node scripts/publish.js --all
+          node scripts/publish.js --summary
