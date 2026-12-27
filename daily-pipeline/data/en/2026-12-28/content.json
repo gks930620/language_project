@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-28",
+  "passage_note": "사회·환경 — 동물원의 존재 이유를 둘러싼 논쟁(논설)",
+  "sentences": [
+    {
+      "en": "Once little more than menageries in which exotic animals were paraded before curious spectators, modern zoos now justify their existence largely on the grounds of conservation and public education.",
+      "ko": "한때 호기심 많은 구경꾼들 앞에 이국적인 동물을 줄지어 내보이던 전시장에 지나지 않았던 동물원은, 오늘날 주로 종 보전과 대중 교육을 근거로 자신의 존재를 정당화한다.",
+      "structure": "· Once little more than ~ : 앞에 being이 생략된 분사구문. 의미상 주어는 주절의 modern zoos.\n· menageries in which ~ : 「전치사 + 관계대명사」절이 menageries를 수식(= where).\n· were paraded : 동물이 '내보여지는' 대상이므로 수동태.\n· on the grounds of + 명사 = '~을 근거로'. 뒤에 절이 오면 on the grounds that ~.",
+      "vocab_notes": [
+        { "word": "once", "ko": "한때" },
+        { "word": "little more than", "ko": "~에 지나지 않는" },
+        { "word": "menagerie", "ko": "(구경거리로 모아 둔) 동물 전시장" },
+        { "word": "exotic", "ko": "이국적인, 외래의" },
+        { "word": "parade", "ko": "줄지어 내보이다, 과시하듯 보여 주다" },
+        { "word": "curious", "ko": "호기심 많은" },
+        { "word": "spectator", "ko": "구경꾼, 관중" },
+        { "word": "justify", "ko": "정당화하다" },
+        { "word": "existence", "ko": "존재" },
+        { "word": "largely", "ko": "주로, 대체로" },
+        { "word": "on the grounds of", "ko": "~을 근거로, ~을 이유로" },
+        { "word": "conservation", "ko": "(자연·종의) 보전" }
+      ]
+    },
+    {
+      "en": "Supporters point out that several species, among them the Arabian oryx, would have vanished altogether had it not been for captive breeding programs that raised offspring for eventual release into the wild.",
+      "ko": "지지자들은 아라비아오릭스를 비롯한 몇몇 종이, 훗날 야생에 방사할 새끼를 길러 낸 사육 번식 프로그램이 없었더라면 완전히 사라졌을 것이라고 지적한다.",
+      "structure": "· would have vanished ~ had it not been for ~ : 가정법 과거완료. if it had not been for(~이 없었더라면)에서 if가 생략되어 had가 주어 앞으로 도치.\n· among them the Arabian oryx : several species의 예를 드는 삽입구.\n· that raised ~ : programs를 수식하는 주격 관계대명사절.",
+      "vocab_notes": [
+        { "word": "supporter", "ko": "지지자" },
+        { "word": "point out", "ko": "지적하다" },
+        { "word": "species", "ko": "(생물의) 종 — 단수·복수 형태가 같다" },
+        { "word": "Arabian oryx", "ko": "아라비아오릭스(긴 뿔을 가진 영양의 일종)" },
+        { "word": "vanish", "ko": "사라지다" },
+        { "word": "altogether", "ko": "완전히" },
+        { "word": "had it not been for", "ko": "~이 없었더라면" },
+        { "word": "captive breeding", "ko": "사육 번식(사육 상태에서 번식시키기)" },
+        { "word": "raise", "ko": "기르다" },
+        { "word": "offspring", "ko": "새끼, 자손" },
+        { "word": "eventual", "ko": "궁극적인, 최종적인" },
+        { "word": "release", "ko": "방사, 풀어 줌" },
+        { "word": "the wild", "ko": "야생" }
+      ]
+    },
+    {
+      "en": "Critics counter, however, that such triumphs are the exception rather than the rule, and that no enclosure, however spacious, can replicate the vast ranges over which elephants and polar bears instinctively travel.",
+      "ko": "그러나 비판자들은 그러한 성공은 일반적인 일이 아니라 예외이며, 아무리 넓은 우리라도 코끼리와 북극곰이 본능적으로 돌아다니는 광대한 활동 영역을 재현할 수는 없다고 반박한다.",
+      "structure": "· counter that ~, and that ~ : 두 개의 that절이 counter의 목적어로 병렬 연결. 두 번째 that은 생략하지 않는 것이 보통.\n· 첫 번째 however는 '그러나'(접속부사), 두 번째 however spacious는 '아무리 넓더라도'(복합관계부사, 뒤에 it may be 생략).\n· ranges over which ~ : travel over the ranges에서 전치사 over가 관계대명사 앞으로 나간 형태.",
+      "vocab_notes": [
+        { "word": "critic", "ko": "비판하는 사람, 비평가" },
+        { "word": "counter", "ko": "반박하다" },
+        { "word": "triumph", "ko": "대성공, 승리" },
+        { "word": "the exception rather than the rule", "ko": "일반적인 일이 아니라 예외" },
+        { "word": "enclosure", "ko": "(동물을 가둔) 우리, 울타리 친 구역" },
+        { "word": "spacious", "ko": "널찍한" },
+        { "word": "replicate", "ko": "재현하다, 복제하다" },
+        { "word": "vast", "ko": "광대한" },
+        { "word": "range", "ko": "(동물의) 활동 영역, 서식 범위" },
+        { "word": "polar bear", "ko": "북극곰" },
+        { "word": "instinctively", "ko": "본능적으로" }
+      ]
+    },
+    {
+      "en": "Confined to a fraction of their natural territory, some of these animals pace back and forth for hours on end, a behavior that researchers widely interpret as a symptom of psychological distress.",
+      "ko": "본래 영역의 극히 일부에 갇힌 채, 이들 동물 중 일부는 몇 시간이고 계속 왔다 갔다 하는데, 연구자들은 이 행동을 심리적 고통의 증상으로 널리 해석한다.",
+      "structure": "· Confined to ~ : 앞에 being이 생략된 수동 분사구문. 의미상 주어는 some of these animals.\n· a behavior that ~ : 앞 절의 내용(계속 왔다 갔다 하는 것) 전체를 받는 동격 명사구.\n· that researchers interpret as ~ : 목적격 관계대명사절. interpret A as B(A를 B로 해석하다)의 A가 선행사 a behavior.",
+      "vocab_notes": [
+        { "word": "confine", "ko": "가두다, 제한하다" },
+        { "word": "a fraction of", "ko": "~의 극히 일부" },
+        { "word": "territory", "ko": "영역, 영토" },
+        { "word": "pace", "ko": "(초조하게) 서성거리다" },
+        { "word": "back and forth", "ko": "왔다 갔다, 앞뒤로" },
+        { "word": "for hours on end", "ko": "몇 시간이고 계속" },
+        { "word": "behavior", "ko": "행동" },
+        { "word": "widely", "ko": "널리" },
+        { "word": "interpret", "ko": "해석하다" },
+        { "word": "symptom", "ko": "증상, 징후" },
+        { "word": "psychological", "ko": "심리적인" },
+        { "word": "distress", "ko": "고통, 괴로움" }
+      ]
+    },
+    {
+      "en": "What is at stake, then, is not simply whether zoos should survive, but whether they can transform themselves into sanctuaries that put the welfare of their inhabitants ahead of the entertainment of their visitors.",
+      "ko": "그렇다면 관건은 단순히 동물원이 살아남아야 하느냐가 아니라, 동물원이 방문객의 즐거움보다 그곳에 사는 동물의 복지를 우선하는 보호구역으로 스스로 탈바꿈할 수 있느냐이다.",
+      "structure": "· What is at stake : 선행사를 포함한 관계대명사 what이 이끄는 명사절이 주어(단수 취급 → is).\n· not simply A but B = '단순히 A가 아니라 B'. A와 B 자리에 whether 명사절이 병렬로 놓여 보어 역할.\n· transform themselves : 주어와 목적어가 같아 재귀대명사 사용.\n· put A ahead of B = 'A를 B보다 우선하다'.",
+      "vocab_notes": [
+        { "word": "at stake", "ko": "성패가 걸린, 관건인" },
+        { "word": "then", "ko": "그렇다면" },
+        { "word": "not simply", "ko": "단순히 ~가 아니라" },
+        { "word": "survive", "ko": "살아남다" },
+        { "word": "transform", "ko": "탈바꿈시키다, 변모시키다" },
+        { "word": "sanctuary", "ko": "보호구역, 안식처" },
+        { "word": "put A ahead of B", "ko": "A를 B보다 우선하다" },
+        { "word": "welfare", "ko": "복지, 안녕" },
+        { "word": "inhabitant", "ko": "거주자, 서식 동물" },
+        { "word": "entertainment", "ko": "오락, 즐거움" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "captivity",
+      "pos": "n.",
+      "ko": "감금, 사육 상태",
+      "example_en": "Pandas are notoriously difficult to breed in captivity.",
+      "example_ko": "판다는 사육 상태에서 번식시키기 어렵기로 악명 높다.",
+      "collocations": ["in captivity", "bred in captivity"],
+      "note": "어원: capt-(잡다) — '잡혀 있는 상태'. capture(포획하다)와 같은 뿌리이고, 동물 기사에서는 in captivity(사육 상태에서)와 in the wild(야생에서)가 짝으로 나온다.",
+      "family": [
+        { "word": "captive", "pos": "a./n.", "ko": "사로잡힌; 포로" },
+        { "word": "capture", "pos": "v./n.", "ko": "붙잡다; 포획" },
+        { "word": "captor", "pos": "n.", "ko": "억류자, 잡은 사람 — captive(잡힌 사람)의 반대편" }
+      ],
+      "related": [
+        { "word": "captivate", "ko": "마음을 사로잡다", "note": "같은 '잡다' 뿌리지만 몸이 아니라 마음을 잡는다 — 긍정적인 뜻으로 쓰인다" }
+      ]
+    },
+    {
+      "headword": "enclosure",
+      "pos": "n.",
+      "ko": "울타리 친 구역, 우리; (편지의) 동봉물",
+      "example_en": "The zoo spent two million dollars expanding its elephant enclosure.",
+      "example_ko": "그 동물원은 코끼리 우리를 확장하는 데 2백만 달러를 썼다.",
+      "collocations": ["elephant enclosure", "a fenced enclosure"],
+      "note": "en-(안에) + close(닫다) — 안에 넣고 닫은 것. 땅을 닫으면 '울타리 친 구역', 봉투를 닫으면 '동봉물'이 된다. 토익 편지에서는 두 번째 뜻이 단골이다.",
+      "family": [
+        { "word": "enclose", "pos": "v.", "ko": "둘러싸다; 동봉하다" },
+        { "word": "enclosed", "pos": "a.", "ko": "둘러싸인; 동봉된 — Please find enclosed ~(~을 동봉합니다)" }
+      ],
+      "related": [
+        { "word": "closure", "ko": "폐쇄, 폐점", "note": "en-이 없으면 '문을 닫음' — road closure(도로 폐쇄), plant closure(공장 폐쇄)" }
+      ]
+    },
+    {
+      "headword": "confine",
+      "pos": "v.",
+      "ko": "가두다; 국한하다",
+      "example_en": "The damage was confined to the ground floor of the building.",
+      "example_ko": "피해는 건물 1층에 국한되었다.",
+      "collocations": ["be confined to", "confine A to B"],
+      "note": "어원: con-(함께) + fin-(끝, 경계) — 경계 안에 묶어 두다. finish(끝내다)·define(경계를 정하다=정의하다)과 같은 뿌리. 시사문에서는 '가두다'보다 be confined to(~에 국한되다)로 자주 나온다.",
+      "family": [
+        { "word": "confinement", "pos": "n.", "ko": "감금 — solitary confinement(독방 감금)" },
+        { "word": "confines", "pos": "n.", "ko": "경계, 범위(복수형) — within the confines of(~의 범위 안에서)" }
+      ],
+      "related": [
+        { "word": "confirm", "ko": "확인하다, 확정하다", "note": "철자가 비슷하지만 firm(단단한)이 뿌리 — 단단하게 굳히는 것이 confirm" }
+      ]
+    },
+    {
+      "headword": "sanctuary",
+      "pos": "n.",
+      "ko": "보호구역; 피난처, 안식처",
+      "example_en": "The wetland was designated a bird sanctuary last spring.",
+      "example_ko": "그 습지는 지난봄 조류 보호구역으로 지정되었다.",
+      "collocations": ["a wildlife sanctuary", "seek sanctuary"],
+      "note": "어원: sanct-(신성한) — 본래 '성소'. 옛날 교회로 도망친 사람은 함부로 체포하지 못한 데서 '피난처' 뜻이 생겼고, 동물에게 넓혀져 '보호구역'이 되었다.",
+      "related": [
+        { "word": "refuge", "ko": "피난처", "note": "refuge는 위험을 피해 숨는 곳 일반, sanctuary는 '건드릴 수 없는' 보호가 보장된 곳이라는 느낌이 강하다" }
+      ]
+    },
+    {
+      "headword": "humane",
+      "pos": "a.",
+      "ko": "인도적인, 자비로운",
+      "example_en": "New regulations require the humane treatment of farm animals.",
+      "example_ko": "새 규정은 농장 동물에 대한 인도적인 대우를 요구한다.",
+      "collocations": ["humane treatment", "a humane society"],
+      "note": "human에 e 하나가 붙어 '인간다운 → 인정 있는'이 된다. 강세도 다르다: HU-man(휴먼) vs hu-MANE(휴메인). 동물을 대하는 태도에 특히 자주 쓴다.",
+      "family": [
+        { "word": "inhumane", "pos": "a.", "ko": "비인도적인, 잔혹한" },
+        { "word": "humanity", "pos": "n.", "ko": "인류; 인간애" },
+        { "word": "humanitarian", "pos": "a.", "ko": "인도주의적인 — humanitarian aid(인도적 지원)" }
+      ],
+      "related": [
+        { "word": "human", "ko": "인간의", "note": "human은 '인간에 속하는'이라는 사실, humane은 '인정 있는'이라는 평가" }
+      ]
+    },
+    {
+      "headword": "offspring",
+      "pos": "n.",
+      "ko": "자식, (동물의) 새끼",
+      "example_en": "Female elephants usually give birth to a single offspring at a time.",
+      "example_ko": "암컷 코끼리는 보통 한 번에 새끼 한 마리를 낳는다.",
+      "collocations": ["produce offspring", "raise offspring"],
+      "note": "off(떨어져) + spring(튀어나오다) — 부모에게서 튀어나온 존재. 단수와 복수가 같은 형태라 two offspring으로 쓰고 -s를 붙이지 않는 것이 원칙이다.",
+      "related": [
+        { "word": "descendant", "ko": "후손", "note": "offspring은 바로 아래 세대인 자식·새끼, descendant는 여러 세대 뒤의 후손까지 포함한다" }
+      ]
+    },
+    {
+      "headword": "instinctive",
+      "pos": "a.",
+      "ko": "본능적인",
+      "example_en": "Her instinctive reaction was to call customer service immediately.",
+      "example_ko": "그의 본능적인 반응은 즉시 고객 서비스 센터에 전화하는 것이었다.",
+      "collocations": ["an instinctive reaction", "an instinctive fear"],
+      "note": "instinct(본능) + -ive(~한 성질의). 어원의 stinct-는 '찌르다' — 안에서 콕 찔러 움직이게 하는 힘이 본능이다.",
+      "family": [
+        { "word": "instinct", "pos": "n.", "ko": "본능, 직감" },
+        { "word": "instinctively", "pos": "ad.", "ko": "본능적으로" }
+      ],
+      "related": [
+        { "word": "distinctive", "ko": "독특한", "note": "앞글자만 다르다 — dis-(떨어져) 구별되는 것이 distinctive, in-(안에서) 찌르는 것이 instinctive" }
+      ]
+    },
+    {
+      "headword": "menagerie",
+      "pos": "n.",
+      "ko": "(구경거리로 모아 둔) 동물 전시장, 동물 무리",
+      "example_en": "The king kept a private menagerie of lions, leopards, and bears.",
+      "example_ko": "그 왕은 사자와 표범, 곰을 모은 개인 동물 전시장을 두었다.",
+      "collocations": ["a royal menagerie", "a private menagerie"],
+      "note": "프랑스어 ménage(살림, 집안)에서 온 말 — 집안의 가축 관리가 왕족의 '희귀 동물 수집'으로 바뀌었다. 과학·보전이 목적인 zoo와 달리 '구경거리'라는 느낌이 있다. 발음은 '머내저리'에 가깝다."
+    },
+    {
+      "headword": "spectator",
+      "pos": "n.",
+      "ko": "관중, 구경꾼",
+      "example_en": "More than 40,000 spectators packed the stadium for the final match.",
+      "example_ko": "4만 명이 넘는 관중이 결승전을 보기 위해 경기장을 가득 메웠다.",
+      "collocations": ["a spectator sport", "a crowd of spectators"],
+      "note": "어원: spect-(보다) + -or(사람) — 보는 사람. inspect(안을 들여다보다=점검하다)·prospect(앞을 보다=전망)와 같은 뿌리.",
+      "related": [
+        { "word": "audience", "ko": "청중, 관객", "note": "audi-(듣다)에서 온 말이라 공연·강연에, spectator는 스포츠·행사처럼 눈으로 보는 것에 쓴다" },
+        { "word": "speculator", "ko": "투기꾼", "note": "철자 혼동 주의 — speculate(추측하다·투기하다)에서 나온 시사 경제 단어" }
+      ]
+    },
+    {
+      "headword": "exotic",
+      "pos": "a.",
+      "ko": "이국적인; 외래의",
+      "example_en": "Customs officers seized dozens of exotic birds at the airport.",
+      "example_ko": "세관원들은 공항에서 외래종 새 수십 마리를 압수했다.",
+      "collocations": ["exotic animals", "exotic destinations"],
+      "note": "어원: exo-(바깥) — 바깥 나라에서 온. 여행 광고에서는 '이국적이라 매력적인', 생태 기사에서는 매력과 무관하게 '외래종의'라는 뜻이다.",
+      "related": [
+        { "word": "native", "ko": "토착의, 원산의", "note": "생태 기사에서 exotic species(외래종)의 반대말이 native species(토종)" }
+      ]
+    },
+    {
+      "headword": "rehabilitate",
+      "pos": "v.",
+      "ko": "재활시키다; (건물·명예를) 회복시키다",
+      "example_en": "The center rehabilitates injured owls before returning them to the forest.",
+      "example_ko": "그 센터는 다친 올빼미를 재활시킨 뒤 숲으로 돌려보낸다.",
+      "collocations": ["rehabilitate offenders", "rehabilitate injured animals"],
+      "note": "re-(다시) + habil-(할 수 있는, able과 같은 뿌리) — 다시 할 수 있게 만들다. 환자뿐 아니라 범죄자(교화), 낡은 건물(복구)에도 쓴다. 회화에서 줄여 말하는 rehab(재활)이 바로 이 단어다.",
+      "family": [
+        { "word": "rehabilitation", "pos": "n.", "ko": "재활; 갱생; 복구" }
+      ]
+    },
+    {
+      "headword": "vanish",
+      "pos": "v.",
+      "ko": "(갑자기) 사라지다",
+      "example_en": "Thousands of small bookstores have vanished over the past two decades.",
+      "example_ko": "지난 20년 사이 수천 곳의 소규모 서점이 사라졌다.",
+      "collocations": ["vanish without a trace", "vanish into thin air"],
+      "note": "어원: van-(빈) — 텅 비어 버리다. vain(헛된)과 같은 뿌리. 자동사라서 수동태(be vanished)로 쓰지 않는다는 점이 시험 포인트.",
+      "related": [
+        { "word": "disappear", "ko": "사라지다", "note": "disappear는 일반적인 말, vanish는 '갑자기, 설명할 수 없이' 사라지는 느낌이 더해진다" },
+        { "word": "banish", "ko": "추방하다", "note": "첫 글자만 다르다 — banish는 타동사로 '남을 쫓아내다'" }
+      ]
+    },
+    {
+      "headword": "welfare",
+      "pos": "n.",
+      "ko": "복지, 안녕; 복지 수당",
+      "example_en": "The minister promised to increase spending on child welfare.",
+      "example_ko": "장관은 아동 복지 지출을 늘리겠다고 약속했다.",
+      "collocations": ["animal welfare", "social welfare", "the welfare state"],
+      "note": "well(잘) + fare(지내다) — '잘 지냄'. fare의 옛 뜻 '지내다, 가다'는 farewell(잘 가)에도 남아 있다. 미국 영어의 on welfare는 '정부 보조금을 받는'이라는 뜻이다.",
+      "related": [
+        { "word": "well-being", "ko": "행복, 안녕", "note": "well-being은 개인이 느끼는 건강·행복, welfare는 제도나 남이 보살펴 주는 복지 쪽에 가깝다" }
+      ]
+    },
+    {
+      "headword": "invaluable",
+      "pos": "a.",
+      "ko": "매우 귀중한",
+      "example_en": "Your feedback has been invaluable in improving our services.",
+      "example_ko": "귀하의 의견은 저희 서비스를 개선하는 데 매우 귀중했습니다.",
+      "collocations": ["invaluable experience", "an invaluable asset"],
+      "note": "in-이 붙었지만 '가치 없는'이 아니다. value(값을 매기다) + -able(할 수 있는)에 in-(불가능) — '값을 매길 수 없을 만큼 귀중한'. 토익 함정 단어다.",
+      "family": [
+        { "word": "value", "pos": "n./v.", "ko": "가치; 소중히 여기다, 평가하다" },
+        { "word": "valuable", "pos": "a.", "ko": "귀중한" }
+      ],
+      "related": [
+        { "word": "valueless", "ko": "가치 없는", "note": "invaluable의 정반대 뜻 — '가치 없는'은 valueless나 worthless로 쓴다" },
+        { "word": "priceless", "ko": "값을 매길 수 없는, 아주 귀중한", "note": "-less가 붙었지만 invaluable과 같은 원리로 '매우 귀중한'이라는 뜻" }
+      ]
+    },
+    {
+      "headword": "unforeseen",
+      "pos": "a.",
+      "ko": "예상치 못한",
+      "example_en": "Due to unforeseen circumstances, the conference has been postponed.",
+      "example_ko": "예상치 못한 사정으로 회의가 연기되었습니다.",
+      "collocations": ["unforeseen circumstances", "unforeseen delays"],
+      "note": "un-(아닌) + fore-(미리) + seen(보인) — 미리 보이지 않은. fore-는 forecast(예보하다)의 그 '미리'다. due to unforeseen circumstances는 취소·연기 공지의 고정 문구라 통째로 외우면 좋다.",
+      "family": [
+        { "word": "foresee", "pos": "v.", "ko": "예견하다(foresee-foresaw-foreseen)" }
+      ]
+    },
+    {
+      "headword": "concise",
+      "pos": "a.",
+      "ko": "간결한",
+      "example_en": "Please keep your report concise and focused on the key figures.",
+      "example_ko": "보고서는 간결하게, 핵심 수치에 초점을 맞춰 작성해 주십시오.",
+      "collocations": ["a concise summary", "clear and concise"],
+      "note": "어원: cis-(자르다) — 군더더기를 싹둑 잘라 낸. scissors(가위)를 떠올리면 외우기 쉽고, decide(잘라 내어 결정하다)도 '자르다' 계열이다.",
+      "family": [
+        { "word": "concisely", "pos": "ad.", "ko": "간결하게" },
+        { "word": "conciseness", "pos": "n.", "ko": "간결함" }
+      ],
+      "related": [
+        { "word": "precise", "ko": "정확한, 정밀한", "note": "같은 '자르다' 뿌리지만 precise는 '딱 맞게 잘라 정확한', concise는 '짧게 잘라 간결한'" }
+      ]
+    },
+    {
+      "headword": "subordinate",
+      "pos": "n./a.",
+      "ko": "부하 직원; 종속된, 하위의",
+      "example_en": "A good manager listens carefully to the concerns of subordinates.",
+      "example_ko": "좋은 관리자는 부하 직원들의 고충을 주의 깊게 듣는다.",
+      "collocations": ["be subordinate to", "a subordinate position"],
+      "note": "sub-(아래) + ordin-(순서, order) — 순서상 아래에 있는. 문법의 '종속절'이 바로 subordinate clause다. coordinate(co- 나란히 + 순서)와 짝지어 외우면 좋다.",
+      "family": [
+        { "word": "subordination", "pos": "n.", "ko": "종속, 하위에 둠" },
+        { "word": "insubordination", "pos": "n.", "ko": "불복종, 하극상" }
+      ],
+      "related": [
+        { "word": "superior", "ko": "상사; 우수한", "note": "직장에서의 반대말 — super-(위)와 sub-(아래)의 대비" }
+      ]
+    },
+    {
+      "headword": "courteous",
+      "pos": "a.",
+      "ko": "예의 바른, 정중한",
+      "example_en": "The hotel is known for its prompt and courteous service.",
+      "example_ko": "그 호텔은 신속하고 정중한 서비스로 유명하다.",
+      "collocations": ["courteous service", "courteous staff"],
+      "note": "어원: court(궁정) — 궁정에서 통할 만한 예절을 갖춘. 명사 courtesy는 '예의'에서 '호의로 베푸는 무료 서비스'로 뜻이 넓어져, courtesy bus는 '무료 셔틀버스'다.",
+      "family": [
+        { "word": "courtesy", "pos": "n./a.", "ko": "예의, 호의; 무료로 제공되는" },
+        { "word": "discourteous", "pos": "a.", "ko": "무례한" }
+      ],
+      "related": [
+        { "word": "polite", "ko": "공손한", "note": "polite는 일상적인 예의, courteous는 상대를 배려하는 격식 있는 정중함 — 고객 응대 평가에 자주 쓰인다" }
+      ]
+    }
+  ]
+}

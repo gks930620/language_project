@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-28",
+  "words": [
+    {
+      "headword": "captivity",
+      "pos": "n.",
+      "ko": "감금, 사육 상태",
+      "example_en": "Pandas are notoriously difficult to breed in captivity.",
+      "example_ko": "판다는 사육 상태에서 번식시키기 어렵기로 악명 높다.",
+      "collocations": [
+        "in captivity",
+        "bred in captivity"
+      ],
+      "note": "어원: capt-(잡다) — '잡혀 있는 상태'. capture(포획하다)와 같은 뿌리이고, 동물 기사에서는 in captivity(사육 상태에서)와 in the wild(야생에서)가 짝으로 나온다.",
+      "family": [
+        {
+          "word": "captive",
+          "pos": "a./n.",
+          "ko": "사로잡힌; 포로"
+        },
+        {
+          "word": "capture",
+          "pos": "v./n.",
+          "ko": "붙잡다; 포획"
+        },
+        {
+          "word": "captor",
+          "pos": "n.",
+          "ko": "억류자, 잡은 사람 — captive(잡힌 사람)의 반대편"
+        }
+      ],
+      "related": [
+        {
+          "word": "captivate",
+          "ko": "마음을 사로잡다",
+          "note": "같은 '잡다' 뿌리지만 몸이 아니라 마음을 잡는다 — 긍정적인 뜻으로 쓰인다"
+        }
+      ]
+    },
+    {
+      "headword": "enclosure",
+      "pos": "n.",
+      "ko": "울타리 친 구역, 우리; (편지의) 동봉물",
+      "example_en": "The zoo spent two million dollars expanding its elephant enclosure.",
+      "example_ko": "그 동물원은 코끼리 우리를 확장하는 데 2백만 달러를 썼다.",
+      "collocations": [
+        "elephant enclosure",
+        "a fenced enclosure"
+      ],
+      "note": "en-(안에) + close(닫다) — 안에 넣고 닫은 것. 땅을 닫으면 '울타리 친 구역', 봉투를 닫으면 '동봉물'이 된다. 토익 편지에서는 두 번째 뜻이 단골이다.",
+      "family": [
+        {
+          "word": "enclose",
+          "pos": "v.",
+          "ko": "둘러싸다; 동봉하다"
+        },
+        {
+          "word": "enclosed",
+          "pos": "a.",
+          "ko": "둘러싸인; 동봉된 — Please find enclosed ~(~을 동봉합니다)"
+        }
+      ],
+      "related": [
+        {
+          "word": "closure",
+          "ko": "폐쇄, 폐점",
+          "note": "en-이 없으면 '문을 닫음' — road closure(도로 폐쇄), plant closure(공장 폐쇄)"
+        }
+      ]
+    },
+    {
+      "headword": "confine",
+      "pos": "v.",
+      "ko": "가두다; 국한하다",
+      "example_en": "The damage was confined to the ground floor of the building.",
+      "example_ko": "피해는 건물 1층에 국한되었다.",
+      "collocations": [
+        "be confined to",
+        "confine A to B"
+      ],
+      "note": "어원: con-(함께) + fin-(끝, 경계) — 경계 안에 묶어 두다. finish(끝내다)·define(경계를 정하다=정의하다)과 같은 뿌리. 시사문에서는 '가두다'보다 be confined to(~에 국한되다)로 자주 나온다.",
+      "family": [
+        {
+          "word": "confinement",
+          "pos": "n.",
+          "ko": "감금 — solitary confinement(독방 감금)"
+        },
+        {
+          "word": "confines",
+          "pos": "n.",
+          "ko": "경계, 범위(복수형) — within the confines of(~의 범위 안에서)"
+        }
+      ],
+      "related": [
+        {
+          "word": "confirm",
+          "ko": "확인하다, 확정하다",
+          "note": "철자가 비슷하지만 firm(단단한)이 뿌리 — 단단하게 굳히는 것이 confirm"
+        }
+      ]
+    },
+    {
+      "headword": "sanctuary",
+      "pos": "n.",
+      "ko": "보호구역; 피난처, 안식처",
+      "example_en": "The wetland was designated a bird sanctuary last spring.",
+      "example_ko": "그 습지는 지난봄 조류 보호구역으로 지정되었다.",
+      "collocations": [
+        "a wildlife sanctuary",
+        "seek sanctuary"
+      ],
+      "note": "어원: sanct-(신성한) — 본래 '성소'. 옛날 교회로 도망친 사람은 함부로 체포하지 못한 데서 '피난처' 뜻이 생겼고, 동물에게 넓혀져 '보호구역'이 되었다.",
+      "related": [
+        {
+          "word": "refuge",
+          "ko": "피난처",
+          "note": "refuge는 위험을 피해 숨는 곳 일반, sanctuary는 '건드릴 수 없는' 보호가 보장된 곳이라는 느낌이 강하다"
+        }
+      ]
+    },
+    {
+      "headword": "humane",
+      "pos": "a.",
+      "ko": "인도적인, 자비로운",
+      "example_en": "New regulations require the humane treatment of farm animals.",
+      "example_ko": "새 규정은 농장 동물에 대한 인도적인 대우를 요구한다.",
+      "collocations": [
+        "humane treatment",
+        "a humane society"
+      ],
+      "note": "human에 e 하나가 붙어 '인간다운 → 인정 있는'이 된다. 강세도 다르다: HU-man(휴먼) vs hu-MANE(휴메인). 동물을 대하는 태도에 특히 자주 쓴다.",
+      "family": [
+        {
+          "word": "inhumane",
+          "pos": "a.",
+          "ko": "비인도적인, 잔혹한"
+        },
+        {
+          "word": "humanity",
+          "pos": "n.",
+          "ko": "인류; 인간애"
+        },
+        {
+          "word": "humanitarian",
+          "pos": "a.",
+          "ko": "인도주의적인 — humanitarian aid(인도적 지원)"
+        }
+      ],
+      "related": [
+        {
+          "word": "human",
+          "ko": "인간의",
+          "note": "human은 '인간에 속하는'이라는 사실, humane은 '인정 있는'이라는 평가"
+        }
+      ]
+    },
+    {
+      "headword": "offspring",
+      "pos": "n.",
+      "ko": "자식, (동물의) 새끼",
+      "example_en": "Female elephants usually give birth to a single offspring at a time.",
+      "example_ko": "암컷 코끼리는 보통 한 번에 새끼 한 마리를 낳는다.",
+      "collocations": [
+        "produce offspring",
+        "raise offspring"
+      ],
+      "note": "off(떨어져) + spring(튀어나오다) — 부모에게서 튀어나온 존재. 단수와 복수가 같은 형태라 two offspring으로 쓰고 -s를 붙이지 않는 것이 원칙이다.",
+      "related": [
+        {
+          "word": "descendant",
+          "ko": "후손",
+          "note": "offspring은 바로 아래 세대인 자식·새끼, descendant는 여러 세대 뒤의 후손까지 포함한다"
+        }
+      ]
+    },
+    {
+      "headword": "instinctive",
+      "pos": "a.",
+      "ko": "본능적인",
+      "example_en": "Her instinctive reaction was to call customer service immediately.",
+      "example_ko": "그의 본능적인 반응은 즉시 고객 서비스 센터에 전화하는 것이었다.",
+      "collocations": [
+        "an instinctive reaction",
+        "an instinctive fear"
+      ],
+      "note": "instinct(본능) + -ive(~한 성질의). 어원의 stinct-는 '찌르다' — 안에서 콕 찔러 움직이게 하는 힘이 본능이다.",
+      "family": [
+        {
+          "word": "instinct",
+          "pos": "n.",
+          "ko": "본능, 직감"
+        },
+        {
+          "word": "instinctively",
+          "pos": "ad.",
+          "ko": "본능적으로"
+        }
+      ],
+      "related": [
+        {
+          "word": "distinctive",
+          "ko": "독특한",
+          "note": "앞글자만 다르다 — dis-(떨어져) 구별되는 것이 distinctive, in-(안에서) 찌르는 것이 instinctive"
+        }
+      ]
+    },
+    {
+      "headword": "menagerie",
+      "pos": "n.",
+      "ko": "(구경거리로 모아 둔) 동물 전시장, 동물 무리",
+      "example_en": "The king kept a private menagerie of lions, leopards, and bears.",
+      "example_ko": "그 왕은 사자와 표범, 곰을 모은 개인 동물 전시장을 두었다.",
+      "collocations": [
+        "a royal menagerie",
+        "a private menagerie"
+      ],
+      "note": "프랑스어 ménage(살림, 집안)에서 온 말 — 집안의 가축 관리가 왕족의 '희귀 동물 수집'으로 바뀌었다. 과학·보전이 목적인 zoo와 달리 '구경거리'라는 느낌이 있다. 발음은 '머내저리'에 가깝다."
+    },
+    {
+      "headword": "spectator",
+      "pos": "n.",
+      "ko": "관중, 구경꾼",
+      "example_en": "More than 40,000 spectators packed the stadium for the final match.",
+      "example_ko": "4만 명이 넘는 관중이 결승전을 보기 위해 경기장을 가득 메웠다.",
+      "collocations": [
+        "a spectator sport",
+        "a crowd of spectators"
+      ],
+      "note": "어원: spect-(보다) + -or(사람) — 보는 사람. inspect(안을 들여다보다=점검하다)·prospect(앞을 보다=전망)와 같은 뿌리.",
+      "related": [
+        {
+          "word": "audience",
+          "ko": "청중, 관객",
+          "note": "audi-(듣다)에서 온 말이라 공연·강연에, spectator는 스포츠·행사처럼 눈으로 보는 것에 쓴다"
+        },
+        {
+          "word": "speculator",
+          "ko": "투기꾼",
+          "note": "철자 혼동 주의 — speculate(추측하다·투기하다)에서 나온 시사 경제 단어"
+        }
+      ]
+    },
+    {
+      "headword": "exotic",
+      "pos": "a.",
+      "ko": "이국적인; 외래의",
+      "example_en": "Customs officers seized dozens of exotic birds at the airport.",
+      "example_ko": "세관원들은 공항에서 외래종 새 수십 마리를 압수했다.",
+      "collocations": [
+        "exotic animals",
+        "exotic destinations"
+      ],
+      "note": "어원: exo-(바깥) — 바깥 나라에서 온. 여행 광고에서는 '이국적이라 매력적인', 생태 기사에서는 매력과 무관하게 '외래종의'라는 뜻이다.",
+      "related": [
+        {
+          "word": "native",
+          "ko": "토착의, 원산의",
+          "note": "생태 기사에서 exotic species(외래종)의 반대말이 native species(토종)"
+        }
+      ]
+    },
+    {
+      "headword": "rehabilitate",
+      "pos": "v.",
+      "ko": "재활시키다; (건물·명예를) 회복시키다",
+      "example_en": "The center rehabilitates injured owls before returning them to the forest.",
+      "example_ko": "그 센터는 다친 올빼미를 재활시킨 뒤 숲으로 돌려보낸다.",
+      "collocations": [
+        "rehabilitate offenders",
+        "rehabilitate injured animals"
+      ],
+      "note": "re-(다시) + habil-(할 수 있는, able과 같은 뿌리) — 다시 할 수 있게 만들다. 환자뿐 아니라 범죄자(교화), 낡은 건물(복구)에도 쓴다. 회화에서 줄여 말하는 rehab(재활)이 바로 이 단어다.",
+      "family": [
+        {
+          "word": "rehabilitation",
+          "pos": "n.",
+          "ko": "재활; 갱생; 복구"
+        }
+      ]
+    },
+    {
+      "headword": "vanish",
+      "pos": "v.",
+      "ko": "(갑자기) 사라지다",
+      "example_en": "Thousands of small bookstores have vanished over the past two decades.",
+      "example_ko": "지난 20년 사이 수천 곳의 소규모 서점이 사라졌다.",
+      "collocations": [
+        "vanish without a trace",
+        "vanish into thin air"
+      ],
+      "note": "어원: van-(빈) — 텅 비어 버리다. vain(헛된)과 같은 뿌리. 자동사라서 수동태(be vanished)로 쓰지 않는다는 점이 시험 포인트.",
+      "related": [
+        {
+          "word": "disappear",
+          "ko": "사라지다",
+          "note": "disappear는 일반적인 말, vanish는 '갑자기, 설명할 수 없이' 사라지는 느낌이 더해진다"
+        },
+        {
+          "word": "banish",
+          "ko": "추방하다",
+          "note": "첫 글자만 다르다 — banish는 타동사로 '남을 쫓아내다'"
+        }
+      ]
+    },
+    {
+      "headword": "welfare",
+      "pos": "n.",
+      "ko": "복지, 안녕; 복지 수당",
+      "example_en": "The minister promised to increase spending on child welfare.",
+      "example_ko": "장관은 아동 복지 지출을 늘리겠다고 약속했다.",
+      "collocations": [
+        "animal welfare",
+        "social welfare",
+        "the welfare state"
+      ],
+      "note": "well(잘) + fare(지내다) — '잘 지냄'. fare의 옛 뜻 '지내다, 가다'는 farewell(잘 가)에도 남아 있다. 미국 영어의 on welfare는 '정부 보조금을 받는'이라는 뜻이다.",
+      "related": [
+        {
+          "word": "well-being",
+          "ko": "행복, 안녕",
+          "note": "well-being은 개인이 느끼는 건강·행복, welfare는 제도나 남이 보살펴 주는 복지 쪽에 가깝다"
+        }
+      ]
+    },
+    {
+      "headword": "invaluable",
+      "pos": "a.",
+      "ko": "매우 귀중한",
+      "example_en": "Your feedback has been invaluable in improving our services.",
+      "example_ko": "귀하의 의견은 저희 서비스를 개선하는 데 매우 귀중했습니다.",
+      "collocations": [
+        "invaluable experience",
+        "an invaluable asset"
+      ],
+      "note": "in-이 붙었지만 '가치 없는'이 아니다. value(값을 매기다) + -able(할 수 있는)에 in-(불가능) — '값을 매길 수 없을 만큼 귀중한'. 토익 함정 단어다.",
+      "family": [
+        {
+          "word": "value",
+          "pos": "n./v.",
+          "ko": "가치; 소중히 여기다, 평가하다"
+        },
+        {
+          "word": "valuable",
+          "pos": "a.",
+          "ko": "귀중한"
+        }
+      ],
+      "related": [
+        {
+          "word": "valueless",
+          "ko": "가치 없는",
+          "note": "invaluable의 정반대 뜻 — '가치 없는'은 valueless나 worthless로 쓴다"
+        },
+        {
+          "word": "priceless",
+          "ko": "값을 매길 수 없는, 아주 귀중한",
+          "note": "-less가 붙었지만 invaluable과 같은 원리로 '매우 귀중한'이라는 뜻"
+        }
+      ]
+    },
+    {
+      "headword": "unforeseen",
+      "pos": "a.",
+      "ko": "예상치 못한",
+      "example_en": "Due to unforeseen circumstances, the conference has been postponed.",
+      "example_ko": "예상치 못한 사정으로 회의가 연기되었습니다.",
+      "collocations": [
+        "unforeseen circumstances",
+        "unforeseen delays"
+      ],
+      "note": "un-(아닌) + fore-(미리) + seen(보인) — 미리 보이지 않은. fore-는 forecast(예보하다)의 그 '미리'다. due to unforeseen circumstances는 취소·연기 공지의 고정 문구라 통째로 외우면 좋다.",
+      "family": [
+        {
+          "word": "foresee",
+          "pos": "v.",
+          "ko": "예견하다(foresee-foresaw-foreseen)"
+        }
+      ]
+    }
+  ]
+}
