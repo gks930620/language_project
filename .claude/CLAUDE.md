@@ -18,7 +18,7 @@ Flutter 앱 + Spring Boot 백엔드 + React 웹으로 이루어진 풀스택 프
 
 ## 매일 읽기 — 화면은 앱, 글은 `daily-pipeline/` (2026-12-28 합침)
 
-원래 따로 있던 `daily_language_study`(저장소 `gks930620/daily-language`)를 이 프로젝트로 합쳤다. **그 폴더 · 저장소는 없어질 것이니 찾지 마라 — 필요한 것은 전부 여기 있다.**
+원래 따로 있던 `daily_language_study`(저장소 `gks930620/daily-language`)를 이 프로젝트로 합쳤다. **그 폴더 · 저장소는 2026-12-28에 삭제했다 — 필요한 것은 전부 여기 있다.** 매일 새벽 봇이 글을 커밋하니 **작업 전에 `git pull`부터** 한다.
 
 ```
 GitHub Actions(daily.yml, 03:00 KST) → daily-pipeline/ 에서 트랙별(en · ja-n1 · ja-n2) 글 생성 → 커밋(원본)
